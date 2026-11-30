@@ -1,0 +1,37 @@
+{
+  "schema": "domain_source_mechanical_audit_v1",
+  "date": "2026-11-30",
+  "reviewer": "AI /root",
+  "source_documents": 4,
+  "full_page_chunks": 8,
+  "catalog_records": 156,
+  "citation_objects_checked": 1383,
+  "citation_span_occurrences_checked": 2738,
+  "distinct_citation_spans_checked": 208,
+  "question_sets": [
+    {
+      "name": "basic24",
+      "questions": 24,
+      "reference_rows": 24,
+      "ordered_ids_match": true,
+      "question_text_matches": 24,
+      "answer_source_record_occurrences": 43
+    },
+    {
+      "name": "composition12",
+      "questions": 12,
+      "reference_rows": 12,
+      "ordered_ids_match": true,
+      "question_text_matches": 12,
+      "answer_source_record_occurrences": 33
+    }
+  ],
+  "protected_files_checked": 36,
+  "protected_files_changed": [],
+  "errors": [],
+  "passed": true,
+  "scope": "Source/document byte identity, whitespace-only extraction consistency, citation slicing and reference linkage. Semantic answers are reviewed independently by the source-review agent.",
+  "human_review": false,
+  "model_results_read": false,
+  "data_changed": false
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "independent_domain_source_reaudit_summary_v1",
+  "date": "2026-11-30",
+  "status": "completed",
+  "review_type": "Independent AI source review with sealed answers before reference comparison",
+  "reviewers": [
+    "AI /root/radar_source_review_36 (semantic source review)",
+    "AI /root (mechanical integrity and citation checks)"
+  ],
+  "human_review": false,
+  "human_reviews_added": 0,
+  "source_documents": 4,
+  "source_page_images_reviewed": 8,
+  "counts": {
+    "total": {
+      "total": 36,
+      "supported": 36,
+      "needs_clarification": 0,
+      "reference_mismatch": 0,
+      "insufficient_source": 0
+    },
+    "basic24": {
+      "total": 24,
+      "supported": 24,
+      "needs_clarification": 0,
+      "reference_mismatch": 0,
+      "insufficient_source": 0
+    },
+    "composition12": {
+      "total": 12,
+      "supported": 12,
+      "needs_clarification": 0,
+      "reference_mismatch": 0,
+      "insufficient_source": 0
+    },
+    "per_source": {
+      "furuno_drs4w": {
+        "total": 9,
+        "basic24": 6,
+        "composition12": 3,
+        "supported": 9,
+        "needs_clarification": 0,
+        "reference_mismatch": 0,
+        "insufficient_source": 0
+      },
+      "ott_rls": {
+        "total": 9,
+        "basic24": 6,
+        "composition12": 3,
+        "supported": 9,
+        "needs_clarification": 0,
+        "reference_mismatch": 0,
+        "insufficient_source": 0
+      },
+      "smartmicro_umrr11": {
+        "total": 9,
+        "basic24": 6,
+        "composition12": 3,
+        "supported": 9,
+        "needs_clarification": 0,
+        "reference_mismatch": 0,
+        "insufficient_source": 0
+      },
+      "campbell_cs475a": {
+        "total": 9,
+        "basic24": 6,
+        "composition12": 3,
+        "supported": 9,
+        "needs_clarification": 0,
+        "reference_mismatch": 0,
+        "insufficient_source": 0
+      }
+    }
+  },
+  "material_findings_count": 0,
+  "nonblocking_observations": [
+    {
+      "id": "OBS-01",
+      "classification": "representation_note_not_factual_mismatch",
+      "affected_question_ids": [
+        "RQ3-UMR-04",
+        "RQ3-CS4-04",
+        "RQC-CS4-01"
+      ],
+      "finding": "原页数值未印≤符号；参考把由“最大”定义/表头给出的上限规范化为bound <=。上下文可支持上限含义，原source_text仍保留原数字，因此不判为事实错误。",
+      "recommendation": "若以后生成面向读者的答案，显示“instrumented最大距离219/170 m”“Maximum列标示8 mA（Nominal Current Draw）”，并说明≤来自最大值语义解释。不要把原文无符号的单元格说成原文显式写了≤，或扩大为任意条件下保证；无需改变本轮标签。",
+      "changes_made": false
+    },
+    {
+      "id": "OBS-02",
+      "classification": "citation_portability_note_not_missing_source",
+      "affected_question_ids": [
+        "RQ3-OTT-06",
+        "RQ3-UMR-01",
+        "RQ3-UMR-04",
+        "RQ3-UMR-05",
+        "RQC-UMR-02",
+        "RQC-UMR-03"
+      ],
+      "finding": "部分参考answer.source_records仅携主表页citation，脚注/启动说明的跨页定位存于冻结catalog.field_evidence.additional_citations；联合读取catalog时证据链完整。",
+      "recommendation": "如单独导出参考答案给读者，连同catalog中的跨页脚注引用一并导出，以免读者只看answer.source_records误以为没有条件出处。当前全包已能追溯，不据此改事实标签。",
+      "changes_made": false
+    }
+  ],
+  "mechanical_checks": {
+    "catalog_records": 156,
+    "distinct_citation_spans_checked": 208,
+    "citation_span_occurrences_checked": 2738,
+    "page_chunks_match_declared_whitespace_normalization": true,
+    "protected_files_checked": 36,
+    "protected_files_changed": 0,
+    "errors": []
+  },
+  "independence": {
+    "fresh_agent_context": true,
+    "phase_1": "Questions and archived original page images/text only",
+    "sealed_before_reference_comparison": true,
+    "answers_sha256": "9145aafdfcf5c9993016fce3419d107dd2da596c69ff277947c07c438afbeadc",
+    "seal_still_intact": true,
+    "model_predictions_or_scores_read": false
+  },
+  "data_changed": false,
+  "labels_changed": false,
+  "new_model_runs_for_review": 0,
+  "source_scope": "Four fixed archived source versions; basic24 and composition12 share these four source families and are reported separately.",
+  "private_report": "data/radar_domain_recovery_v2/source_reaudit_20261130/review_report.txt",
+  "private_question_reviews": "data/radar_domain_recovery_v2/source_reaudit_20261130/question_reviews.json",
+  "artifact_sha256": {
+    "findings.json": "83a240ff3a95be7301c292b3435ec0112590be230983cd0f16d4a67a8cdd03bb",
+    "independent_answers.json": "9145aafdfcf5c9993016fce3419d107dd2da596c69ff277947c07c438afbeadc",
+    "mechanical_audit.json": "de9bd0bfa8f3af10727b6cdbbd614254c5deda787d15062e7574b52731238afa",
+    "protected_inputs_before.json": "09d2dbac61b3b9a56b44a91dea8531f096f4d5c75358a1eb812fcecc02781aa7",
+    "question_reviews.json": "52ac2d237572240c52b4aa82648f08717244db6464b125f1f6c787d151913b9a",
+    "review_report.txt": "c95ce052cfb293d6618624f0028821f88d2745e7746c3e13419652a3b5604274",
+    "reviewer_package.json": "f85c089c7cc85a9d747092536e6dc3f3fe864674b3628e7be0de07a000e7728f",
+    "seal.json": "d379fb9b637d72e411a98698b0c3b94b671815349577a816126a9cab59a3e501"
+  }
+}
