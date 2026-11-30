@@ -32,13 +32,12 @@ def scan_inputs(path, seen=None):
         raise ValueError("Manuscript input must stay in thesis/current")
     seen.add(path)
     text = re.sub(r"(?<!\\)%[^\n]*", "", path.read_text())
-    parts = [text]
-    for name in re.findall(r"\\input\{([^}]+)\}", text):
-        child = ROOT / name
+    def expand(match):
+        child = ROOT / match.group(1)
         if not child.suffix:
             child = child.with_suffix(".tex")
-        parts.append(scan_inputs(child, seen)[1])
-    return seen, "\n".join(parts)
+        return scan_inputs(child, seen)[1]
+    return seen, re.sub(r"\\input\{([^}]+)\}", expand, text)
 
 
 def check_sources():
@@ -46,7 +45,9 @@ def check_sources():
     for exporter in EXPORTS:
         subprocess.run([sys.executable, str(HERE / exporter), "--check"], cwd=ROOT, check=True)
     files, text = scan_inputs(ENTRY)
-    chapters = re.findall(r"\\chapter\{([^}]+)\}", text)
+    body, separator, appendices = text.partition(r"\appendix")
+    chapters = re.findall(r"\\chapter\{([^}]+)\}", body)
+    appendix_chapters = re.findall(r"\\chapter\{([^}]+)\}", appendices) if separator else []
     if len(chapters) != 6:
         raise ValueError(f"Expected exactly six numbered chapters, got {len(chapters)}")
     labels = re.findall(r"\\label\{([^}]+)\}", text)
@@ -62,7 +63,8 @@ def check_sources():
     files.add(HERE / "literature_audit.json")
     for name in ("evidence_manifest.json", "data_evidence_manifest.json", "domain_evidence_manifest.json", "coverage_evidence_manifest.json", "offline_evidence_manifest.json", "composition_evidence_manifest.json", "local_analysis_evidence_manifest.json"):
         files.add(HERE / name)
-    return {"chapters": chapters, "numbered_chapters": len(chapters), "labels": len(labels),
+    return {"chapters": chapters, "numbered_chapters": len(chapters),
+            "appendix_chapters": appendix_chapters, "appendix_count": len(appendix_chapters), "labels": len(labels),
             "cited_works": len(citations), "bibliography_entries": len(bibkeys),
             "inputs_sha256": {str(p.relative_to(ROOT)): sha(p) for p in sorted(files)}}
 
@@ -110,7 +112,7 @@ def main():
                 or re.search(r"(?:Citation|Reference) .+ undefined", line) or line.startswith("Missing character:")]
     if blockers:
         raise ValueError("PDF has unresolved references or missing glyphs: " + " | ".join(blockers[:8]))
-    report = {"schema": "recovery_six_chapter_build_v2", "status": "compiled",
+    report = {"schema": "recovery_six_chapter_build_v3", "status": "compiled",
               **checked, "engine": version, "builder_sha256": sha(Path(__file__)),
               "pdf": {"path": str(pdf.relative_to(ROOT)), "sha256": sha(pdf), "bytes": pdf.stat().st_size},
               "final_log_sha256": sha(logfile),
@@ -120,7 +122,7 @@ def main():
                          "Compilation and source consistency do not establish factual validity or human gold.",
                          "Visual review is recorded separately; this compiler report alone is not visual approval."]}
     (HERE / "manuscript_manifest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps({"status": report["status"], "chapters": 6, "cited_works": checked["cited_works"], "pdf": report["pdf"],
+    print(json.dumps({"status": report["status"], "chapters": 6, "appendices": checked["appendix_count"], "cited_works": checked["cited_works"], "pdf": report["pdf"],
                       "overfull_box_warnings": report["overfull_box_warnings"]}, ensure_ascii=False))
 
 

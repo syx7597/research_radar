@@ -1,0 +1,165 @@
+{
+  "schema": "research_server_restoration_v1",
+  "date": "2026-11-30",
+  "status": "files_restored_environment_verified",
+  "account": "yxsong",
+  "storage_authorization": "User explicitly selected system disk after data disk mount was unavailable",
+  "storage": {
+    "device": "/dev/nvme0n1p2",
+    "project": "/home/yxsong/research_radar",
+    "historical_backup": "/home/yxsong/research_radar_minval",
+    "offline_installation": "/home/yxsong/research_radar_restore_20261130",
+    "system_free_after_checks": "785 GiB",
+    "data_disk_modified": false
+  },
+  "snapshots": {
+    "project": {
+      "schema": "transferred_snapshot_verification_v1",
+      "root": "/home/yxsong/research_radar",
+      "manifest_sha256": "17c86a4060b1aa04fc1a0fe03eaadaee19f94bd0af0994af01275b8fa6a66a28",
+      "files_checked": 8486,
+      "bytes_checked": 2589024159,
+      "failures": [],
+      "passed": true,
+      "models_loaded": false
+    },
+    "backup": {
+      "schema": "transferred_snapshot_verification_v1",
+      "root": "/home/yxsong/research_radar_minval",
+      "manifest_sha256": "945d128a18dd5c4efb94b9f67aebf6886f164e460c13adf5acadca81f648a651",
+      "files_checked": 423,
+      "bytes_checked": 7757874352,
+      "failures": [],
+      "passed": true,
+      "models_loaded": false
+    }
+  },
+  "offline_dependencies": {
+    "label": "offline_linux_wheels_v2",
+    "file_count": 74,
+    "total_bytes": 3178517463,
+    "locked_packages": 70,
+    "all_locked_packages_present_with_approved_hashes": true,
+    "addition_reason": "TRL generation/vllm_client.py imports requests.adapters and urllib3 unconditionally; include requests and its dependencies explicitly."
+  },
+  "environment": {
+    "schema": "restored_environment_smoke_v1",
+    "observed_utc": "2026-11-30T12:37:00.074385+00:00",
+    "user": "yxsong",
+    "python": "3.10.20 (main, Jun 23 2026, 15:20:26) [Clang 22.1.3 ]",
+    "python_executable": "/home/yxsong/research_radar/.venv/bin/python",
+    "versions": {
+      "torch": "2.6.0+cu124",
+      "transformers": "5.18.0",
+      "tokenizers": "0.23.2",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "trl": "1.14.1"
+    },
+    "torch_cuda_runtime": "12.4",
+    "devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 4090",
+        "vector_result_matches": true,
+        "bf16_supported": true
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA GeForce RTX 4090",
+        "vector_result_matches": true,
+        "bf16_supported": true
+      },
+      {
+        "index": 2,
+        "name": "NVIDIA GeForce RTX 4090",
+        "vector_result_matches": true,
+        "bf16_supported": true
+      },
+      {
+        "index": 3,
+        "name": "NVIDIA GeForce RTX 4090",
+        "vector_result_matches": true,
+        "bf16_supported": true
+      }
+    ],
+    "tiny_random_qwen_lora": {
+      "finite_loss": 4.936453819274902,
+      "nonzero_gradient_tensors": 4,
+      "optimizer_steps": 0
+    },
+    "gpu_probe_wall_seconds": 1.273361259001831,
+    "real_checkpoints_loaded": false,
+    "research_model_runs": 0,
+    "training_jobs": 0,
+    "passed": true
+  },
+  "radar_initial_data": {
+    "status": "passed",
+    "stage": "initial",
+    "arms": {
+      "I": {
+        "path": "data/radar_domain_recovery_v2/runtime_readiness_20261108/initial_v5/initial.jsonl",
+        "sha256": "4fac13886cfb4ad2887b3e7c65f716b22d5c904cdbc99f87d6bdccd3ce097667",
+        "records": 576,
+        "supervised_tokens": 138883,
+        "input_tokens": 1301215,
+        "max_context_tokens": 3362
+      }
+    }
+  },
+  "pip_check": "passed; No broken requirements found.",
+  "environment_repair": "Added explicit requests dependency after the TRL import smoke exposed its undeclared HTTPAdapter import. Failed first probe and successful second probe retained separately.",
+  "gpu_accounting": {
+    "jobs": [
+      {
+        "name": "environment_restore_20261130",
+        "status": "failed",
+        "gpu_seconds": 17.50142192840576
+      },
+      {
+        "name": "environment_restore_20261130_v2",
+        "status": "completed",
+        "gpu_seconds": 22.905380249023438
+      }
+    ],
+    "this_task_gpu_seconds": 40.4068021774292,
+    "this_task_gpu_hours": 0.011224111715952556,
+    "prior_documented_project_gpu_hours": 24.192471,
+    "updated_documented_project_gpu_hours": 24.203695111715955,
+    "project_gpu_hour_cap": 72,
+    "basis": "Add this task supervisor-accounted environment probes to the previously documented cross-task aggregate; do not replace the historical aggregate with a scan of one job directory."
+  },
+  "research_training_jobs_started": 0,
+  "original_model_weights_recovered": false,
+  "original_results_changed": false,
+  "remaining": [
+    "Acquire and verify the pinned Qwen base model files",
+    "Recreate unavailable I and four A/C models as separately registered runs; compare with recorded old hashes and evaluate rebuilt identities",
+    "Register yxsong and the managed Python3.10 executable in a new runtime binding; preserve old syx-bound same_state_v1 evidence",
+    "Continue fixed public same-state and bounded radar-domain experiments after the corresponding model prerequisites are met"
+  ],
+  "model_recreation_reference": {
+    "historical_I_and_four_AC_training_gpu_hours": 4.780599667954167,
+    "excludes": "Base download, loading, future runtime checks and new evaluation; historical time is an estimate reference, not a reserved or measured new job.",
+    "started": false
+  },
+  "artifact_hashes": {
+    "README.md": "ed91c7b6511ab56dd20ab596b3cdf2260f063085fcf70eb195c57bab8e9ebf36",
+    "backup_copy_result.json": "bcc3335802f1c452abaca731a3b41d86109c6805bc10c274eed20076235834b2",
+    "backup_verification.json": "db756c3a5b0bbe51a4699ef77758d0124ad6553a4d34405e9e4e7a2a17df0ee6",
+    "domain_preparation_verification.json": "75b6d130f6c7f73f827ef9e4da4a302e3c3c0f44e9b7ca707ae62e896810f1cb",
+    "environment_freeze.txt": "e574e234957fbeda122906cd24dacfafe05e7c382bc2f123708c1de303e8dbf3",
+    "environment_validation.json": "0d9d2b30883a64967a8ef59a300d1047b4dbc51faf932147ce5249d894bb7b7f",
+    "project_verification.json": "b306634d6337fc616374b139095a2232a6f92e5641987584170e7da8c5d679ed",
+    "requirements-linux.lock": "dade914d106be446306b0c150cbf65efdef337da6362a4ff7ca38ed0c312b1bc",
+    "requirements-runtime.txt": "225b212909a5e6bfbcc7afcbf46883343add0fac2848963c85aecf7db9ad8de0",
+    "wheelhouse_verification_v2.json": "b86c6ed7bdb7278883fcc8aed9cc173d5104d4452f407c773b04e8476fd99a3d"
+  },
+  "restore_helpers_sha256": {
+    "scripts/server_restore_20261130/check_environment.py": "4ec434098fe06e71ea3fdbb3040606193e6ad3850695b7874a1d8c6f09f4e373",
+    "scripts/server_restore_20261130/install_and_check.sh": "67071818b8204fb69bf66b562aed401794a25fa326a0b9ad0d73c86c80bfa202",
+    "scripts/server_restore_20261130/materialize_duplicates.py": "7cd43eeab83810aa0c8465dacea95294aa075e8889719e2bba9effe5d02f7b2e",
+    "scripts/server_restore_20261130/verify_files.py": "513122c5f188f14470107def5ff3e29e8bff458773e7cb4cfe8734c4a68002a9"
+  }
+}

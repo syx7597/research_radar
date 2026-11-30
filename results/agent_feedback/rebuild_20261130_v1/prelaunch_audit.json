@@ -1,0 +1,18 @@
+{
+  "schema": "recreation_prelaunch_audit_v1",
+  "date": "2026-11-30",
+  "plan_sha256": "a078f273c96a63a5842199564a59287e0e79e65625139b59a1790518296d4e97",
+  "recipes_match_original_except_output_and_initial_adapter_paths": [
+    "I",
+    "A1",
+    "C1",
+    "A2",
+    "C2"
+  ],
+  "initial_token_bytes_match_original": true,
+  "helper_sources_parse": true,
+  "atomic_backup_ack_and_idempotent_retry_checked": true,
+  "gpu_jobs_started": 0,
+  "declared_round_cap_gpu_hours": 9.0,
+  "smoke_contract_strengthened_before_gpu_launch": true
+}

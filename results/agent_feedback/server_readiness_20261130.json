@@ -1,0 +1,454 @@
+{
+  "schema": "server_experiment_readiness_v1",
+  "date": "2026-11-30",
+  "account": "yxsong",
+  "ssh_authenticated": true,
+  "host_fingerprint_matches_user_confirmed_key": true,
+  "status": "ssh_restored_cuda_unavailable_assets_not_restored",
+  "host": {
+    "observed_utc": "2026-11-30T04:14:56.788941+00:00",
+    "uid": 1001,
+    "python": "3.12.3",
+    "packages": {
+      "torch": null,
+      "transformers": null,
+      "peft": null,
+      "accelerate": null,
+      "numpy": null
+    },
+    "package_integrity": {
+      "usr/bin/nvidia-smi": {
+        "installed_manifest_md5": "f690eceb8bd34755534a996581a392f6",
+        "actual_md5": "f690eceb8bd34755534a996581a392f6",
+        "matches": true
+      },
+      "usr/bin/python3.12": {
+        "installed_manifest_md5": "889a058bf0c9cf12e239a83a59a405d0",
+        "actual_md5": "889a058bf0c9cf12e239a83a59a405d0",
+        "matches": true
+      },
+      "usr/lib/x86_64-linux-gnu/libcuda.so.580.178.04": {
+        "installed_manifest_md5": "7ea417242e7fdaf6bde2799c33e092ea",
+        "actual_md5": "7ea417242e7fdaf6bde2799c33e092ea",
+        "matches": true
+      },
+      "usr/lib/x86_64-linux-gnu/libnvidia-ml.so.580.178.04": {
+        "installed_manifest_md5": "e12dba593429025a29de47fa23212915",
+        "actual_md5": "e12dba593429025a29de47fa23212915",
+        "matches": true
+      }
+    },
+    "ld_preload_file_present": false,
+    "ld_preload_environment_present": false,
+    "driver_version": "580.178.04",
+    "nvidia_smi_cuda_version": "13.0",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "Reset",
+        "temperature": "GPU requires reset",
+        "memory_used": "1 MiB",
+        "gpu_utilization": "N/A",
+        "reported_process_entries": 0
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "Reset",
+        "temperature": "GPU requires reset",
+        "memory_used": "1 MiB",
+        "gpu_utilization": "N/A",
+        "reported_process_entries": 0
+      },
+      {
+        "index": 2,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "Reset",
+        "temperature": "GPU requires reset",
+        "memory_used": "1 MiB",
+        "gpu_utilization": "N/A",
+        "reported_process_entries": 0
+      },
+      {
+        "index": 3,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "Reset",
+        "temperature": "GPU requires reset",
+        "memory_used": "1 MiB",
+        "gpu_utilization": "N/A",
+        "reported_process_entries": 0
+      }
+    ]
+  },
+  "direct_nvml": {
+    "init": {
+      "code": 0,
+      "message": "Success"
+    },
+    "device_count_query": {
+      "code": 0,
+      "message": "Success"
+    },
+    "count": 4,
+    "devices": [
+      {
+        "index": 0,
+        "handle": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_query": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_bytes": {
+          "total": 51527024640,
+          "free": 50863407104,
+          "used": 663617536
+        },
+        "utilization_query": {
+          "code": 3,
+          "message": "Not Supported"
+        },
+        "compute": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        },
+        "graphics": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        }
+      },
+      {
+        "index": 1,
+        "handle": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_query": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_bytes": {
+          "total": 51527024640,
+          "free": 50863407104,
+          "used": 663617536
+        },
+        "utilization_query": {
+          "code": 3,
+          "message": "Not Supported"
+        },
+        "compute": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        },
+        "graphics": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        }
+      },
+      {
+        "index": 2,
+        "handle": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_query": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_bytes": {
+          "total": 51527024640,
+          "free": 50863407104,
+          "used": 663617536
+        },
+        "utilization_query": {
+          "code": 3,
+          "message": "Not Supported"
+        },
+        "compute": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        },
+        "graphics": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        }
+      },
+      {
+        "index": 3,
+        "handle": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_query": {
+          "code": 0,
+          "message": "Success"
+        },
+        "memory_bytes": {
+          "total": 51527024640,
+          "free": 50863407104,
+          "used": 663617536
+        },
+        "utilization_query": {
+          "code": 3,
+          "message": "Not Supported"
+        },
+        "compute": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        },
+        "graphics": {
+          "query": {
+            "code": 3,
+            "message": "Not Supported"
+          },
+          "processes": null,
+          "process_count": null
+        }
+      }
+    ]
+  },
+  "cuda_driver": {
+    "cuInit_code": 100,
+    "name": "CUDA_ERROR_NO_DEVICE",
+    "message": "no CUDA-capable device is detected",
+    "elapsed_seconds": 0.006094802636653185,
+    "context_created": false,
+    "kernel_launched": false
+  },
+  "device_nodes": {
+    "/dev/nvidia-caps": {
+      "mode": "drwxr-xr-x",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": false
+    },
+    "/dev/nvidia-modeset": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidia-uvm": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidia-uvm-tools": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidia0": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidia1": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidia2": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidia3": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidiactl": {
+      "mode": "crw-rw-rw-",
+      "uid": 0,
+      "gid": 0,
+      "readable": true,
+      "writable": true
+    }
+  },
+  "driver_identity": "NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.178.04  Tue Jul  7 12:38:21 UTC 2026\nGCC version:  gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) \n",
+  "loaded_libraries": [
+    "/usr/lib/x86_64-linux-gnu/libcuda.so.580.178.04",
+    "/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.580.178.04"
+  ],
+  "cuda_visibility_variables": {
+    "CUDA_VISIBLE_DEVICES": null,
+    "NVIDIA_VISIBLE_DEVICES": null
+  },
+  "sudo_permission": {
+    "authenticated_permission_listing_completed": true,
+    "allowed": false,
+    "message": "user yxsong may not run sudo"
+  },
+  "checked_project_paths": {
+    "/home/syx": {
+      "exists": false,
+      "readable": false,
+      "searchable": false
+    },
+    "/home/syx/research_radar_agent": {
+      "exists": false,
+      "readable": false,
+      "searchable": false
+    },
+    "/home/yxsong/research_radar_agent": {
+      "exists": false,
+      "readable": false,
+      "searchable": false
+    },
+    "/home/yxsong/research_radar": {
+      "exists": false,
+      "readable": false,
+      "searchable": false
+    },
+    "/mnt/check_disk": {
+      "exists": true,
+      "readable": true,
+      "searchable": true,
+      "entries": []
+    },
+    "/opt/nvidia": {
+      "exists": true,
+      "readable": true,
+      "searchable": true,
+      "entries": [
+        "nsight-compute",
+        "nsight-systems"
+      ]
+    }
+  },
+  "disks": [
+    {
+      "name": "sda",
+      "size": "14.6T",
+      "type": "disk",
+      "fstype": "ext4",
+      "mountpoints": [
+        null
+      ],
+      "ro": false
+    },
+    {
+      "name": "nvme0n1",
+      "size": "931.5G",
+      "type": "disk",
+      "fstype": null,
+      "mountpoints": [
+        null
+      ],
+      "ro": false,
+      "children": [
+        {
+          "name": "nvme0n1p1",
+          "size": "1G",
+          "type": "part",
+          "fstype": "vfat",
+          "mountpoints": [
+            "/boot/efi"
+          ],
+          "ro": false
+        },
+        {
+          "name": "nvme0n1p2",
+          "size": "930.5G",
+          "type": "part",
+          "fstype": "ext4",
+          "mountpoints": [
+            "/"
+          ],
+          "ro": false
+        }
+      ]
+    }
+  ],
+  "occupancy_conclusion": "Unknown: process enumeration and utilization return Not Supported. Empty nvidia-smi entries do not establish idle devices.",
+  "asset_scope": "Registered old project path, current account home and named shared mount inspected; other users private directories and unmounted disk contents not searched.",
+  "experimental_readiness": {
+    "public_same_state": {
+      "ready": false,
+      "missing": [
+        "working CUDA devices",
+        "original I and four A/C checkpoint files with matching hashes",
+        "matching Linux Python and pinned experiment packages",
+        "runtime replay and old-development model probe"
+      ]
+    },
+    "radar_domain": {
+      "ready": false,
+      "missing": [
+        "working CUDA devices",
+        "project deployment and Python environment",
+        "verified same-revision base model",
+        "actual model preflight before training"
+      ],
+      "depends_on_original_public_adapters": false
+    }
+  },
+  "workloads": {
+    "cuda_initialization_attempts": 1,
+    "cuda_contexts_created": 0,
+    "kernels_launched": 0,
+    "model_runs": 0,
+    "training_jobs": 0,
+    "gpu_resets": 0,
+    "reboots": 0,
+    "disk_mounts": 0,
+    "package_installs": 0
+  },
+  "next_steps": [
+    "Administrator verifies occupancy and restores usable CUDA devices",
+    "Administrator identifies unmounted 14.6T ext4 data disk and locates original project or checkpoint backups",
+    "Recover and hash-check original adapters; deploy ordinary-account environment; run saved Linux replay and model probe",
+    "Continue fixed public evaluation, then bounded radar-domain comparison; version any required asset rebuild separately"
+  ],
+  "raw_observation_sha256": {
+    "driver_details.json": "9bf22b022b224d6602795c37089cb17d4880991e94730485c377b5d776bbc86c",
+    "host_summary.json": "c72edeac1e376d04787fe2b1a014527a9ed3e50a865d0312e499a076ebfac3c3",
+    "runtime_probe.json": "e75eeac140e002b975d8621fc96cc556a1d5680c8ebdd4deb17daaf160d80fa6"
+  }
+}

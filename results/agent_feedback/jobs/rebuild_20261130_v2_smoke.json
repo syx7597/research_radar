@@ -1,0 +1,43 @@
+{
+  "name": "rebuild_20261130_v2_smoke",
+  "supervisor_pid": 23559,
+  "child_pid": 23560,
+  "user": "yxsong",
+  "uid": 1001,
+  "gpus": [
+    0
+  ],
+  "command": [
+    "/home/yxsong/research_radar/.venv/bin/python",
+    "-u",
+    "/home/yxsong/research_radar/scripts/model_rebuild_compat_20261130/train_entry.py",
+    "--model",
+    "models/qwen2.5-3b-instruct",
+    "--data",
+    "data/agent_feedback/train.success.jsonl",
+    "--output",
+    "results/agent_feedback/rebuild_20261130_v2/smoke",
+    "--epochs",
+    "2.0",
+    "--batch-size",
+    "2",
+    "--accumulation",
+    "8",
+    "--max-length",
+    "8192",
+    "--learning-rate",
+    "0.0001",
+    "--seed",
+    "20261003",
+    "--limit",
+    "2",
+    "--max-steps",
+    "1"
+  ],
+  "started_at": 1796046147.8602004,
+  "heartbeat_at": 1796046147.8639803,
+  "status": "completed",
+  "finished_at": 1796046157.0436897,
+  "returncode": 0,
+  "gpu_seconds": 9.183489322662354
+}

@@ -1,128 +1,57 @@
 {
-  "schema": "six_chapter_manuscript_review_v2",
-  "date": "2026-11-21",
-  "status": "compiled_content_reviewed_selected_pages_checked",
-  "baseline_commit": "ed49cf5",
-  "title_unchanged": true,
-  "reviewers": [
-    "AI /root",
-    "AI /root/thesis_recovery_chapters_20261121",
-    "AI /root/thesis_bounded_application_20261121",
-    "AI /root/thesis_writing_related_20261121"
-  ],
-  "review_scope": "Six-chapter substantive editing; numeric/claim cross-review; full PDF text and citation checks; selected-page visual inspection. English abstract subsequently condensed and layout checked by root.",
-  "previous_pdf_snapshot": "thesis/current/build/previous_20261113/main.pdf",
-  "previous_chapters": 7,
-  "previous_pages": 75,
-  "chapters": [
-    "绪论",
-    "相关工作与任务定义",
-    "依赖一致的恢复监督方法",
-    "公开实验与恢复行为分析",
-    "雷达知识问答应用与适用性分析",
-    "总结与展望"
-  ],
-  "page_count": 56,
-  "pages_with_extractable_text": 56,
-  "authored_tex_chinese_characters": 27529,
-  "chinese_abstract_characters": 418,
-  "tables": 28,
-  "figures": 4,
+  "schema": "method_mainline_manuscript_review_v3",
+  "date": "2026-11-30",
+  "status": "compiled_cross_reviewed_and_selected_pages_visually_checked",
+  "title": "基于执行反馈的小模型多步知识图谱问答方法研究",
+  "numbered_chapters": 6,
+  "appendices": 1,
+  "page_count": 57,
   "cited_works": 31,
-  "writing_sources_record": "thesis/current/writing_sources_20261121.json",
-  "narrative_rules": [
-    "Purpose, method, results and significance in bilingual abstracts",
-    "Recovery method and public results lead the thesis",
-    "Paragraphs link design or finding with evidence and interpretation",
-    "Radar data and application integrated into a single chapter",
-    "Scope discussed in designated sections",
-    "Pending model experiments separately identified"
-  ],
-  "forbidden_contrast_markers_in_active_authored_tex": 0,
-  "forbidden_contrast_markers_in_full_pdf_text": 0,
+  "tables": 29,
+  "figures": 4,
+  "authored_tex_chinese_characters": 29626,
+  "numerical_table_and_csv_files_unchanged": 14,
   "cross_references_resolved": true,
   "overfull_box_warnings": 0,
   "unresolved_references_or_missing_glyphs": 0,
-  "public_evidence_exports_checked": 7,
-  "seven_result_tables_and_csvs_unchanged": true,
-  "frozen_experimental_data_and_code_changed": false,
-  "new_model_runs": 0,
-  "server_accessed": false,
-  "human_source_reviews_added": 0,
-  "pending_model_work": [
-    "Fixed same-state continuation evaluation",
-    "Bounded radar-domain ordinary/recovery comparison"
+  "reviewers": [
+    "AI /root",
+    "AI /root/thesis_mainline_revision",
+    "AI /root/proposal_mainline_revision"
   ],
-  "pdf": {
-    "path": "thesis/current/build/main.pdf",
-    "sha256": "1017b077e620ce301242ae6a05003d4f140ff10ff52466e190ee6ad1b2201945",
-    "bytes": 669728
-  },
-  "release_pdf": {
-    "path": "thesis/revisions/20261121/毕业论文_六章整合稿.pdf",
-    "sha256": "1017b077e620ce301242ae6a05003d4f140ff10ff52466e190ee6ad1b2201945"
-  },
-  "build_manifest_sha256": "1299868b8951b68309339d769b818af051adde55dd785838f797dd9941544003",
-  "writing_sources_sha256": "93647cebe132b520a2126a8a60aa282a763d6ab7a4a391233c571ced27783202",
-  "literature_audit_sha256": "3c55dcf128a281e3fc67e12679f1ec625268892c4c04e431ed4b580218ba2835",
-  "text_extract_sha256": "561b60d4c711098ddb0e6ab326cee5ce3d0ad778891b3b01f23c82988c241bf7",
+  "cross_review_corrections": [
+    "Pending same-state and domain experiments use future tense",
+    "Token-cost comparator explicit in both abstracts",
+    "Human source review stated as pending",
+    "Existing condition-representation gains attributed to input organization"
+  ],
   "visually_reviewed_physical_pages": [
-    {
-      "page_one_based": 2,
-      "png_sha256": "5c7db07dc5dad185ad0acb7781cbfbc5e2fc42c7ccc721bb62cf5443ce0616d9"
-    },
-    {
-      "page_one_based": 3,
-      "png_sha256": "3d0aa3cb0982635d5614140ae1b2b1ae54ca333db250f9548ee1befe5001b07c"
-    },
-    {
-      "page_one_based": 4,
-      "png_sha256": "4908bd11fdcc7adc24573093e275833dec0fa081b1e1460aa07b021b8e60610e"
-    },
-    {
-      "page_one_based": 12,
-      "png_sha256": "d40c0ae819a4041be6ce7e979895c2836b176381cb94074f57bcdddea2291168"
-    },
-    {
-      "page_one_based": 22,
-      "png_sha256": "875b233a4ac2f16c6b2e3a6203a59e24ca734355a96e27b02fae505f14aa7bbe"
-    },
-    {
-      "page_one_based": 23,
-      "png_sha256": "935d1332997b25363acc17ac71622241db51ccaf7e40ffebd890a59bd8abbf22"
-    },
-    {
-      "page_one_based": 29,
-      "png_sha256": "24f1a9adfce40594d0b40a01b3f0d6294da8c6e76021d21ce70ff42cc3fb1e53"
-    },
-    {
-      "page_one_based": 33,
-      "png_sha256": "e5b5176d753739a82daa88e5d17c12309e6cf8e99124b7261574de67d9bb3592"
-    },
-    {
-      "page_one_based": 36,
-      "png_sha256": "6ba34b44a6ba3e2743793e96d7a7f113dd9f7cbe25441b0291b3004ba7d298fd"
-    },
-    {
-      "page_one_based": 38,
-      "png_sha256": "98e05df26e55f55c81905b70b07a9cefc5f801198d189e0bc4071b58719698b3"
-    },
-    {
-      "page_one_based": 44,
-      "png_sha256": "f32e561ef08eb2d19d51301ae8f7e3327e0476eecca043267843fbe9878bbe99"
-    },
-    {
-      "page_one_based": 47,
-      "png_sha256": "0872a1bb1993c0142dba037967a35e243d657cf99d972841e00862398b3a0f15"
-    },
-    {
-      "page_one_based": 50,
-      "png_sha256": "3c37606d95cbf46d1e88aae0cd30a3abd756577a5db196e8e8f429831f0617ab"
-    },
-    {
-      "page_one_based": 56,
-      "png_sha256": "86ba545b2b9da7c94cf04c13ca70eaa10c4184d31a58c526b59bae64a4fe6de2"
-    }
+    1,
+    2,
+    5,
+    12,
+    38,
+    39,
+    44,
+    47,
+    57
   ],
-  "layout": "General review layout with school writing guidance; final institutional template adaptation remains separate."
+  "text_extractor": "PDFKit with Unicode normalization",
+  "forbidden_contrast_markers": 0,
+  "new_research_scores_added": 0,
+  "human_reviews_added": 0,
+  "protected_user_files_unchanged": true,
+  "release_pdf": {
+    "path": "thesis/revisions/20261130/毕业论文_方法主线与应用收束稿.pdf",
+    "sha256": "d07bb20425a90b7f9098c98bd1ed10a211cbbf1b316563760c4c8b88f119bb0f",
+    "bytes": 683046
+  },
+  "source_build_manifest_sha256": "ee00061afcd94082c198f4b0670bbe874fa7511bf5cef7e80495c7ca06d3e9e2",
+  "remaining_evidence": [
+    "Public same-state model evaluation",
+    "Bounded radar-domain A/C comparison",
+    "Human source verification for final domain evaluation"
+  ],
+  "background_work": "Five-model asset reconstruction is tracked separately; writing changes do not alter frozen experimental inputs.",
+  "float_table_environments": 26
 }

@@ -1,0 +1,238 @@
+{
+  "schema": "server_cuda_recheck_v1",
+  "date": "2026-11-30",
+  "status": "cuda_kernel_verified_experiment_environment_and_assets_pending",
+  "probe": {
+    "observed_utc": "2026-11-30T07:17:25.063936+00:00",
+    "account": "yxsong",
+    "uid": 1001,
+    "sudo_used": false,
+    "model_runs": 0,
+    "training_jobs": 0,
+    "temporary_probe_files_removed": true,
+    "python": "3.12.3",
+    "python_packages": {
+      "torch": null,
+      "transformers": null,
+      "peft": null,
+      "numpy": null
+    },
+    "driver_version": "580.178.04",
+    "gpus_before": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "None",
+        "utilization": "0 %",
+        "memory_used": "15 MiB",
+        "processes": [
+          {
+            "gpu_instance_id": "N/A",
+            "compute_instance_id": "N/A",
+            "pid": "4228",
+            "type": "G",
+            "process_name": "/usr/lib/xorg/Xorg",
+            "used_memory": "4 MiB"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "None",
+        "utilization": "0 %",
+        "memory_used": "15 MiB",
+        "processes": [
+          {
+            "gpu_instance_id": "N/A",
+            "compute_instance_id": "N/A",
+            "pid": "4228",
+            "type": "G",
+            "process_name": "/usr/lib/xorg/Xorg",
+            "used_memory": "4 MiB"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "None",
+        "utilization": "0 %",
+        "memory_used": "15 MiB",
+        "processes": [
+          {
+            "gpu_instance_id": "N/A",
+            "compute_instance_id": "N/A",
+            "pid": "4228",
+            "type": "G",
+            "process_name": "/usr/lib/xorg/Xorg",
+            "used_memory": "4 MiB"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "NVIDIA GeForce RTX 4090",
+        "recovery_action": "None",
+        "utilization": "0 %",
+        "memory_used": "15 MiB",
+        "processes": [
+          {
+            "gpu_instance_id": "N/A",
+            "compute_instance_id": "N/A",
+            "pid": "4228",
+            "type": "G",
+            "process_name": "/usr/lib/xorg/Xorg",
+            "used_memory": "4 MiB"
+          }
+        ]
+      }
+    ],
+    "precondition_passed": true,
+    "nvcc": {
+      "path": "/usr/local/cuda-12.6/bin/nvcc",
+      "version_output": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Tue_Oct_29_23:50:19_PDT_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0",
+      "returncode": 0
+    },
+    "compile": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 1.2564884499997788
+    },
+    "kernel_probe": {
+      "returncode": 0,
+      "devices": [
+        {
+          "device": 0,
+          "cuda_status": 0,
+          "message": "no error",
+          "elements_checked": 4096,
+          "result_matches": true
+        },
+        {
+          "device": 1,
+          "cuda_status": 0,
+          "message": "no error",
+          "elements_checked": 4096,
+          "result_matches": true
+        },
+        {
+          "device": 2,
+          "cuda_status": 0,
+          "message": "no error",
+          "elements_checked": 4096,
+          "result_matches": true
+        },
+        {
+          "device": 3,
+          "cuda_status": 0,
+          "message": "no error",
+          "elements_checked": 4096,
+          "result_matches": true
+        }
+      ],
+      "stderr": "",
+      "elapsed_seconds": 0.9829481400001896,
+      "operation": "one 4096-element float32 vector transform per GPU, checked against host result",
+      "allocated_tensor_bytes_per_gpu": 16384
+    },
+    "gpu_query_after": {
+      "returncode": 0,
+      "stdout": "0, NVIDIA GeForce RTX 4090, 15 MiB, 0 %\n1, NVIDIA GeForce RTX 4090, 15 MiB, 0 %\n2, NVIDIA GeForce RTX 4090, 15 MiB, 3 %\n3, NVIDIA GeForce RTX 4090, 15 MiB, 0 %",
+      "stderr": ""
+    }
+  },
+  "storage": {
+    "observed_utc": "2026-11-30T07:17:42.767658+00:00",
+    "paths": {
+      "/home/yxsong": {
+        "exists": true,
+        "entries": [
+          ".bash_history",
+          ".bash_logout",
+          ".bashrc",
+          ".cache",
+          ".local",
+          ".nv",
+          ".profile",
+          "raiw-work",
+          "snap"
+        ]
+      },
+      "/home/syx": {
+        "exists": false
+      },
+      "/home/syx/research_radar_agent": {
+        "exists": false
+      },
+      "/home/yxsong/research_radar_agent": {
+        "exists": false
+      },
+      "/mnt/check_disk": {
+        "exists": true,
+        "entries": []
+      }
+    },
+    "disks": [
+      {
+        "name": "sda",
+        "size": "14.6T",
+        "type": "disk",
+        "fstype": "ext4",
+        "mountpoints": [
+          null
+        ],
+        "ro": false
+      },
+      {
+        "name": "nvme0n1",
+        "size": "931.5G",
+        "type": "disk",
+        "fstype": null,
+        "mountpoints": [
+          null
+        ],
+        "ro": false,
+        "children": [
+          {
+            "name": "nvme0n1p1",
+            "size": "1G",
+            "type": "part",
+            "fstype": "vfat",
+            "mountpoints": [
+              "/boot/efi"
+            ],
+            "ro": false
+          },
+          {
+            "name": "nvme0n1p2",
+            "size": "930.5G",
+            "type": "part",
+            "fstype": "ext4",
+            "mountpoints": [
+              "/"
+            ],
+            "ro": false
+          }
+        ]
+      }
+    ]
+  },
+  "direct_driver_probe": {
+    "cuInit_code": 0,
+    "error_name": "CUDA_SUCCESS",
+    "device_count": 4,
+    "source": "earlier read-only query in this recheck turn"
+  },
+  "previous_observation": "results/agent_feedback/server_readiness_20261130.json",
+  "change_attribution": "Device status changed between checks; no reset, reboot or driver modification performed by this assistant.",
+  "remaining": [
+    "deploy and validate the project Python environment",
+    "recover original public I/A/C model identities or make an explicit versioned rebuild plan",
+    "restore or download the recorded base model version",
+    "run project state replay, tokenizer and model preflight before experiment execution"
+  ],
+  "original_checkpoint_scope": "Registered old project paths remain absent; the unmounted data disk and other users private directories were not searched.",
+  "model_experiments_started": false
+}

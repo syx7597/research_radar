@@ -1,0 +1,25 @@
+{
+  "name": "environment_restore_20261130",
+  "supervisor_pid": 20800,
+  "child_pid": 20801,
+  "user": "yxsong",
+  "uid": 1001,
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "command": [
+    "/home/yxsong/research_radar/.venv/bin/python",
+    "/home/yxsong/research_radar_restore_20261130/check_environment.py",
+    "--output",
+    "/home/yxsong/research_radar_restore_20261130/environment_validation.json"
+  ],
+  "started_at": 1796042059.1131864,
+  "heartbeat_at": 1796042059.1159115,
+  "status": "failed",
+  "finished_at": 1796042063.4885418,
+  "returncode": 1,
+  "gpu_seconds": 17.50142192840576
+}

@@ -1,0 +1,21 @@
+{
+  "old_attempt_preserved": true,
+  "frozen_trainer_sha256_unchanged": true,
+  "training_recipe_and_data_unchanged": true,
+  "cpu_trainer_dataloader_probe": {
+    "module": "experiments.agent_feedback.train_sft",
+    "datasets_file": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/datasets/__init__.py",
+    "datasets_version": "5.2.0",
+    "trainer_dataloader_passed": true,
+    "batch_shape": [
+      2,
+      4
+    ],
+    "pythonhashseed": "20261003",
+    "gpu_used": false,
+    "training_steps": 0
+  },
+  "phase_gpu_hour_cap_including_previous_attempt": 9,
+  "v2_remaining_cap": 8.99821419623163,
+  "plan_sha256": "c453f4185fe5f48b43494e8c579ffb411dac87ceb774ff9f852e2cb2757b6bfe"
+}
