@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "status": "passed",
+  "evidence_kind": "cpu_data_loader_check",
+  "identity": {
+    "module": "experiments.radar_domain.table_training",
+    "datasets_file": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/datasets/__init__.py",
+    "datasets_version": "5.2.0"
+  },
+  "python": "3.10.20",
+  "torch": "2.6.0+cu124",
+  "preparation_sha256": "1cdaeb6c0b62b5c9fc4e941b451fccf95c96079870a678389567f19f87d837db",
+  "initial_summary": {
+    "path": "data/radar_domain_recovery_v2/runtime_readiness_20261108/initial_v5/initial.jsonl",
+    "sha256": "4fac13886cfb4ad2887b3e7c65f716b22d5c904cdbc99f87d6bdccd3ce097667",
+    "records": 576,
+    "supervised_tokens": 138883,
+    "input_tokens": 1301215,
+    "max_context_tokens": 3362
+  },
+  "actual_training_examples_loaded": 2,
+  "pretrained_model_loaded": false,
+  "model_forward_calls": 0,
+  "optimizer_steps": 0,
+  "cuda_initialized": false,
+  "entry_sha256": "5183d7bd2b228763a758a1ac9070fe38c76ce894d7df50cf1a4e7d4cebf57c32",
+  "training_code_sha256": "200d17edbbbb020a9f4bdf51e152dbd3d31e01e57b5f66866902fe80fba8a980"
+}

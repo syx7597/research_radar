@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "status": "prepared_for_explicit_unstarted_arm_repair",
+  "tests_passed": 7,
+  "new_model_scores_claimed": false,
+  "inputs_sha256": {
+    "scripts/same_state_recheck_20261201/verify_results.py": "d252e2169a451d4d9b4a6c55900cf82057342e8e66145e7748e502a71f7c849d",
+    "scripts/same_state_recheck_20261201/watch_result_review.py": "08c55c15bad5b3d79b996e4c1906eb7dee5bc66e4cbbb8a2b7dd9ac0812d1794",
+    "scripts/same_state_recheck_20261201/watch_repair_result_review.py": "1ed2d20c3d24ed6e5ccfa77ce3e9b0e06ec3c7b50af7fff14ea1555877cdd5fd",
+    "tests/test_same_state_result_recount.py": "46229c212aad33a064748a420e24614a1d25f86e87127bcc8ea31008bc091985",
+    "tests/test_same_state_repair_result_review.py": "f32e34911e295fcf0276338abbc896893ac6811e336d3dac9eafd23636456ca0"
+  },
+  "validation": [
+    "joint resampling retains both seeds and conditions",
+    "interaction supports full possible scale",
+    "empty or incomplete inventories rejected",
+    "partial run rejected before scored rows are opened",
+    "explicit repair retains nineteen original evidence files",
+    "exact twelve four-arm output bindings required"
+  ],
+  "actual_review_path": "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/parent_result_review.json"
+}

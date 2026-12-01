@@ -1,0 +1,41 @@
+{
+  "schema": "same_state_operational_repair_AI_review_v1",
+  "date": "2026-12-01",
+  "reviewer": "AI /root/rebuild_evaluation_preparation with independent child code audit",
+  "status": "passed_for_registered_unstarted_arm_repair",
+  "repair_script": "scripts/same_state_recheck_20261201/complete_unstarted_arm.py",
+  "repair_script_sha256": "425c6a66388d363e2de6d75ad83d3b6c0caac2ff681acc119447482d7e5f2237",
+  "additional_test_file": "tests/test_same_state_unstarted_arm_repair.py",
+  "additional_test_sha256": "689fbf6a355b4824a63da492d6d9e52bc01497f4fb2afb43fca00c1dccf56138",
+  "CPU_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest tests.test_same_state_unstarted_arm_repair tests.test_same_state_result_recount tests.test_same_state_repair_result_review -q",
+    "passed": 19,
+    "elapsed_seconds": 0.262,
+    "new_admission_tests": 12,
+    "evidence_kind": "cpu_fixture"
+  },
+  "race_reproduction": {
+    "evidence_kind": "cpu_fixture",
+    "snapshot_time": 100,
+    "new_job_started_at": 100.001,
+    "old_exception_reproduced": "Invalid diagnostic job accounting",
+    "fresh_snapshot_time": 100.002,
+    "fresh_snapshot_passed": true
+  },
+  "four_corrections_verified": [
+    "Outer cleanup allows 60s and leaves watchdog/leases alive if cleanup remains pending",
+    "Same-state gold aliases are guarded before metadata/log/prediction reads",
+    "Dedicated repair lock protects atomic initial repair registration",
+    "Admission content and SHA fixed before launch, passed to supervisor and checked after generation and analysis"
+  ],
+  "preserved_design": [
+    "Only never-started A_20261004, original GPU2 and 5400 second cap",
+    "Original plan, state cohort, model/seed/inference code unchanged",
+    "Completed three arms and original failed records retained with before/after hashes",
+    "Original complete-four-arm validation and analysis reused; explicit repair provenance and independent recount required"
+  ],
+  "server_accessed_by_reviewer": false,
+  "GPU_used_by_reviewer": false,
+  "actual_remote_terminal_state_verified_by_reviewer": false,
+  "scope": "CPU/code review; runtime admission still validates real process exit, original missing artifacts, empty GPU and budget before launch."
+}

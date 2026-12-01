@@ -1,0 +1,131 @@
+{
+  "schema": "radar_restart_preparation_v1",
+  "date": "2026-12-01",
+  "status": "prepared_pending_public_diagnostic_and_budget_integration",
+  "ready_to_launch": false,
+  "model_runs_started": 0,
+  "gpu_used": false,
+  "evaluation_rows_opened": false,
+  "account": "yxsong",
+  "project": "/home/yxsong/research_radar",
+  "python": "/home/yxsong/research_radar/.venv/bin/python",
+  "configs": {
+    "train_I": {
+      "source": "experiments/radar_domain/configs/table_runtime_v1/train_I.json",
+      "source_sha256": "7ed6c06796f43c6e3236aa9602e1aca02b0335e1acf56ea965c97847fa9f1c1d",
+      "prepared": "experiments/radar_domain/configs/restart_20261201_v1/train_I.json",
+      "prepared_sha256": "86f9fabc077c6db627f0e1add2297de8025c98d109a8989a687f228e23f463b8",
+      "changed_fields": [
+        "runtime_user",
+        "job_id",
+        "configuration_status"
+      ]
+    },
+    "train_A": {
+      "source": "experiments/radar_domain/configs/table_runtime_v1/train_A.json",
+      "source_sha256": "d3b9de11e9faabcf01776fa25e52d92bcdb86b9ddbd527d4a3fe0538473b1555",
+      "prepared": "experiments/radar_domain/configs/restart_20261201_v1/train_A.json",
+      "prepared_sha256": "afcb7298af105e5d488759762fa9d9637d9616d2717133d321b927f90fc3307c",
+      "changed_fields": [
+        "runtime_user",
+        "job_id",
+        "adapter_dir",
+        "configuration_status"
+      ]
+    },
+    "train_C": {
+      "source": "experiments/radar_domain/configs/table_runtime_v1/train_C.json",
+      "source_sha256": "b81099629bb2b675c93414701eb1d1473ac184c925102252d16706d213206277",
+      "prepared": "experiments/radar_domain/configs/restart_20261201_v1/train_C.json",
+      "prepared_sha256": "85211369d8e06ca6eea05d1c04f12f5428c48be7d4f89ae0ab80ad75a0862c72",
+      "changed_fields": [
+        "runtime_user",
+        "job_id",
+        "adapter_dir",
+        "configuration_status"
+      ]
+    },
+    "generate_I_dev": {
+      "source": "experiments/radar_domain/configs/table_runtime_v1/generate_I_dev.json",
+      "source_sha256": "1c10fb094e40f7b809d9b28e438e9ef51ccf877d6381198e39108d760f83024b",
+      "prepared": "experiments/radar_domain/configs/restart_20261201_v1/generate_I_dev.json",
+      "prepared_sha256": "1f99007ce4117838cc2f689c248518175b198ce313ef1edf51ea2acd507d1f10",
+      "changed_fields": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ]
+    },
+    "generate_I_train": {
+      "source": "experiments/radar_domain/configs/table_runtime_v1/generate_I_train.json",
+      "source_sha256": "938fdae575fed89e8640032a3409becdc1c295bdaba442e05bc8a01e2f8e9c5e",
+      "prepared": "experiments/radar_domain/configs/restart_20261201_v1/generate_I_train.json",
+      "prepared_sha256": "cb82a2f6bf3dc4b503580f47e7011170c78e783b90232b9d6b2801bfae09ec5b",
+      "changed_fields": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ]
+    },
+    "generate_A_dev": {
+      "source": "experiments/radar_domain/configs/table_runtime_v1/generate_A_dev.json",
+      "source_sha256": "f6cf7a49cc45b40b4cdf2864692c0b5d85e147d78af6a8b52e657555cd41c297",
+      "prepared": "experiments/radar_domain/configs/restart_20261201_v1/generate_A_dev.json",
+      "prepared_sha256": "9861ae8ed59e48e1f504dbbd014a592cee2a967e97fd99d1906fe30f363e3b24",
+      "changed_fields": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ]
+    },
+    "generate_C_dev": {
+      "source": "experiments/radar_domain/configs/table_runtime_v1/generate_C_dev.json",
+      "source_sha256": "c57fb9f58bde83e47c5a35b57da3e326e133db65e511c7ea5b02a5b27411ace2",
+      "prepared": "experiments/radar_domain/configs/restart_20261201_v1/generate_C_dev.json",
+      "prepared_sha256": "4882d997053dfb783b849f01fcc7957b60c4c01ee5a4544ea538c996a05ce3e1",
+      "changed_fields": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ]
+    }
+  },
+  "initial_preparation": {
+    "path": "data/radar_domain_recovery_v2/runtime_readiness_20261108/initial_v5/preparation.json",
+    "sha256": "1cdaeb6c0b62b5c9fc4e941b451fccf95c96079870a678389567f19f87d837db"
+  },
+  "initial_summary": {
+    "records": 576,
+    "supervised_tokens": 138883,
+    "input_tokens": 1301215,
+    "max_context_tokens": 3362
+  },
+  "data_output_root": "data/radar_domain_recovery_v2/restart_20261201_v1",
+  "first_round_gpu_hour_cap": 8,
+  "project_gpu_hour_cap": 72,
+  "automatic_training_or_retry": false,
+  "unchanged_recipe": [
+    "same frozen data and executor",
+    "same initial and continuation learning rates",
+    "same epochs, LoRA, seed and paired token budgets",
+    "same inference budgets and split order"
+  ],
+  "pending_before_gpu": [
+    "Review completed same-state experiment",
+    "Reconcile all ledgers at actual launch; old domain prior 24.192471 is historical",
+    "Bind shared project budget lock and ordinary-account supervisor",
+    "Fresh idle-device and actual model smoke inside charged task"
+  ],
+  "final_evaluation": {
+    "configs_prepared": false,
+    "questions": "24 basic + 12 composition",
+    "human_source_review_completed": 0,
+    "AI_source_review_supported": 36,
+    "policy": "Fix development scheme/checkpoints and source-review record before final scoring."
+  },
+  "script_sha256": "f4273cbe20d017b290e20f129b6cf8384d2f2672892888e2d47ac2c6b4ed21fa"
+}

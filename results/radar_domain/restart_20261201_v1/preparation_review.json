@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "status": "prepared_and_cpu_checked",
+  "ready_to_launch": false,
+  "configs": [
+    {
+      "name": "train_I",
+      "allowed_changes": [
+        "runtime_user",
+        "job_id",
+        "configuration_status"
+      ],
+      "original_sha_matches": true,
+      "new_sha_matches": true
+    },
+    {
+      "name": "train_A",
+      "allowed_changes": [
+        "runtime_user",
+        "job_id",
+        "adapter_dir",
+        "configuration_status"
+      ],
+      "original_sha_matches": true,
+      "new_sha_matches": true
+    },
+    {
+      "name": "train_C",
+      "allowed_changes": [
+        "runtime_user",
+        "job_id",
+        "adapter_dir",
+        "configuration_status"
+      ],
+      "original_sha_matches": true,
+      "new_sha_matches": true
+    },
+    {
+      "name": "generate_I_dev",
+      "allowed_changes": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ],
+      "original_sha_matches": true,
+      "new_sha_matches": true
+    },
+    {
+      "name": "generate_I_train",
+      "allowed_changes": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ],
+      "original_sha_matches": true,
+      "new_sha_matches": true
+    },
+    {
+      "name": "generate_A_dev",
+      "allowed_changes": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ],
+      "original_sha_matches": true,
+      "new_sha_matches": true
+    },
+    {
+      "name": "generate_C_dev",
+      "allowed_changes": [
+        "adapter_dir",
+        "runtime_user",
+        "job_id",
+        "collector_training_result"
+      ],
+      "original_sha_matches": true,
+      "new_sha_matches": true
+    }
+  ],
+  "source_recipe_changed": false,
+  "cpu_loader_check_sha256": "066ea5e6fd5db4dc4e4986c7f8c908f4476a99e3675f2f9adf13f83800c69d92",
+  "training_entry_sha256": "5183d7bd2b228763a758a1ac9070fe38c76ce894d7df50cf1a4e7d4cebf57c32",
+  "new_domain_gpu_jobs": 0,
+  "pending": [
+    "complete same-state evaluation and independent recount",
+    "shared project budget controller review and fresh runtime binding"
+  ]
+}
