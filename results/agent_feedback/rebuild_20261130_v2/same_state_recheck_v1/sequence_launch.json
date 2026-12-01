@@ -1,0 +1,17 @@
+{
+  "pid": 178392,
+  "user": "yxsong",
+  "uid": 1001,
+  "launched_at": 1796113301.7979307,
+  "command": [
+    "/home/yxsong/research_radar/.venv/bin/python",
+    "-u",
+    "scripts/same_state_recheck_20261201/run_sequence.py",
+    "--plan",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/plan.json",
+    "--gpus",
+    "0,1,2,3"
+  ],
+  "plan_sha256": "fe47f4d98b2e88fd970957ccba8a88837b2df57a56c8bd10def5e220ac47a483",
+  "launcher_sha256": "416588aa74505893422ac1f0af770d02171f088d0013fab1f7ca6994eca2de0f"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "rebuilt_public_budget_review_v1",
+  "status": "reviewed",
+  "ready": false,
+  "source_rebuild_plan_sha256": "c453f4185fe5f48b43494e8c579ffb411dac87ceb774ff9f852e2cb2757b6bfe",
+  "documented_anchor_gpu_hours": 24.205480915484326,
+  "agent_ledger_anchor_seconds": 85223.37118554115,
+  "outside_ledger_delta_gpu_hours": 0.0010921646000002106,
+  "reserved_followup_gpu_hours": 17.083333333333336,
+  "reviewed_at": 1796055081.044994,
+  "reviewer": "AI /root",
+  "evidence_for_other_ledgers": {
+    "audit_path": "results/agent_feedback/rebuild_20261130_v2/evaluation_preparation/outside_ledger_audit_20261201.json",
+    "audit_sha256": "7d735abcfee4dd4bf2bd43f808919bca8407c85dce0fed56d36b3f37d04215e8",
+    "baseline_files_checked": 127,
+    "new_other_runtime_candidates": 0,
+    "outside_gpu_runs_since_rebuild_anchor": 0,
+    "conservative_anchor_adjustment": {
+      "source": "results/agent_feedback/server_cuda_recheck_20261130.json",
+      "source_sha256": "912e924898cf11a97716fb90a4a13c2e1d21aa6ed1479a1a87d85e4706994f81",
+      "reason": "Previously recorded standalone four-device CUDA readiness kernel was outside the model-job ledger; conservatively add four times its whole probe duration.",
+      "gpu_seconds": 3.9317925600007584
+    }
+  },
+  "proposed_public_cap_gpu_hours": 10.5,
+  "budget_reserved": false,
+  "instructions": "Budget review completed; no GPU reservation is created until the phase controller acquires the project budget lock.",
+  "review_date": "2026-12-01",
+  "ledger_seconds_at_review": 102561.52104020119,
+  "project_gpu_hours_at_review": 29.02272581748989,
+  "remaining_after_public_and_followup_caps": 15.39394084917678
+}

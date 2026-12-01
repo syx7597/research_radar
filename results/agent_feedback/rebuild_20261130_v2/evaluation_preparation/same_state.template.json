@@ -1,0 +1,307 @@
+{
+  "schema": "rebuilt_same_state_design_template_v1",
+  "status": "prepared_pending_checkpoints",
+  "ready": false,
+  "date": "2026-11-30",
+  "experiment_id": "rebuild_20261130_v2_same_state_eval_v1",
+  "job_prefix": "rebuild2_same_state_eval_v1_",
+  "results_root": "results/agent_feedback/rebuild_20261130_v2/same_state_eval_v1",
+  "states_root": "data/agent_feedback/rebuild_20261130_v2/same_state_eval_v1",
+  "source_design": "results/agent_feedback/same_state_v1/design_protocol.json",
+  "source_design_sha256": "1d50e6bfa01fbdb53fc66d1234ea61346886e32816f955066ba1f978af13ce34",
+  "runtime": {
+    "expected_user": "yxsong",
+    "remote_project": "/home/yxsong/research_radar",
+    "python_executable": "/home/yxsong/research_radar/.venv/bin/python",
+    "observed_python_realpath": null,
+    "observed_python_version": null,
+    "python_major_minor": [
+      3,
+      10
+    ],
+    "python_hash_seed": "20261003",
+    "required_core_versions": {
+      "torch": "2.6.0+cu124",
+      "transformers": "5.18.0",
+      "peft": "0.21.2",
+      "tokenizers": "0.23.2",
+      "accelerate": "1.15.0",
+      "trl": "1.14.1"
+    },
+    "observed_versions": null,
+    "observed_environment_freeze_sha256": null,
+    "expected_environment_lock": "reports/server_restore_20261130/requirements-linux.lock",
+    "expected_environment_lock_sha256": "dade914d106be446306b0c150cbf65efdef337da6362a4ff7ca38ed0c312b1bc",
+    "idle_gpu_indices_at_launch": null,
+    "runtime_preflight_record": null,
+    "identity_rule": "Check a registered ordinary account, absolute managed interpreter identity and real package versions; preserve the hash seed. Do not impersonate syx or create an old-path symlink to bypass checks."
+  },
+  "models": {
+    "I": {
+      "role_label": "I",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/I/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/I/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/I/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/I/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/I/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "20f66d6bb3ca48beef046b36aa1c20269be3cd5804610c639c8b527906e82b10",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "A1": {
+      "role_label": "A_20261003",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/A1/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/A1/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/A1/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/A1/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/A1/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "69a5f6626cb8c8b9c174e3adfbacd787b279795481442560331a74a6cf5cbc8d",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "C1": {
+      "role_label": "C_20261003",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/C1/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/C1/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/C1/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/C1/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/C1/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "0ef6ceeb8704b064b1503b6ee208687aea8e71b6844a66f27f66b452ba5a9e33",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "A2": {
+      "role_label": "A_20261004",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/A2/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/A2/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/A2/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/A2/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/A2/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "be86b48a6283162de82ffc60cc8165336fdc3197f466c4b96adee7e565655cb5",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "C2": {
+      "role_label": "C_20261004",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/C2/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/C2/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/C2/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/C2/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/C2/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "2c1ea7ff5004668ce033f6399f3810935f2a12bbc346a0d27c46bb7a907cb0e3",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    }
+  },
+  "semantic_arm_labels": [
+    "A_20261003",
+    "C_20261003",
+    "A_20261004",
+    "C_20261004"
+  ],
+  "label_note": "Arm labels denote method and continuation seed; the experiment id and actual hashes identify these rebuilt runs.",
+  "collector": {
+    "model": "I",
+    "adapter": "results/agent_feedback/rebuild_20261130_v2/I/model",
+    "adapter_sha256": null,
+    "initial_checkpoint_exactly_matches_old": null
+  },
+  "pool": {
+    "manifest_path": "results/agent_feedback/same_state_v1/pool_manifest.json",
+    "manifest_sha256": "81d6ffc88cb1f6400db0a307330eddad6d30d3bb800e619355805b4730fc5e84",
+    "size": 2400,
+    "question_file": "data/agent_feedback/same_state_v1/pool.questions.jsonl",
+    "question_sha256_from_manifest": "be97fe8397ecdee005816ce96758b621fbc76be7d007948ea12b25cabb2ea6d2",
+    "deferred_reference_file": "data/agent_feedback/same_state_v1/pool.gold.jsonl",
+    "deferred_reference_sha256_from_manifest": "24e27bd49e1e50e9fda659d9045925290de47221c62f47b318fbfc26a7fadc74",
+    "adaptive_expansion": false,
+    "new_collection_required": true
+  },
+  "collection": {
+    "shards": [
+      {
+        "offset": 0,
+        "limit": 1200
+      },
+      {
+        "offset": 1200,
+        "limit": 1200
+      }
+    ],
+    "batch_size": 8,
+    "max_calls": 24,
+    "max_generated_tokens": 2048,
+    "max_context": 8192,
+    "per_turn_max_new_tokens": 192,
+    "decoding": "greedy",
+    "seed": 20261003,
+    "max_gpu_hours_per_shard": 1.5
+  },
+  "eligibility": {
+    "source": "all completed fixed-I pool rollouts; same make_pair failure and common-prefix rules as training",
+    "initial_and_target_budget": "Both condition prefixes and replayed reference suffix must fit context 8192, new-generation 2048, per-turn 192, and matched remaining calls",
+    "report": "All pool IDs retained in selection ledger; count every exclusion reason; never select using A/C outcomes",
+    "selection_bias": "Conditional on failed I rollout and reference-replay constructibility; not all-error recovery",
+    "partial_collection": "Do not start A/C or score incomplete fixed collection; retain failures and request infrastructure decision, not automatic resampling"
+  },
+  "resume": {
+    "conditions": [
+      "clean",
+      "divergent"
+    ],
+    "batch_size": 1,
+    "order": "Fixed pool order, clean then divergent per accepted question; same order in all arms",
+    "remaining_calls": "24 - shared_prefix_calls - 1 for BOTH conditions",
+    "remaining_generated_tokens": 2048,
+    "generated_token_scope": "fresh continuation budget; fixed history is not charged as new generation",
+    "max_context": 8192,
+    "context_scope": "full actual history; longer divergent history has less context space, separately reported",
+    "per_turn_max_new_tokens": 192,
+    "decoding": "greedy",
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "seed": 20261003,
+    "max_gpu_hours_per_arm": 1.5,
+    "required_state_restore": "Re-execute actual messages/events, verify full typed handle-state digest before inference; no text-only restoration",
+    "gold_in_prompt": false
+  },
+  "statistics": {
+    "primary": "Mean across questions of mean two-seed C-minus-A correctness in divergent condition",
+    "secondary": [
+      "same contrast in clean condition",
+      "within-question difference of divergent and clean C-minus-A contrasts",
+      "completion rate",
+      "continuation invalid calls",
+      "full-prefill input and new generated tokens",
+      "per-seed results",
+      "descriptive executable/rejected/empty-entity divergence strata"
+    ],
+    "bootstrap": {
+      "unit": "question; keep both seeds and both conditions together",
+      "replicates": 5000,
+      "seed": 20261018,
+      "confidence_level": 0.95,
+      "scope": "conditional on four fixed checkpoints and selected constructible states"
+    },
+    "failed_continuations": "All frozen accepted states remain in each arm denominator; no result-driven reruns or deletions",
+    "sample_size": "All eligible states in fixed 2400 pool; report intervals and limited power, do not enlarge after seeing results"
+  },
+  "stages": [
+    "runtime_and_checkpoint_identity",
+    "Linux_replay_and_token_preflight",
+    "old_dev_two_state_probe",
+    "freeze_collection_binding",
+    "collect_two_1200_shards",
+    "construct_and_freeze_cohort",
+    "resume_four_arms",
+    "replay_then_analyze"
+  ],
+  "linux_archive": {
+    "path": "data/agent_feedback/same_state_v1/linux_dev.states.jsonl",
+    "expected_sha256": "b98b269cff9653f3ed9463eeb09487d7d1350d2fbe58fcd6693a968472459b79",
+    "rows": 138,
+    "probe_selection": "first registered clean/divergent pair after all archive states replay and tokenizer checks pass",
+    "scope": "Historical old-development compatibility probe; not the formal 2400-question cohort.",
+    "do_not_overwrite": "The local canonical dev.states.jsonl preserves the separate 136-state macOS fixture. Copy the verified Linux archive into the new run namespace and bind that explicit path."
+  },
+  "reference_access_policy": {
+    "preparation": "Only metadata and code; no gold or prediction files opened.",
+    "I_collection": "Question-only model generation.",
+    "cohort": "After full fixed-I collection completes, offline construction may read reference programs and answers to identify failed, replay-constructible histories and check suffix budgets.",
+    "AC_resume": "Only registered histories, typed state digests and budgets; no reference program, gold answer or target suffix in model input.",
+    "analysis": "All four completed continuation outputs must be bound and replayed before final scoring; all accepted states remain in each denominator."
+  },
+  "required_new_components": {
+    "controller": {
+      "path": null,
+      "sha256": null,
+      "changes": [
+        "registered account and interpreter identity",
+        "new result/state/job paths",
+        "actual rebuilt adapter inventory and collector path",
+        "new protocol/binding identities",
+        "current project-budget accounting"
+      ]
+    },
+    "continuation_entry": {
+      "path": null,
+      "sha256": null,
+      "changes": [
+        "registered account gate",
+        "binding-supplied adapter paths and actual hashes",
+        "new entry identity in binding"
+      ],
+      "preserve": "state restore, prompt IDs, greedy BF16/SDPA generation loop, full-prefill counters, remaining budgets and terminal semantics"
+    },
+    "analysis": {
+      "recommended_reuse": "experiments/agent_feedback/same_state_analysis.py",
+      "sha256": "82f00c5d6fc800f26d22d0972b8d8b9327fb6bb54f077cfd70be0c780ab3f508",
+      "conditions": [
+        "same four semantic arm labels",
+        "original frozen pool remains at its registered paths",
+        "new binding retains the same_state_execution_binding_v1 interface fields and freezes this original analysis file hash",
+        "new binding/protocol/state/prediction/output paths supplied explicitly; actual model hashes are new when different"
+      ],
+      "if_conditions_change": "Create and review a separately versioned analysis entry; keep existing kernels unchanged."
+    }
+  },
+  "pending_bindings": {
+    "runtime_identity": null,
+    "probe_binding": null,
+    "collection_binding": null,
+    "cohort_report": null,
+    "execution_binding": null,
+    "initial_prompt_ids_sha256": null,
+    "state_replay_passed": false,
+    "token_budget_passed": false,
+    "old_dev_gpu_probe_passed": false
+  },
+  "budget": {
+    "collection_gpu_hours_cap": 3,
+    "four_arm_gpu_hours_cap": 6,
+    "old_dev_gpu_probe_seconds_cap": 300,
+    "round_gpu_hours_cap": 9.083333333333334,
+    "project_gpu_hours_cap": 72,
+    "latest_project_gpu_hours": null,
+    "round_gpu_hours_used": 0,
+    "budget_ready": false
+  },
+  "outcome_policy": {
+    "stronger_diagnostic_support": "C improvement at same divergent state and positive divergence-minus-clean interaction support adaptation to this history distribution, not proven semantic error detection",
+    "general_gain": "Similar improvement in both conditions supports general execution improvement",
+    "null": "Report null/uncertain results without launching several alternatives"
+  },
+  "after_evaluation": "Report the fixed comparison; no automatic new training or algorithm branch.",
+  "training_jobs_added": 0,
+  "model_inference_jobs_started": 0
+}

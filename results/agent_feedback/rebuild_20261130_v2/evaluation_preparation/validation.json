@@ -1,0 +1,27 @@
+{
+  "schema": "evaluation_preparation_validation_v1",
+  "date": "2026-11-30",
+  "status": "metadata_templates_validated_pending_runtime_and_checkpoints",
+  "new_template_count": 3,
+  "models_pending": 5,
+  "generation_arms": 4,
+  "future_model_hashes_left_null": true,
+  "frozen_source_hashes_unchanged": true,
+  "source_bindings_checked": 22,
+  "budget_arithmetic_checked": true,
+  "same_state_budget_unchanged": true,
+  "raw_gold_and_prediction_rows_opened": false,
+  "models_loaded": false,
+  "server_accessed": false,
+  "gpu_jobs_started": 0,
+  "new_entrypoints_implemented": false,
+  "files_sha256": {
+    "prepare_templates.py": "94e30ee8507f7cd4184ed3087d5b861f5bd2731a4146794b45733079d4116c70",
+    "same_state.template.json": "3afae716556d4ffe4e3db0dd2a891ca873f24a4363d308a042d31d47ddc1653c",
+    "preparation_audit.json": "8336bdce4af791a61e5984fac3ed09d37de3704d1a65b11874048c5cd2d4ab90",
+    "checkpoint_gate.template.json": "18c9a6b80a36f3d49ee6bace427ab89254639c1344a075b73f273c3ff5fb814c",
+    "public_recheck.template.json": "e03d1c52598ecba325201d27f6902fa2d87251ea2702f3e29957f9083f8a649a",
+    "README.md": "c602bbb9f68fcb87e3a91d5eb04d607521f3458375d36cb2259dcb6cf80dd1d0",
+    "historical_costs.json": "4b5a5eb77aa12d405c57cbc25fefc40bbf20a61b967754ca88d7c2ddb1d6fd24"
+  }
+}

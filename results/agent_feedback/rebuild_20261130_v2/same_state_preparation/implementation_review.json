@@ -1,0 +1,55 @@
+{
+  "schema": "rebuilt_same_state_implementation_review_v1",
+  "date": "2026-12-01",
+  "status": "prepared_pending_checkpoints",
+  "ready": false,
+  "source_files_sha256": {
+    "experiments/agent_feedback/rebuilt_same_state_runs.py": "38469cdef0459f2862658386f753355954a27ad16ce92d2f969ca0ff9726e584",
+    "experiments/agent_feedback/rebuilt_same_state_inference.py": "4ee75e04dc825e7d1735d2860de57d79ec9a9f00c1c3489a932449616c754258",
+    "tests/test_rebuilt_same_state_runs.py": "f83e78a500f91405b1a02969c6a6f9a54a7f6eb5281eb591ae3446f3fba864c9",
+    "tests/test_rebuilt_same_state_inference.py": "5e4fc8f093ff217716d4475a0e0e30f2d65dbf2b86738242c2cc43140d844ac9",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_preparation/README.md": "825dd2acb3600f1866cec0e43424331ed0630722340930f18a7087210550d18e",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_preparation/candidate.template.json": "7db311acffec0ea8930322b65864db33c02e1afc96a309a1c54e52fc1a84e7f3",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_preparation/budget_review.template.json": "cac24e4609f5be54fe349c1d32ea4e65b6aabccca3187662215e0266b8ece7d8"
+  },
+  "public_helper_current_sha256": "782d63c9e962314238b5eb46a508c8a6b7504d9a98c4943af2e11b606aaa813a",
+  "original_files_verified": 22,
+  "original_files_changed": [],
+  "validation": {
+    "command": "python3 -m unittest tests.test_rebuilt_same_state_runs tests.test_rebuilt_same_state_inference -q",
+    "passed_tests": 27,
+    "elapsed_seconds": 19.626,
+    "evidence_kind": "cpu_fixture",
+    "py_compile_passed": true,
+    "both_cli_help_passed": true
+  },
+  "independent_review": {
+    "agent": "historical_eval_costs",
+    "status": "passed_after_three_fixes",
+    "independent_test_count_at_review": 25,
+    "fixes": [
+      "guard diagnostic gold aliases before public shared-helper reads",
+      "retain full cohort and first dev probe pair against bound source evidence",
+      "pin original Linux archive and source-development identities"
+    ]
+  },
+  "server_accessed": false,
+  "gpu_used": false,
+  "real_model_loaded": false,
+  "real_question_gold_prediction_rows_opened": false,
+  "frozen_v1_or_public_files_modified": false,
+  "real_execution_binding_created": false,
+  "budget_reserved": false,
+  "round_cap_gpu_seconds": 32700,
+  "project_cap_gpu_hours": 72,
+  "remaining": [
+    "parent implementation review",
+    "actual checkpoint/runtime/budget freeze",
+    "Linux dev replay/token preflight",
+    "two-state real GPU probe",
+    "fixed I complete 2400-question collection",
+    "full eligible cohort binding",
+    "four complete A/C resume arms",
+    "original analysis CLI and interpretation"
+  ]
+}

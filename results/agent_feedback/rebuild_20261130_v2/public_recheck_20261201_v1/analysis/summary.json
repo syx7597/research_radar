@@ -1,0 +1,535 @@
+{
+  "schema": "rebuilt_four_arm_public_analysis_v1",
+  "questions": 2000,
+  "primary": {
+    "accuracy_delta_pp": 4.725,
+    "accuracy_delta_pp_ci": [
+      3.474375,
+      5.975
+    ],
+    "confidence_level": 0.95,
+    "questions": 2000,
+    "continuation_seeds": [
+      20261003,
+      20261004
+    ],
+    "replicates": 5000,
+    "bootstrap_seed": 20261003,
+    "method": "paired percentile bootstrap of questions, retaining both seed outcomes together",
+    "scope": "conditional on these two continuation checkpoints; shared initial model; no training-seed uncertainty",
+    "interval_assessment": "entirely_above_zero",
+    "A_mean_accuracy": 0.78775,
+    "C_mean_accuracy": 0.835
+  },
+  "evaluation_split": "project_holdout_not_official_hidden_test",
+  "arms": {
+    "A_20261003": {
+      "questions": 2000,
+      "correct": 1556,
+      "accuracy": 0.778,
+      "finished": 1779,
+      "finish_rate": 0.8895,
+      "failed_to_finish": 221,
+      "totals": {
+        "calls": 15639,
+        "input_tokens": 21307893,
+        "generated_tokens": 344032,
+        "invalid_calls": 3947,
+        "total_tokens": 21651925
+      },
+      "means": {
+        "calls": 7.8195,
+        "input_tokens": 10653.9465,
+        "generated_tokens": 172.016,
+        "invalid_calls": 1.9735,
+        "total_tokens": 10825.9625
+      },
+      "stop_reasons": {
+        "finished": 1779,
+        "call_budget": 221
+      }
+    },
+    "C_20261003": {
+      "questions": 2000,
+      "correct": 1664,
+      "accuracy": 0.832,
+      "finished": 1896,
+      "finish_rate": 0.948,
+      "failed_to_finish": 104,
+      "totals": {
+        "calls": 14560,
+        "input_tokens": 19442581,
+        "generated_tokens": 385656,
+        "invalid_calls": 1235,
+        "total_tokens": 19828237
+      },
+      "means": {
+        "calls": 7.28,
+        "input_tokens": 9721.2905,
+        "generated_tokens": 192.828,
+        "invalid_calls": 0.6175,
+        "total_tokens": 9914.1185
+      },
+      "stop_reasons": {
+        "finished": 1896,
+        "call_budget": 103,
+        "generation_budget": 1
+      }
+    },
+    "A_20261004": {
+      "questions": 2000,
+      "correct": 1595,
+      "accuracy": 0.7975,
+      "finished": 1807,
+      "finish_rate": 0.9035,
+      "failed_to_finish": 193,
+      "totals": {
+        "calls": 15230,
+        "input_tokens": 21403223,
+        "generated_tokens": 398831,
+        "invalid_calls": 2830,
+        "total_tokens": 21802054
+      },
+      "means": {
+        "calls": 7.615,
+        "input_tokens": 10701.6115,
+        "generated_tokens": 199.4155,
+        "invalid_calls": 1.415,
+        "total_tokens": 10901.027
+      },
+      "stop_reasons": {
+        "finished": 1807,
+        "call_budget": 190,
+        "generation_budget": 3
+      }
+    },
+    "C_20261004": {
+      "questions": 2000,
+      "correct": 1676,
+      "accuracy": 0.838,
+      "finished": 1908,
+      "finish_rate": 0.954,
+      "failed_to_finish": 92,
+      "totals": {
+        "calls": 14382,
+        "input_tokens": 19152787,
+        "generated_tokens": 380588,
+        "invalid_calls": 1221,
+        "total_tokens": 19533375
+      },
+      "means": {
+        "calls": 7.191,
+        "input_tokens": 9576.3935,
+        "generated_tokens": 190.294,
+        "invalid_calls": 0.6105,
+        "total_tokens": 9766.6875
+      },
+      "stop_reasons": {
+        "finished": 1908,
+        "call_budget": 92
+      }
+    }
+  },
+  "paired_comparisons": {
+    "C_vs_A_20261003": {
+      "evaluation_scope": "complete_fixed_gold",
+      "questions": 2000,
+      "coverage": 1.0,
+      "arms": {
+        "baseline": {
+          "questions": 2000,
+          "correct": 1556,
+          "accuracy": 0.778,
+          "finished": 1779,
+          "finish_rate": 0.8895,
+          "failed_to_finish": 221,
+          "totals": {
+            "calls": 15639,
+            "input_tokens": 21307893,
+            "generated_tokens": 344032,
+            "invalid_calls": 3947,
+            "total_tokens": 21651925
+          },
+          "means": {
+            "calls": 7.8195,
+            "input_tokens": 10653.9465,
+            "generated_tokens": 172.016,
+            "invalid_calls": 1.9735,
+            "total_tokens": 10825.9625
+          },
+          "stop_reasons": {
+            "finished": 1779,
+            "call_budget": 221
+          }
+        },
+        "candidate": {
+          "questions": 2000,
+          "correct": 1664,
+          "accuracy": 0.832,
+          "finished": 1896,
+          "finish_rate": 0.948,
+          "failed_to_finish": 104,
+          "totals": {
+            "calls": 14560,
+            "input_tokens": 19442581,
+            "generated_tokens": 385656,
+            "invalid_calls": 1235,
+            "total_tokens": 19828237
+          },
+          "means": {
+            "calls": 7.28,
+            "input_tokens": 9721.2905,
+            "generated_tokens": 192.828,
+            "invalid_calls": 0.6175,
+            "total_tokens": 9914.1185
+          },
+          "stop_reasons": {
+            "finished": 1896,
+            "call_budget": 103,
+            "generation_budget": 1
+          }
+        }
+      },
+      "paired_outcomes": {
+        "corrected": 185,
+        "regressed": 77,
+        "both_correct": 1479,
+        "both_wrong": 259,
+        "net_corrected": 108
+      },
+      "accuracy_delta_pp": 5.4,
+      "statistical_evidence": {
+        "method": "paired empirical question bootstrap, percentile interval with linear interpolation",
+        "replicates": 5000,
+        "seed": 20261003,
+        "confidence_level": 0.95,
+        "accuracy_delta_pp_ci": [
+          3.85,
+          6.95
+        ],
+        "interval_assessment": "entirely_above_zero",
+        "scope": "question-sampling uncertainty conditional on these checkpoints; no training-seed uncertainty or repeated-selection correction"
+      },
+      "token_accounting": "sum of all unpadded per-turn full prefills plus generated tokens including EOS; not generation-only tokens, GPU FLOPs, or elapsed time",
+      "interpretation": "Complete fixed project holdout; estimation only, no training or model selection follows. Failures remain in the denominator. Question bootstrap conditions on checkpoints."
+    },
+    "C_vs_A_20261004": {
+      "evaluation_scope": "complete_fixed_gold",
+      "questions": 2000,
+      "coverage": 1.0,
+      "arms": {
+        "baseline": {
+          "questions": 2000,
+          "correct": 1595,
+          "accuracy": 0.7975,
+          "finished": 1807,
+          "finish_rate": 0.9035,
+          "failed_to_finish": 193,
+          "totals": {
+            "calls": 15230,
+            "input_tokens": 21403223,
+            "generated_tokens": 398831,
+            "invalid_calls": 2830,
+            "total_tokens": 21802054
+          },
+          "means": {
+            "calls": 7.615,
+            "input_tokens": 10701.6115,
+            "generated_tokens": 199.4155,
+            "invalid_calls": 1.415,
+            "total_tokens": 10901.027
+          },
+          "stop_reasons": {
+            "finished": 1807,
+            "call_budget": 190,
+            "generation_budget": 3
+          }
+        },
+        "candidate": {
+          "questions": 2000,
+          "correct": 1676,
+          "accuracy": 0.838,
+          "finished": 1908,
+          "finish_rate": 0.954,
+          "failed_to_finish": 92,
+          "totals": {
+            "calls": 14382,
+            "input_tokens": 19152787,
+            "generated_tokens": 380588,
+            "invalid_calls": 1221,
+            "total_tokens": 19533375
+          },
+          "means": {
+            "calls": 7.191,
+            "input_tokens": 9576.3935,
+            "generated_tokens": 190.294,
+            "invalid_calls": 0.6105,
+            "total_tokens": 9766.6875
+          },
+          "stop_reasons": {
+            "finished": 1908,
+            "call_budget": 92
+          }
+        }
+      },
+      "paired_outcomes": {
+        "corrected": 162,
+        "regressed": 81,
+        "both_correct": 1514,
+        "both_wrong": 243,
+        "net_corrected": 81
+      },
+      "accuracy_delta_pp": 4.05,
+      "statistical_evidence": {
+        "method": "paired empirical question bootstrap, percentile interval with linear interpolation",
+        "replicates": 5000,
+        "seed": 20261003,
+        "confidence_level": 0.95,
+        "accuracy_delta_pp_ci": [
+          2.54875,
+          5.6
+        ],
+        "interval_assessment": "entirely_above_zero",
+        "scope": "question-sampling uncertainty conditional on these checkpoints; no training-seed uncertainty or repeated-selection correction"
+      },
+      "token_accounting": "sum of all unpadded per-turn full prefills plus generated tokens including EOS; not generation-only tokens, GPU FLOPs, or elapsed time",
+      "interpretation": "Complete fixed project holdout; estimation only, no training or model selection follows. Failures remain in the denominator. Question bootstrap conditions on checkpoints."
+    }
+  },
+  "descriptive_overlapping_groups": {
+    "reference_steps_le_5": {
+      "questions": 1364,
+      "correct": {
+        "A_20261003": 1110,
+        "C_20261003": 1172,
+        "A_20261004": 1129,
+        "C_20261004": 1177
+      },
+      "accuracy": {
+        "A_20261003": 0.8137829912023461,
+        "C_20261003": 0.8592375366568915,
+        "A_20261004": 0.8277126099706745,
+        "C_20261004": 0.8629032258064516
+      },
+      "C_minus_A_pp_by_seed": {
+        "20261003": 4.545454545454546,
+        "20261004": 3.5190615835777126
+      }
+    },
+    "reference_steps_gt_5": {
+      "questions": 636,
+      "correct": {
+        "A_20261003": 446,
+        "C_20261003": 492,
+        "A_20261004": 466,
+        "C_20261004": 499
+      },
+      "accuracy": {
+        "A_20261003": 0.7012578616352201,
+        "C_20261003": 0.7735849056603774,
+        "A_20261004": 0.7327044025157232,
+        "C_20261004": 0.7845911949685535
+      },
+      "C_minus_A_pp_by_seed": {
+        "20261003": 7.232704402515723,
+        "20261004": 5.188679245283019
+      }
+    },
+    "qualifier": {
+      "questions": 483,
+      "correct": {
+        "A_20261003": 312,
+        "C_20261003": 354,
+        "A_20261004": 316,
+        "C_20261004": 349
+      },
+      "accuracy": {
+        "A_20261003": 0.6459627329192547,
+        "C_20261003": 0.7329192546583851,
+        "A_20261004": 0.6542443064182195,
+        "C_20261004": 0.722567287784679
+      },
+      "C_minus_A_pp_by_seed": {
+        "20261003": 8.695652173913043,
+        "20261004": 6.832298136645963
+      }
+    },
+    "set_operation": {
+      "questions": 570,
+      "correct": {
+        "A_20261003": 418,
+        "C_20261003": 453,
+        "A_20261004": 431,
+        "C_20261004": 463
+      },
+      "accuracy": {
+        "A_20261003": 0.7333333333333333,
+        "C_20261003": 0.7947368421052632,
+        "A_20261004": 0.756140350877193,
+        "C_20261004": 0.8122807017543859
+      },
+      "C_minus_A_pp_by_seed": {
+        "20261003": 6.140350877192983,
+        "20261004": 5.614035087719298
+      }
+    },
+    "comparison_numeric_or_count": {
+      "questions": 873,
+      "correct": {
+        "A_20261003": 699,
+        "C_20261003": 743,
+        "A_20261004": 715,
+        "C_20261004": 751
+      },
+      "accuracy": {
+        "A_20261003": 0.8006872852233677,
+        "C_20261003": 0.8510882016036655,
+        "A_20261004": 0.8190148911798396,
+        "C_20261004": 0.8602520045819015
+      },
+      "C_minus_A_pp_by_seed": {
+        "20261003": 5.040091638029782,
+        "20261004": 4.123711340206185
+      }
+    }
+  },
+  "cost_distribution": {
+    "A_20261003": {
+      "calls": {
+        "p50": 5.0,
+        "p95": 24.0,
+        "max": 24
+      },
+      "input_tokens": {
+        "p50": 5953.5,
+        "p95": 39281.899999999994,
+        "max": 74032
+      },
+      "generated_tokens": {
+        "p50": 143.0,
+        "p95": 280.1999999999998,
+        "max": 1140
+      },
+      "total_tokens": {
+        "p50": 6089.0,
+        "p95": 39594.84999999999,
+        "max": 74788
+      },
+      "invalid_calls": {
+        "p50": 0.0,
+        "p95": 20.0,
+        "max": 23
+      }
+    },
+    "C_20261003": {
+      "calls": {
+        "p50": 6.0,
+        "p95": 24.0,
+        "max": 24
+      },
+      "input_tokens": {
+        "p50": 6575.5,
+        "p95": 37736.34999999999,
+        "max": 58222
+      },
+      "generated_tokens": {
+        "p50": 152.5,
+        "p95": 504.1999999999998,
+        "max": 2048
+      },
+      "total_tokens": {
+        "p50": 6730.0,
+        "p95": 38071.599999999984,
+        "max": 58869
+      },
+      "invalid_calls": {
+        "p50": 0.0,
+        "p95": 2.0,
+        "max": 23
+      }
+    },
+    "A_20261004": {
+      "calls": {
+        "p50": 5.0,
+        "p95": 24.0,
+        "max": 24
+      },
+      "input_tokens": {
+        "p50": 5866.0,
+        "p95": 44105.15,
+        "max": 69715
+      },
+      "generated_tokens": {
+        "p50": 142.0,
+        "p95": 680.2499999999998,
+        "max": 2048
+      },
+      "total_tokens": {
+        "p50": 6004.5,
+        "p95": 44493.8,
+        "max": 70872
+      },
+      "invalid_calls": {
+        "p50": 0.0,
+        "p95": 14.0,
+        "max": 23
+      }
+    },
+    "C_20261004": {
+      "calls": {
+        "p50": 6.0,
+        "p95": 19.0,
+        "max": 24
+      },
+      "input_tokens": {
+        "p50": 6451.5,
+        "p95": 32925.09999999991,
+        "max": 67597
+      },
+      "generated_tokens": {
+        "p50": 151.0,
+        "p95": 473.4499999999996,
+        "max": 1546
+      },
+      "total_tokens": {
+        "p50": 6617.5,
+        "p95": 33390.1499999999,
+        "max": 68263
+      },
+      "invalid_calls": {
+        "p50": 0.0,
+        "p95": 3.0,
+        "max": 21
+      }
+    }
+  },
+  "model_selection": false,
+  "automatic_next_round": false,
+  "group_inference": "descriptive only; no subgroup winner selection or multiplicity-adjusted claims",
+  "P_policy": "Original historical reference remains separate; no new P result produced.",
+  "interpretation": "Question-paired uncertainty conditions on four fixed checkpoints sharing I and corpus.",
+  "evidence_kind": "real_model",
+  "protocol_sha256": "eb150bbf00f089cf86fb14eea4221b4fe24c0573323eb736aa53816f5c404d94",
+  "checkpoint_identities": {
+    "A_20261003": "74eb66331929a9d05f2de13f8f0ac5cbfd7ab446446bd4f6daac04193a96468d",
+    "C_20261003": "c1d349c81f4faaab7f37e2962bf7b0be20e7042c8eaf9c2d2ff5d56f19584531",
+    "A_20261004": "f75073ada22c9d450af5a048c1ea81980f8409c66c4ac2e86f59ec20a81ae4e4",
+    "C_20261004": "5e58656e91e7529481f428ff101f114f957b42b2f70e8ab72f2ae4a59c04961a"
+  },
+  "execution_audit_sha256": "4186bea6b20035848dd64f1ccd36f0126f3ea0484a8c4b958cf7252daf0f39d3",
+  "original_outputs_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/A_20261003.jsonl": "7a71fffcd69a10290a353a8f1c9da9bd3b3257bebcf9a704a7c651380f5731ef",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/A_20261003.runtime.json": "1161e5aef9e377969105f54b48c431c76842f5780dd9c4c06fe27d40110aee82",
+    "results/agent_feedback/jobs/public_recheck_20261201_v1_generate_A_20261003.json": "e59d6afd4189e2afa0dc282b713562fb54fa645a7de85e1f7a070092c885fa4b",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/C_20261003.jsonl": "7b5e95af81415d0f3d8bae96b5b25c443fdf93d6d1d7740bc4debf9ac99e3260",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/C_20261003.runtime.json": "c6879af3f63434f8807bff15a87e7626bed524857a8a66c4fa738e5dd6227c51",
+    "results/agent_feedback/jobs/public_recheck_20261201_v1_generate_C_20261003.json": "c9d72eb3473b2add11fde99f6a0a967d222f125a5b47575b37ab3f75f272235b",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/A_20261004.jsonl": "8fb215b45cab06a0578f3aa25b1c62b2905893363357e624bfc63cf4e729f13b",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/A_20261004.runtime.json": "17f4e902360bd11318831ea7f73c55499b84261ff121a61f307c9eb6d9771d5d",
+    "results/agent_feedback/jobs/public_recheck_20261201_v1_generate_A_20261004.json": "b3709ed35ac133a48cb5b9a0ab8ae91915942ede46a3f9e1832fcf1a96e764f7",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/C_20261004.jsonl": "f06602c603334317396417a261e1583b93a7a89956704d20e2c8d466bee4d561",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/C_20261004.runtime.json": "95a38a87674da40b50e4ffcda5397f56ff0e7280b4b0a8527c608a426f570938",
+    "results/agent_feedback/jobs/public_recheck_20261201_v1_generate_C_20261004.json": "a6123c3a75289891d1b2976c648e20487c21fcfda4742ab2bee4f9404bb72a38"
+  },
+  "gold_sha256": "05ae200a046a9007ee7b89e151a245c050977b40df8af9d4d176c3145e71b2db"
+}

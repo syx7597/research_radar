@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "AI /root",
+  "status": "approved_and_registered_sequence_launched",
+  "source_files_sha256": {
+    "experiments/agent_feedback/rebuilt_same_state_runs.py": "38469cdef0459f2862658386f753355954a27ad16ce92d2f969ca0ff9726e584",
+    "experiments/agent_feedback/rebuilt_same_state_inference.py": "4ee75e04dc825e7d1735d2860de57d79ec9a9f00c1c3489a932449616c754258",
+    "tests/test_rebuilt_same_state_runs.py": "f83e78a500f91405b1a02969c6a6f9a54a7f6eb5281eb591ae3446f3fba864c9",
+    "tests/test_rebuilt_same_state_inference.py": "5e4fc8f093ff217716d4475a0e0e30f2d65dbf2b86738242c2cc43140d844ac9",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_preparation/README.md": "e870041ecd43d453c684ed6ec5037efde0351533c4300c14701b166b945d0d8a",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_preparation/candidate.template.json": "7db311acffec0ea8930322b65864db33c02e1afc96a309a1c54e52fc1a84e7f3",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_preparation/budget_review.template.json": "cac24e4609f5be54fe349c1d32ea4e65b6aabccca3187662215e0266b8ece7d8"
+  },
+  "local_cpu_tests_passed": 27,
+  "linux_cpu_tests_passed": 27,
+  "old_linux_development_states_preflight_passed": 138,
+  "checks": [
+    "new ordinary-account checkpoint bindings and original analysis reuse",
+    "complete fixed pool collection before offline reference construction",
+    "normal/divergent shared remaining budget and identical four-arm states",
+    "all eligible pairs retained before A/C continuation",
+    "real bounded two-state probe before collection",
+    "per-job deadlines and inherited shared budget lock",
+    "frozen inputs preserved and complete replay before scoring"
+  ],
+  "review_scope": "Root code review and CPU tests; prior implementation review retained. This record does not claim a new independent subagent review.",
+  "gpu_probe_replay_passed": true
+}

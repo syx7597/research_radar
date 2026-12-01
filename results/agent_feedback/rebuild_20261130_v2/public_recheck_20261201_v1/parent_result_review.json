@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "AI /root",
+  "status": "passed",
+  "implementation": "Standalone stdlib recount; production statistics functions not imported",
+  "source_hashes_verified": 33,
+  "questions": 2000,
+  "prediction_rows": 8000,
+  "recount": {
+    "A_20261003": {
+      "correct": 1556,
+      "totals": {
+        "calls": 15639,
+        "input_tokens": 21307893,
+        "generated_tokens": 344032,
+        "invalid_calls": 3947,
+        "total_tokens": 21651925
+      },
+      "stop_reasons": {
+        "finished": 1779,
+        "call_budget": 221
+      }
+    },
+    "C_20261003": {
+      "correct": 1664,
+      "totals": {
+        "calls": 14560,
+        "input_tokens": 19442581,
+        "generated_tokens": 385656,
+        "invalid_calls": 1235,
+        "total_tokens": 19828237
+      },
+      "stop_reasons": {
+        "finished": 1896,
+        "call_budget": 103,
+        "generation_budget": 1
+      }
+    },
+    "A_20261004": {
+      "correct": 1595,
+      "totals": {
+        "calls": 15230,
+        "input_tokens": 21403223,
+        "generated_tokens": 398831,
+        "invalid_calls": 2830,
+        "total_tokens": 21802054
+      },
+      "stop_reasons": {
+        "finished": 1807,
+        "call_budget": 190,
+        "generation_budget": 3
+      }
+    },
+    "C_20261004": {
+      "correct": 1676,
+      "totals": {
+        "calls": 14382,
+        "input_tokens": 19152787,
+        "generated_tokens": 380588,
+        "invalid_calls": 1221,
+        "total_tokens": 19533375
+      },
+      "stop_reasons": {
+        "finished": 1908,
+        "call_budget": 92
+      }
+    }
+  },
+  "pairs": {
+    "20261003": {
+      "outcomes": {
+        "corrected": 185,
+        "regressed": 77,
+        "both_correct": 1479,
+        "both_wrong": 259,
+        "net_corrected": 108
+      },
+      "ci": [
+        3.85,
+        6.95
+      ]
+    },
+    "20261004": {
+      "outcomes": {
+        "corrected": 162,
+        "regressed": 81,
+        "both_correct": 1514,
+        "both_wrong": 243,
+        "net_corrected": 81
+      },
+      "ci": [
+        2.54875,
+        5.6
+      ]
+    }
+  },
+  "primary": {
+    "delta_pp": 4.725,
+    "ci": [
+      3.474375,
+      5.975
+    ]
+  },
+  "summary_sha256": "ae8b4c37cf3fa23d1cb5d3eefb9613ac94539c5548c8ab361e981ea9c641e261",
+  "reviewer_script_sha256": "4c50632d0a0409aed953ada1c0c63069f96797fec0f7c4b9a77d4af746917eed",
+  "scope": "Verifies scoring aggregates, cost counters and paired statistics; execution replay is separately recorded by the Linux executor."
+}

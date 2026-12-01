@@ -1,0 +1,51 @@
+{
+  "schema": "rebuilt_public_implementation_review_v1",
+  "date": "2026-11-30",
+  "status": "prepared_pending_checkpoints",
+  "ready": false,
+  "review_status": "local_code_and_CPU_tests_complete_pending_parent_review",
+  "entry": "experiments.agent_feedback.rebuilt_public_runs",
+  "source_files_sha256": {
+    "experiments/agent_feedback/rebuilt_public_runs.py": "782d63c9e962314238b5eb46a508c8a6b7504d9a98c4943af2e11b606aaa813a",
+    "tests/test_rebuilt_public_runs.py": "e4009e5c23485113fe781faa46dd2f15bf4807d1259a5fae89ffb8cd3d88a95d",
+    "tests/test_rebuilt_public_analysis.py": "643247f7b37a421bfe8829e31f5d6d2b506425af7cbf30d10450681ec4ee954f",
+    "results/agent_feedback/rebuild_20261130_v2/evaluation_preparation/PUBLIC_RECHECK_IMPLEMENTATION.md": "cd341d6d17ea9d3d95c47fbb61b9508c466efc1953a9edac68649b381e44549f",
+    "results/agent_feedback/rebuild_20261130_v2/evaluation_preparation/budget_review.template.json": "16852acc5939c005b9c5d09dda3270631a81499837b86da0cef08c8101dd69fa"
+  },
+  "frozen_source_check": {
+    "checked": 22,
+    "changed": []
+  },
+  "validation": {
+    "command": "python3 -m unittest tests.test_rebuilt_public_runs tests.test_rebuilt_public_analysis -q",
+    "passed_tests": 33,
+    "elapsed_seconds": 3.849,
+    "evidence_kind": "cpu_fixture",
+    "real_data_rows_opened": false,
+    "real_model_runs": 0,
+    "gpu_jobs_started": 0
+  },
+  "independent_review": {
+    "agent": "historical_eval_costs",
+    "status": "passed_after_fixes",
+    "resolved_findings": [
+      "atomic first job metadata publication",
+      "question and prediction aliases blocked before gold access"
+    ],
+    "supervisor_parent_exit_lease_review": "static source review; no actual server process failure test"
+  },
+  "real_binding_created": false,
+  "budget_reserved": false,
+  "proposed_stage_cap_gpu_hours": 10.5,
+  "project_cap_gpu_hours": 72,
+  "remaining": [
+    "parent code review",
+    "all five completed checkpoint and backup identities",
+    "fresh cross-task budget review",
+    "server runtime freeze",
+    "fixed original first-eight development probe",
+    "four complete 2000-question generation runs",
+    "question-only replay then scoring"
+  ],
+  "same_state_scope": "preparation checklist only; no new same-state code, launch or change of protocol"
+}

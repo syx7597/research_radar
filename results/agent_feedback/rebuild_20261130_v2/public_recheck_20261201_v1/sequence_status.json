@@ -1,0 +1,45 @@
+{
+  "schema": "public_recheck_sequence_v1",
+  "status": "completed",
+  "controller_pid": 27071,
+  "started_at": 1796055900.3322997,
+  "protocol_sha256": "eb150bbf00f089cf86fb14eea4221b4fe24c0573323eb736aa53816f5c404d94",
+  "launcher_sha256": "ba30424bffe9abc18858c0fdf0331ff0c400c38aa08827dc1b5f16f62810a4ef",
+  "stages": {
+    "generate": {
+      "pid": 27072,
+      "command": [
+        "/home/yxsong/research_radar/.venv/bin/python",
+        "-u",
+        "-m",
+        "experiments.agent_feedback.rebuilt_public_runs",
+        "generate",
+        "--protocol",
+        "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/protocol.json",
+        "--gpus",
+        "0,1,2,3"
+      ],
+      "started_at": 1796055900.334154,
+      "returncode": 0,
+      "finished_at": 1796063778.7324836
+    },
+    "analyze": {
+      "pid": 27859,
+      "command": [
+        "/home/yxsong/research_radar/.venv/bin/python",
+        "-u",
+        "-m",
+        "experiments.agent_feedback.rebuilt_public_runs",
+        "analyze",
+        "--protocol",
+        "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/protocol.json"
+      ],
+      "started_at": 1796063778.734244,
+      "returncode": 0,
+      "finished_at": 1796063956.520483
+    }
+  },
+  "phase": "analysis_completed",
+  "heartbeat_at": 1796063948.7454734,
+  "finished_at": 1796063956.5204926
+}

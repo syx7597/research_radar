@@ -1,0 +1,28 @@
+{
+  "questions": 2000,
+  "correct": 1595,
+  "accuracy": 0.7975,
+  "finished": 1807,
+  "finish_rate": 0.9035,
+  "failed_to_finish": 193,
+  "totals": {
+    "calls": 15230,
+    "input_tokens": 21403223,
+    "generated_tokens": 398831,
+    "invalid_calls": 2830,
+    "total_tokens": 21802054
+  },
+  "means": {
+    "calls": 7.615,
+    "input_tokens": 10701.6115,
+    "generated_tokens": 199.4155,
+    "invalid_calls": 1.415,
+    "total_tokens": 10901.027
+  },
+  "stop_reasons": {
+    "finished": 1807,
+    "call_budget": 190,
+    "generation_budget": 3
+  },
+  "evidence_kind": "real_model"
+}

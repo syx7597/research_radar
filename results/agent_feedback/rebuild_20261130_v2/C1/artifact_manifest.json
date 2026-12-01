@@ -1,0 +1,57 @@
+{
+  "schema": "recreated_adapter_artifact_v1",
+  "model": "C1",
+  "output": "results/agent_feedback/rebuild_20261130_v2/C1",
+  "files": [
+    {
+      "path": "model/README.md",
+      "bytes": 5206,
+      "sha256": "56df1aadf887f0afe22ff63853fb6c21bcb3a4ab5069fa61a3e10691e62476aa"
+    },
+    {
+      "path": "model/adapter_config.json",
+      "bytes": 1182,
+      "sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807"
+    },
+    {
+      "path": "model/adapter_model.safetensors",
+      "bytes": 119801528,
+      "sha256": "c1d349c81f4faaab7f37e2962bf7b0be20e7042c8eaf9c2d2ff5d56f19584531"
+    },
+    {
+      "path": "model/chat_template.jinja",
+      "bytes": 2507,
+      "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+    },
+    {
+      "path": "model/tokenizer.json",
+      "bytes": 11421892,
+      "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+    },
+    {
+      "path": "model/tokenizer_config.json",
+      "bytes": 692,
+      "sha256": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95"
+    },
+    {
+      "path": "model/training_args.bin",
+      "bytes": 4856,
+      "sha256": "b74601cca007440d2b8917e7fd6f1f2b96bf38ddca24688b1ddd0fe1bdaa2c53"
+    },
+    {
+      "path": "input_manifest.json",
+      "bytes": 1610,
+      "sha256": "40b4775bdbb6721c384d682abc276abaf9a138d67497864a76ce83c1acf129b4"
+    },
+    {
+      "path": "run_result.json",
+      "bytes": 619,
+      "sha256": "c6c3716197626175d40b4fc5b5923259a6e119929d34039452f4706fde382d67"
+    }
+  ],
+  "old_adapter_sha256": "0ef6ceeb8704b064b1503b6ee208687aea8e71b6844a66f27f66b452ba5a9e33",
+  "new_adapter_sha256": "c1d349c81f4faaab7f37e2962bf7b0be20e7042c8eaf9c2d2ff5d56f19584531",
+  "adapter_bytes_match_old": false,
+  "training_result_validated": true,
+  "identity_rule": "New run identity retained; historical outputs are unchanged."
+}

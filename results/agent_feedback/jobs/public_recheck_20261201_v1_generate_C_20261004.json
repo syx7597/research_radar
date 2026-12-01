@@ -1,0 +1,32 @@
+{
+  "name": "public_recheck_20261201_v1_generate_C_20261004",
+  "supervisor_pid": 27140,
+  "child_pid": 27175,
+  "user": "yxsong",
+  "uid": 1001,
+  "gpus": [
+    3
+  ],
+  "command": [
+    "/home/yxsong/research_radar/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.agent_feedback.rebuilt_public_runs",
+    "child",
+    "--protocol",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/protocol.json",
+    "--stage",
+    "generate",
+    "--arm",
+    "C_20261004"
+  ],
+  "started_at": 1796055933.2730067,
+  "heartbeat_at": 1796062317.139107,
+  "finished_at": 1796062320.7927396,
+  "status": "completed",
+  "protocol_sha256": "eb150bbf00f089cf86fb14eea4221b4fe24c0573323eb736aa53816f5c404d94",
+  "evidence_kind": "real_model",
+  "cap_gpu_seconds": 9000,
+  "returncode": 0,
+  "gpu_seconds": 6387.519732952118
+}

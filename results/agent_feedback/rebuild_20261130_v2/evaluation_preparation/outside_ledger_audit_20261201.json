@@ -1,0 +1,517 @@
+{
+  "baseline_runtime_metadata_checked": 127,
+  "all_original_metadata_unchanged": true,
+  "new_other_ledger_candidates": [],
+  "agent_ledger_gpu_seconds": 102561.52104020119,
+  "active_project_jobs": [],
+  "checks": [
+    {
+      "path": "results/agent_feedback/clean_dev_seed20261004.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/clean_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/clean_feedback_masked_dev_seed20261004.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/clean_feedback_masked_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/clean_grpo_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/clean_holdout_seed20261004.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/clean_holdout_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/inference_smoke_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/initial_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/initial_train_v1_shard0.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/initial_train_v1_shard1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/program_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/program_holdout_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/recovery_dev_seed20261004.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/recovery_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/recovery_feedback_masked_dev_seed20261004.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/recovery_feedback_masked_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/recovery_grpo_dev_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/recovery_holdout_seed20261004.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/agent_feedback/recovery_holdout_v1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/pilot_bart5k_seed20260926/dev_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/pilot_bart5k_seed20260926/dev_part0.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/pilot_bart5k_seed20260926/dev_part1.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/pilot_bart5k_seed20260926/reranker_train_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/pilot_bart5k_seed20260926/reranker_train_part2.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/pilot_bart5k_seed20260926/reranker_train_part3.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/calibration_global.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/calibration_global_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/calibration_local.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/calibration_local_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/dev_beam8_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/dev_beam8_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/dev_global.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/dev_global_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/dev_local.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/dev_local_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_beam4_part0.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_beam4_part1.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_beam8_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_beam8_part0.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_beam8_part1.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_global.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_global_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_local.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/holdout_local_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/runs/local_replication/calibration_global.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/runs/local_replication/calibration_local.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/runs/local_replication/dev_global.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/runs/local_replication/dev_local.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam4_part0.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam4_part1.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam4_part2.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam4_part3.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part0.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part0_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part1.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part1_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part2.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part2_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part3.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_beam8_part3_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_global.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_global_part0.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_global_part1.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_global_part2.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_global_part3.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_global_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_local.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_local_part0.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_local_part1.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_local_part2.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_local_part3.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/query_repair/v2/val_local_scored.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/attempt1/diagnosis/smoke20/constrained4_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/attempt1/smoke20/constrained4_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/attempt1/smoke20/plain4_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/attempt1/smoke20/plain8_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/budget.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/dev500/constrained4_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/dev500/constrained4_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/dev500/plain4_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/dev500/plain4_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/dev500/plain8_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/dev500/plain8_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/smoke20/constrained4_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/smoke20/constrained4_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/smoke20/plain4_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/smoke20/plain4_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/smoke20/plain8_executed.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/condition_consistency/schema_pilot/smoke20/plain8_generated.jsonl.meta.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/development_probe_v1/A1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/development_probe_v1/A2.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/development_probe_v1/C1.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/development_probe_v1/C2.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/development_probe_v1/P.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/A1_after.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/A1_before.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/A2_after.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/A2_before.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/C1_after.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/C1_before.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/C2_after.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/C2_before.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/P_after.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/interface_adapt_v1/evaluation/P_before.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/A1_en.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/A1_zh.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/A2_en.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/A2_zh.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/C1_en.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/C1_zh.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/C2_en.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/C2_zh.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/P_en.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/lookup_probe_v1/P_zh.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/A1.answers.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/A1.selection.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/A2.answers.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/A2.selection.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/C1.answers.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/C1.selection.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/C2.answers.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/C2.selection.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/P.answers.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/P.selection.runtime.json",
+      "sha256_matches": true
+    },
+    {
+      "path": "results/radar_domain/source_eval_v1/RAG.answers.runtime.json",
+      "sha256_matches": true
+    }
+  ]
+}

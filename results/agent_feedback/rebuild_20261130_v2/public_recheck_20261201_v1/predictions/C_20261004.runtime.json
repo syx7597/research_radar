@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "seconds": 6363.012523933001,
+  "totals": {
+    "calls": 14382,
+    "input_tokens": 19152787,
+    "generated_tokens": 380588,
+    "total_tokens": 19533375,
+    "invalid_calls": 1221,
+    "questions": 2000
+  },
+  "source_questions": 2000,
+  "selected_questions": 2000,
+  "token_accounting": "input_tokens sums unpadded full prefills on every turn; generated_tokens includes EOS, excludes batch padding; total_tokens is their sum. Inference recomputes prior history per turn; this is not GPU FLOPs or allocated padding cost.",
+  "config": {
+    "command": "generate",
+    "model": "models/qwen2.5-3b-instruct",
+    "adapter": "results/agent_feedback/rebuild_20261130_v2/C2/model",
+    "questions": "data/agent_feedback/holdout.questions.jsonl",
+    "output": "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/C_20261004.jsonl",
+    "kb": "datasets/kqa_pro/kb.json",
+    "batch_size": 8,
+    "seed": 20261003,
+    "max_context": 8192,
+    "max_generated": 2048,
+    "program": false,
+    "offset": 0,
+    "limit": 0
+  }
+}

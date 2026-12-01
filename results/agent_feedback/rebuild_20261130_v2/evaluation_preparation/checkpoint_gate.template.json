@@ -1,0 +1,195 @@
+{
+  "schema": "rebuilt_checkpoint_gate_template_v1",
+  "status": "prepared_pending_checkpoints",
+  "ready": false,
+  "date": "2026-11-30",
+  "source_rebuild_plan": "results/agent_feedback/rebuild_20261130_v2/plan.json",
+  "source_rebuild_plan_sha256": "c453f4185fe5f48b43494e8c579ffb411dac87ceb774ff9f852e2cb2757b6bfe",
+  "base_repository": "Qwen/Qwen2.5-3B-Instruct",
+  "base_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "base_expected_files": [
+    {
+      "path": "models/qwen2.5-3b-instruct/config.json",
+      "expected_sha256": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/generation_config.json",
+      "expected_sha256": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/merges.txt",
+      "expected_sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/model-00001-of-00002.safetensors",
+      "expected_sha256": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/model-00002-of-00002.safetensors",
+      "expected_sha256": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/model.safetensors.index.json",
+      "expected_sha256": "bc8aaa0c87d4335177e01c765f1de0db81661c67c1a72fbfb0d521b09f5ddc56"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/tokenizer.json",
+      "expected_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/tokenizer_config.json",
+      "expected_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+    },
+    {
+      "path": "models/qwen2.5-3b-instruct/vocab.json",
+      "expected_sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  ],
+  "base_server_reverification": null,
+  "runtime": {
+    "expected_user": "yxsong",
+    "remote_project": "/home/yxsong/research_radar",
+    "python_executable": "/home/yxsong/research_radar/.venv/bin/python",
+    "observed_python_realpath": null,
+    "observed_python_version": null,
+    "python_major_minor": [
+      3,
+      10
+    ],
+    "python_hash_seed": "20261003",
+    "required_core_versions": {
+      "torch": "2.6.0+cu124",
+      "transformers": "5.18.0",
+      "peft": "0.21.2",
+      "tokenizers": "0.23.2",
+      "accelerate": "1.15.0",
+      "trl": "1.14.1"
+    },
+    "observed_versions": null,
+    "observed_environment_freeze_sha256": null,
+    "expected_environment_lock": "reports/server_restore_20261130/requirements-linux.lock",
+    "expected_environment_lock_sha256": "dade914d106be446306b0c150cbf65efdef337da6362a4ff7ca38ed0c312b1bc",
+    "idle_gpu_indices_at_launch": null,
+    "runtime_preflight_record": null,
+    "identity_rule": "Check a registered ordinary account, absolute managed interpreter identity and real package versions; preserve the hash seed. Do not impersonate syx or create an old-path symlink to bypass checks."
+  },
+  "models": {
+    "I": {
+      "role_label": "I",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/I/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/I/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/I/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/I/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/I/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "20f66d6bb3ca48beef046b36aa1c20269be3cd5804610c639c8b527906e82b10",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "A1": {
+      "role_label": "A_20261003",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/A1/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/A1/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/A1/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/A1/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/A1/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "69a5f6626cb8c8b9c174e3adfbacd787b279795481442560331a74a6cf5cbc8d",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "C1": {
+      "role_label": "C_20261003",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/C1/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/C1/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/C1/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/C1/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/C1/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "0ef6ceeb8704b064b1503b6ee208687aea8e71b6844a66f27f66b452ba5a9e33",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "A2": {
+      "role_label": "A_20261004",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/A2/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/A2/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/A2/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/A2/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/A2/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "be86b48a6283162de82ffc60cc8165336fdc3197f466c4b96adee7e565655cb5",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    },
+    "C2": {
+      "role_label": "C_20261004",
+      "directory": "results/agent_feedback/rebuild_20261130_v2/C2/model",
+      "training_input_manifest": "results/agent_feedback/rebuild_20261130_v2/C2/input_manifest.json",
+      "training_result": "results/agent_feedback/rebuild_20261130_v2/C2/run_result.json",
+      "artifact_manifest": "results/agent_feedback/rebuild_20261130_v2/C2/artifact_manifest.json",
+      "local_backup_verification": "results/agent_feedback/rebuild_20261130_v2/C2/backup_verification.json",
+      "expected_old_adapter_weight_sha256": "2c1ea7ff5004668ce033f6399f3810935f2a12bbc346a0d27c46bb7a907cb0e3",
+      "expected_old_adapter_config_sha256": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+      "observed_adapter_weight_sha256": null,
+      "observed_adapter_config_sha256": null,
+      "observed_artifact_manifest_sha256": null,
+      "observed_training_input_manifest_sha256": null,
+      "observed_training_result_sha256": null,
+      "local_and_server_identity_verified": false,
+      "identity_classification": null
+    }
+  },
+  "shared_initial_adapter_verified_across_four_arms": false,
+  "matched_data_order_and_supervision_verified": false,
+  "comparison_branch": null,
+  "branches": {
+    "all_five_exact_and_runtime_probe_consistent": {
+      "condition": "I and all four A/C adapter weights and config hashes equal historical bindings; backbone, tokenizer and execution semantics verified, plus fixed development probe shows no unresolved runtime drift.",
+      "action": "Retain the existing historical complete-question results with their original run identities. A new full 2000-question rerun need not be automatic. Proceed to the newly bound same-state protocol after the required Linux/state/GPU preflight.",
+      "claim": "Payload identity and a runtime probe do not constitute a newly executed full 2000-question replication."
+    },
+    "any_AC_changed_or_runtime_drift": {
+      "condition": "Any A/C inference identity differs, or fixed development probe exposes runtime divergence requiring new full-run characterization.",
+      "action": "Run one newly bound four-arm complete 2000-question comparison; regenerate all four under the same restored runtime; keep original results separate."
+    },
+    "I_changed_only": {
+      "condition": "All A/C payloads match and the fixed development runtime probe is consistent, but rebuilt collector I differs.",
+      "action": "Historical A/C results remain historical evidence; bind this new I and collect the fixed 2400-question pool afresh. Record that the conditional failure-state population belongs to this collector."
+    },
+    "partial_or_unverified": {
+      "condition": "Any required completion, shared-I lineage, backup or hash evidence is missing.",
+      "action": "Keep prepared_pending_checkpoints; do not launch a partial comparison."
+    }
+  },
+  "pending_fields": [
+    "all observed model/config/report hashes",
+    "completed job and backup verification for I and four A/C",
+    "actual shared-I lineage in all four continuation manifests",
+    "runtime realpath/version/import checks",
+    "current total budget and device availability",
+    "final identity branch and signed runtime binding"
+  ],
+  "new_model_scores": null,
+  "gpu_jobs_started": 0
+}
