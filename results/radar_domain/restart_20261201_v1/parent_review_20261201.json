@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "AI /root",
+  "status": "approved_pending_complete_same_state_results",
+  "local_cpu_tests_passed": 22,
+  "linux_cpu_tests_passed": 22,
+  "deployed_source_sha256": {
+    "experiments/radar_domain/restarted_runs.py": "a4035f3f39e4310340810d55510b2eab6d69101f1dece87466c2ff0976868ab9",
+    "tests/test_restarted_domain_runs.py": "c37235df749a2b118c7767eb116188e91a18f6539ed9ea1017dff0a9b999106c",
+    "tests/test_restarted_domain_gate.py": "6766e79370e14eed02ba9213aac064fee71b7338b914e478c19dc561a6bc4265",
+    "scripts/radar_restart_20261201/training_entry.py": "5183d7bd2b228763a758a1ac9070fe38c76ce894d7df50cf1a4e7d4cebf57c32",
+    "scripts/radar_restart_20261201/prepare.py": "f4273cbe20d017b290e20f129b6cf8384d2f2672892888e2d47ac2c6b4ed21fa",
+    "scripts/same_state_recheck_20261201/verify_results.py": "d252e2169a451d4d9b4a6c55900cf82057342e8e66145e7748e502a71f7c849d"
+  },
+  "all_deployed_hashes_match": true,
+  "actual_run_binding_created": false,
+  "domain_gpu_jobs_started": 0,
+  "reviewed": [
+    "fixed seven tasks and unchanged training recipe",
+    "complete public diagnostic plus independent recount before freeze",
+    "explicit repair proof verification",
+    "shared project accounting without inner-ledger double counting",
+    "full owned process-group cleanup and ledger retention",
+    "actual generation coverage and prior-stage/inner-job identity"
+  ],
+  "next": "Finish the public same-state experiment, transfer its verified independent review, freeze the current domain binding, then run train_I."
+}

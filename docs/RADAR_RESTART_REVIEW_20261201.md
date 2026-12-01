@@ -105,3 +105,23 @@ CPU数据加载通过说明训练入口和准备格式可衔接。真实最长�
 7. 完成新36题真人来源核查；旧96题中的24题抽查另行记账。固定模型后分别完成24题基础评价与12题组合评价，形成应用结果并收束。
 
 本轮审阅在上述结论处交付。新配置、训练导入适配和CPU加载验证已经完成；全项目外层控制、实际GPU运行、开发决策及最终真人评分门槛分别保留其待完成状态。本文不新增训练算法、题集或研究分支。
+
+## 同日接续实现交付
+
+在上述审阅后，按主代理追加任务新增[`restarted_runs.py`](../experiments/radar_domain/restarted_runs.py)，仅提供`freeze`与固定7项`run --task`入口；内部child/supervisor负责既定任务执行。原`table_*`、新7配置、原数据及账本均保持。
+
+冻结与每次启动均要求完整同状态分析及对应独立复算passed。若该结果包含操作性补跑，则重新核验补跑准入、原三臂及失败记录、补跑脚本和完整结果链；原sequence保留failed时，以经过核验的分析完成和补跑证明准入。运行绑定包含真实普通账号、受管解释器、源代码、配置、基础模型及训练准备。
+
+每个任务在一个外层受监督进程组中依次执行CUDA预检和主任务，计入公共jobs账本并持共享预算锁；旧领域账本继续限制8小时，其费用不二次加入项目总账。外层按当前登记的跨任务基线及增量核对72小时，同时限制领域累计8小时。worker退出后仍检查同组后裔；清理完成前保留账本和预算锁。
+
+本地22项CPU合成测试全部通过，包括独立复核与补跑证明门、固定配置、7项显式任务、费用／锁／调用身份、部分产物保留，以及worker先退出且孙进程忽略TERM时的完整进程组清理。独立AI代码复核通过。记录见[`controller_review.json`](../results/radar_domain/restart_20261201_v1/controller_review.json)。
+
+控制层已经实现，真实运行绑定仍未冻结；未启动任何域内GPU任务。下一步由主代理审阅部署，等待同状态完整结果与复核工件后，先显式执行I训练，再显式执行I开发。配对数据准备与评分调用原CPU CLI；最终24／12题命令和真人评分准入仍留待开发决策阶段固化。
+
+```bash
+PYTHONHASHSEED=20261003 .venv/bin/python -m experiments.radar_domain.restarted_runs freeze
+PYTHONHASHSEED=20261003 .venv/bin/python -m experiments.radar_domain.restarted_runs run --task train_I
+PYTHONHASHSEED=20261003 .venv/bin/python -m experiments.radar_domain.restarted_runs run --task generate_I_dev
+```
+
+这些是审阅后的调用入口，本次没有执行。其余可选任务为`generate_I_train`、`train_A`、`train_C`、`generate_A_dev`、`generate_C_dev`；没有自动训练链或最终评价命令。
