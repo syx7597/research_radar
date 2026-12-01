@@ -1,0 +1,71 @@
+{
+  "schema": "same_state_completion_source_audit_v1",
+  "date": "2026-12-01",
+  "status": "verified_terminal_source_prefixes",
+  "all_server_local_hashes_match": true,
+  "source_files_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/plan.json": "fe47f4d98b2e88fd970957ccba8a88837b2df57a56c8bd10def5e220ac47a483",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/freeze_record.json": "c59e1b64548b5309648056c530658f7c404a1f63ffefd3633318f6cf01bcd205",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.json": "bae4c99e55b30de0df3179f6017294be5393756cd7b07f54859d791b04212c47",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.states.jsonl": "1fa9d24cc0b4a1bbc77213eb5f783120548a1efa0544027bb117699683e0ff55",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.ledger.jsonl": "c06078e4f89d0e806a5224249e2d3b17c7339f05cda5a63de1b5790016513b03",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/execution_binding.json": "c808d57206addbe1b589daf756e266ed24e33030f21aa0e3a46de690410f80da",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/resume.started.json": "4c383a52acee6e091dfd1e3349c6520b5740d731b90240c57afbc70fb250f71a",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/resume.failed.json": "f4f9e66509aaaab396bb5482b6a954efde930117d270c511d9c6289fee7fcef0",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/sequence_status.json": "54180fb48252f4399e515fb3f513194b0a47cadc76a90ae935b56064b3e16423",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/repair_sequence_status.json": "7c7495f0aa9f1c5addd9d1a733c34bd5d31d9bd76dc6f3a1724688515877906e",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/A_20261003.jsonl": "0bb54c54a736d145741c960a1c0b483beff001dec0cdf3e78c64b966fbaad3d2",
+    "results/agent_feedback/jobs/same_state_recheck_v1_resume_A_20261003.json": "02134e7863645e9a88a2556e2b3183e8a794887598fbf006ac3729468ccfd80c",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/C_20261003.jsonl": "f4affa3e123cab9c1330c7934bd356dd54b43bb0509988645f305b64eac157b8",
+    "results/agent_feedback/jobs/same_state_recheck_v1_resume_C_20261003.json": "11009e7eaf18a055036f73cceaf4c57e15cf28fee56c5a129517f1cc3e37a572",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/C_20261004.jsonl": "e58b106b9198e576b3c9071aa544b9b636eba5fa18d9e7ce2b1d1a0f241db63a",
+    "results/agent_feedback/jobs/same_state_recheck_v1_resume_C_20261004.json": "8e5b18b58ee51b6314bb0ebd33c5102afd42d3638e994758b2482311a78b073e"
+  },
+  "states_per_arm": 714,
+  "questions": 357,
+  "arms": {
+    "A_20261003": {
+      "prefix_rows": 686,
+      "remaining_rows": 28,
+      "pair_start": 686,
+      "skip_overlap": 0,
+      "partial_path": "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/A_20261003.jsonl"
+    },
+    "C_20261003": {
+      "prefix_rows": 570,
+      "remaining_rows": 144,
+      "pair_start": 570,
+      "skip_overlap": 0,
+      "partial_path": "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/C_20261003.jsonl"
+    },
+    "A_20261004": {
+      "prefix_rows": 0,
+      "remaining_rows": 714,
+      "pair_start": 0,
+      "skip_overlap": 0,
+      "partial_path": null
+    },
+    "C_20261004": {
+      "prefix_rows": 567,
+      "remaining_rows": 147,
+      "pair_start": 566,
+      "skip_overlap": 1,
+      "partial_path": "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/C_20261004.jsonl"
+    }
+  },
+  "retained_prediction_rows": 1823,
+  "remaining_prediction_rows": 1033,
+  "additional_overlap_generation_rows": 1,
+  "reference_answers_opened": false,
+  "model_accuracy_computed": false,
+  "new_gpu_runs": 0,
+  "budget_snapshot": {
+    "project_gpu_hours": 42.88391554434591,
+    "agent_ledger_seconds": 152461.80405688286,
+    "original_same_state_gpu_seconds": 22820.72070837021,
+    "remaining_same_state_seconds": 9879.279291629791,
+    "same_state_cap_seconds": 32700,
+    "project_cap_hours": 72,
+    "reserved_domain_hours": 8
+  }
+}

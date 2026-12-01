@@ -1,0 +1,64 @@
+{
+  "schema": "adapter_recreation_controller_v1",
+  "status": "completed",
+  "phase": "five_adapters_recreated_and_backed_up",
+  "plan_sha256": "c453f4185fe5f48b43494e8c579ffb411dac87ceb774ff9f852e2cb2757b6bfe",
+  "controller_pid": 23552,
+  "started_at": 1796046141.642904,
+  "models": {
+    "smoke": {
+      "status": "passed",
+      "gpu": 0,
+      "job_path": "results/agent_feedback/jobs/rebuild_20261130_v2_smoke.json",
+      "output": "results/agent_feedback/rebuild_20261130_v2/smoke",
+      "returncode": 0
+    },
+    "I": {
+      "status": "completed",
+      "gpu": 0,
+      "job_path": "results/agent_feedback/jobs/rebuild_20261130_v2_I.json",
+      "output": "results/agent_feedback/rebuild_20261130_v2/I",
+      "returncode": 0,
+      "artifact_manifest_sha256": "0cfa03e798d43408fbd29918ce4b8e0135a6c4d270b3ca3aedaf1bf9f76447e4",
+      "local_backup_verified": true
+    },
+    "A1": {
+      "status": "completed",
+      "gpu": 0,
+      "job_path": "results/agent_feedback/jobs/rebuild_20261130_v2_A1.json",
+      "output": "results/agent_feedback/rebuild_20261130_v2/A1",
+      "returncode": 0,
+      "artifact_manifest_sha256": "f078872fd77c7090e45adc22a78742592ad220b006f682e3d74f3855188b857a",
+      "local_backup_verified": true
+    },
+    "C1": {
+      "status": "completed",
+      "gpu": 1,
+      "job_path": "results/agent_feedback/jobs/rebuild_20261130_v2_C1.json",
+      "output": "results/agent_feedback/rebuild_20261130_v2/C1",
+      "returncode": 0,
+      "artifact_manifest_sha256": "28201fb27ce37b03aaa4833806e875c3c2df202e8017f6b50d0604b27ef44998",
+      "local_backup_verified": true
+    },
+    "A2": {
+      "status": "completed",
+      "gpu": 2,
+      "job_path": "results/agent_feedback/jobs/rebuild_20261130_v2_A2.json",
+      "output": "results/agent_feedback/rebuild_20261130_v2/A2",
+      "returncode": 0,
+      "artifact_manifest_sha256": "e8251340d1326e6e04bdac962b3d83e9837fcc8e89570c8c881b92d4d9671f18",
+      "local_backup_verified": true
+    },
+    "C2": {
+      "status": "completed",
+      "gpu": 3,
+      "job_path": "results/agent_feedback/jobs/rebuild_20261130_v2_C2.json",
+      "output": "results/agent_feedback/rebuild_20261130_v2/C2",
+      "returncode": 0,
+      "artifact_manifest_sha256": "a619184525470005972cffa7064c50c6bef0a1ee4ee4d5f808560b93bb4d28c0",
+      "local_backup_verified": true
+    }
+  },
+  "heartbeat_at": 1796054289.4436798,
+  "finished_at": 1796054289.443679
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "same_state_completion_implementation_review_v2",
+  "date": "2026-12-01",
+  "status": "implementation_review_passed_pending_real_execution",
+  "ready_to_launch_from_this_record": false,
+  "reviewer": "AI /root/rebuild_evaluation_preparation",
+  "source_files_sha256": {
+    "experiments/agent_feedback/same_state_completion_runs.py": "2691badfc72dc9bdc59e16794224d8b450cd9804704552d2264ce0bf5cf95eb1",
+    "experiments/agent_feedback/same_state_fragments.py": "7c99ebacc5f24c13cec5cd1d069c965224f0bec0b4ef67f0567e6a276a749034",
+    "tests/test_same_state_fragments.py": "9fe9f8535f5a77723e4bfc11c1c7439dbb34c30262238c64c6403cee21022b77",
+    "tests/test_same_state_completion_runs.py": "390c31ceddcb59c2651079d6c7004a10e1fcd132197b9697d071fbe009c6a0ba",
+    "tests/test_same_state_completion_budget.py": "ddadf04031861427c29cff81c6e9909b6002be68c2998f52b0d25e82b19ad399"
+  },
+  "source_audit": {
+    "path": "results/agent_feedback/rebuild_20261130_v2/same_state_completion_preparation_20261201/source_audit.json",
+    "sha256": "9b6cf846ee6702ee408d0a8eedcce2b757ca58c4978094c15b3b5a8a37cf9166"
+  },
+  "CPU_validation": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest tests.test_same_state_fragments tests.test_same_state_completion_runs tests.test_same_state_completion_budget -q",
+    "passed": 34,
+    "evidence_kind": "cpu_fixture",
+    "py_compile_equivalent_passed": true
+  },
+  "independent_AI_review": {
+    "reviewer": "/root/rebuild_evaluation_preparation/historical_eval_costs",
+    "status": "passed",
+    "dedicated_budget_tests": 15,
+    "pure_fragment_tests": 12,
+    "scope": [
+      "single-snapshot ledger followed by now",
+      "all admitted in-flight jobs pre-registered and charged",
+      "original6 plus new4 shared fees and active-count shutdown margin",
+      "original-prefix priority including C2 overlap",
+      "derived runtime and original analysis CLI compatibility"
+    ]
+  },
+  "parent_reported_additional_validation": {
+    "independent_assembly_tests_passed": 5,
+    "domain_V2_gate_tests_passed": 4
+  },
+  "fixed_population": {
+    "questions": 357,
+    "states_per_arm": 714,
+    "retained_old_rows": 1823,
+    "new_rows_to_generate": 1034,
+    "new_rows_to_retain": 1033,
+    "overlap_rows_discarded": 1,
+    "final_four_arm_rows": 2856
+  },
+  "budget": {
+    "original_same_state_gpu_seconds": 22820.72070837021,
+    "shared_remaining_gpu_seconds": 9879.279291629791,
+    "same_state_total_cap_seconds": 32700,
+    "project_cap_hours": 72,
+    "reserved_domain_hours": 8,
+    "original_per_arm_wall_cap_reallocated": true
+  },
+  "no_gold_or_score_based_selection": true,
+  "old_source_or_partial_or_job_modified": false,
+  "SSH_used_by_implementer": false,
+  "GPU_used_by_implementer": false,
+  "remaining": [
+    "server CPU/source/runtime verification and real freeze",
+    "four bounded segments within shared pool",
+    "fixed assembly and full execution replay",
+    "original analysis and independent mirror/recount"
+  ]
+}

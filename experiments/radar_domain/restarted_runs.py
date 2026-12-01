@@ -33,8 +33,9 @@ PREPARE_SCRIPT = Path("scripts/radar_restart_20261201/prepare.py")
 INITIAL = Path("data/radar_domain_recovery_v2/runtime_readiness_20261108/initial_v5/preparation.json")
 INITIAL_SHA = "1cdaeb6c0b62b5c9fc4e941b451fccf95c96079870a678389567f19f87d837db"
 PAIRED = DATA / "paired_data/preparation.json"
-DIAGNOSTIC = same.REBUILD / "same_state_recheck_v1"
+DIAGNOSTIC = same.REBUILD / "same_state_completion_20261201_v2"
 VERIFIER = Path("scripts/same_state_recheck_20261201/verify_results.py")
+COMPLETION_VERIFIER = Path("scripts/same_state_completion_20261201/verify_results.py")
 SELF = Path("experiments/radar_domain/restarted_runs.py")
 MODULE = "experiments.radar_domain.restarted_runs"
 NAMES = ("train_I", "generate_I_dev", "generate_I_train", "train_A", "train_C", "generate_A_dev", "generate_C_dev")
@@ -78,6 +79,8 @@ def object_sha(value):
 def diagnostic_gate(*, fixture=False):
     """Read only the completed same-state experiment, never radar evaluation data."""
     plan_path = DIAGNOSTIC / "plan.json"
+    if read(plan_path).get("schema") == "same_state_completion_plan_v2":
+        return completion_diagnostic_gate(fixture=fixture)
     plan = same.read_plan(plan_path, fixture=fixture)
     same.read_execution_binding(DIAGNOSTIC / "execution_binding.json", fixture=fixture)
     same.stage_complete(plan_path, "resume", fixture=fixture)
@@ -116,6 +119,57 @@ def diagnostic_gate(*, fixture=False):
         inputs.update(hashes([DIAGNOSTIC / "repair_admission.json", DIAGNOSTIC / "repair_sequence_status.json",
                              "scripts/same_state_recheck_20261201/complete_unstarted_arm.py"]))
         check(inputs)
+    return inputs
+
+
+def completion_diagnostic_gate(*, fixture=False):
+    """Admit the registered complete assembly and its independent full recount."""
+    from experiments.agent_feedback import same_state_completion_runs as completion
+    if not fixture and completion.ROOT != DIAGNOSTIC:
+        raise ValueError("Use the registered completion directory")
+    plan = completion.read_plan(fixture=fixture)
+    plan_path = DIAGNOSTIC / "plan.json"
+    complete_path = DIAGNOSTIC / "analysis.complete.json"
+    summary_path = DIAGNOSTIC / "analysis/summary.json"
+    scored_path = DIAGNOSTIC / "analysis/question_results.private.jsonl"
+    review_path = DIAGNOSTIC / "parent_result_review.json"
+    complete, review, summary = read(complete_path), read(review_path), read(summary_path)
+    binding_path = DIAGNOSTIC / "execution_binding.json"
+    binding, assembly = read(binding_path), read(DIAGNOSTIC / "assembly_manifest.json")
+    segments = read(DIAGNOSTIC / "segments.complete.json")
+    expected_kind = "cpu_fixture" if fixture else "real_model"
+    if (complete.get("evidence_kind") != expected_kind or complete.get("plan_sha256") != sha(plan_path)
+            or complete.get("analysis_sha256") != sha("experiments/agent_feedback/same_state_analysis.py")
+            or set(complete.get("outputs_sha256", {})) != {str(summary_path), str(scored_path)}
+            or summary.get("continuation_replay_passed") is not True
+            or summary.get("questions") != plan["questions"]
+            or review.get("schema") != "same_state_completion_result_review_v2" or review.get("status") != "passed"
+            or review.get("evidence_kind") != expected_kind or review.get("independent_recompute") is not True
+            or not review.get("reviewer") or review.get("plan_sha256") != sha(plan_path)
+            or review.get("summary_sha256") != sha(summary_path) or review.get("question_results_sha256") != sha(scored_path)
+            or review.get("analysis_complete_sha256") != sha(complete_path)
+            or review.get("verifier_sha256") != sha(COMPLETION_VERIFIER) or review.get("statistic_helper_sha256") != sha(VERIFIER)
+            or review.get("questions") != plan["questions"] or review.get("assembled_rows") != 4 * plan["states"]
+            or not public.finite(review.get("same_state_gpu_seconds")) or not public.finite(complete.get("same_state_gpu_seconds"))
+            or not math.isclose(review.get("same_state_gpu_seconds", math.inf), complete.get("same_state_gpu_seconds", -1), abs_tol=.001)
+            or review["same_state_gpu_seconds"] > 32700 + 1e-6
+            or binding.get("schema") != "same_state_execution_binding_v1" or binding.get("derived_from_fragments") is not True
+            or binding.get("ready") is not (not fixture) or binding.get("evidence_kind") != expected_kind
+            or binding.get("protocol_sha256") != sha(plan_path) or binding.get("states_sha256") != plan["source_states"]["sha256"]
+            or assembly.get("schema") != "same_state_assembly_v2" or set(assembly.get("arms", {})) != set(same.ARMS)
+            or segments.get("status") != "completed" or segments.get("evidence_kind") != expected_kind
+            or len(segments.get("outputs_sha256", {})) != 12):
+        raise ValueError("Complete fixed-cohort assembly and passed independent recount required")
+    required = {**plan["inputs_sha256"], **segments["outputs_sha256"], **complete["outputs_sha256"]}
+    required.update(hashes([plan_path, DIAGNOSTIC / "freeze_record.json", binding_path,
+        DIAGNOSTIC / "assembly_manifest.json", DIAGNOSTIC / "segments.complete.json", complete_path, summary_path, scored_path,
+        *[DIAGNOSTIC / (a + ext) for a in same.ARMS for ext in (".jsonl", ".runtime.json")]]))
+    checked = review.get("verified_inputs_sha256", {})
+    if any(checked.get(path) != value for path, value in required.items()):
+        raise ValueError("Independent review must bind all sources, fragments, assembled rows and runtimes")
+    check(checked); check(binding["inputs_sha256"])
+    inputs = {**checked, **binding["inputs_sha256"]}
+    inputs.update(hashes([review_path, COMPLETION_VERIFIER, VERIFIER]))
     return inputs
 
 

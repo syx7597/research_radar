@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "reviewer": "AI /root",
+  "status": "frozen_and_running_registered_segments",
+  "source_sha256": {
+    "experiments/agent_feedback/same_state_completion_runs.py": "2691badfc72dc9bdc59e16794224d8b450cd9804704552d2264ce0bf5cf95eb1",
+    "experiments/agent_feedback/same_state_fragments.py": "7c99ebacc5f24c13cec5cd1d069c965224f0bec0b4ef67f0567e6a276a749034",
+    "scripts/same_state_completion_20261201/verify_results.py": "6408d2fbb933374ae24a37b921152968da1065377764bd769078aac0393e33b4",
+    "scripts/same_state_completion_20261201/run_sequence.py": "aeab084526c2ee7fc7b7c0735897d3a0770beedb008c2f8a2bb1436c87193672",
+    "experiments/radar_domain/restarted_runs.py": "b8e127404bff7390417016929d76b5a991c45df87e2a66f5de63d2b5e5f64fae"
+  },
+  "all_server_local_source_hashes_match": true,
+  "local_cpu_checks": 43,
+  "linux_cpu_checks": 43,
+  "independent_implementation_review": "implementation_review.json",
+  "plan_sha256": "5ef083674c8b0b0715623baef9ceccb17b6706371353cca3705c0d6cba24a4f0",
+  "freeze_completed_after_full_source_replay": true,
+  "original_prefix_rows_retained": 1823,
+  "remaining_rows_selected": 1033,
+  "additional_overlap_generated": 1,
+  "total_assembled_rows_required": 2856,
+  "budget": {
+    "original_jobs_sha256": {
+      "results/agent_feedback/jobs/same_state_recheck_v1_collect_1.json": "e7e97815dc5f65ad9c0ac146b74691fbf30b3b72c863ab78a5f4e3f3d4c56b3d",
+      "results/agent_feedback/jobs/same_state_recheck_v1_probe_A_20261003.json": "49a16985c5679efbad1034b807a9868bed5e8ad46bdb7d89e260b1ebc208f41e",
+      "results/agent_feedback/jobs/same_state_recheck_v1_collect_0.json": "ab65f3232e1d0f265c30dbd4dc50f8f80438b63f9adaaecf57a0bb2909f0ee2f",
+      "results/agent_feedback/jobs/same_state_recheck_v1_resume_A_20261003.json": "02134e7863645e9a88a2556e2b3183e8a794887598fbf006ac3729468ccfd80c",
+      "results/agent_feedback/jobs/same_state_recheck_v1_resume_C_20261003.json": "11009e7eaf18a055036f73cceaf4c57e15cf28fee56c5a129517f1cc3e37a572",
+      "results/agent_feedback/jobs/same_state_recheck_v1_resume_C_20261004.json": "8e5b18b58ee51b6314bb0ebd33c5102afd42d3638e994758b2482311a78b073e"
+    },
+    "original_same_state_gpu_seconds": 22820.72070837021,
+    "same_state_cap_seconds": 32700,
+    "shared_remaining_gpu_seconds": 9879.279291629791,
+    "reserved_domain_gpu_hours": 8,
+    "project_cap_hours": 72,
+    "anchor_gpu_hours": 24.205480915484326,
+    "anchor_ledger_seconds": 85223.37118554115,
+    "outside_ledger_gpu_hours": 0.0010921646000002106,
+    "allocation": "shared pool, active_count times 35 seconds shutdown margin",
+    "original_per_arm_cap_reallocated": true
+  },
+  "original_model_state_and_inference_configuration_preserved": true,
+  "new_optimizer_steps": 0,
+  "final_model_scores_available": false,
+  "SSH_note": "Freeze SSH transport exited255; remote sealed plan and frozen status were present and verified before launching the sequence."
+}
