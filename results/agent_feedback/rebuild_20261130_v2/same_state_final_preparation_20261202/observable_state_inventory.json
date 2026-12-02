@@ -1,0 +1,51 @@
+{
+  "schema": "same_state_observable_state_inventory_v1",
+  "date": "2026-12-02",
+  "source_states_sha256": "1fa9d24cc0b4a1bbc77213eb5f783120548a1efa0544027bb117699683e0ff55",
+  "questions": 357,
+  "accepted_calls": 347,
+  "rejected_calls": 10,
+  "empty_entity_by_original_analysis_rule": 172,
+  "empty_return_types": {
+    "entities": 71,
+    "entities_with_facts": 101
+  },
+  "return_types": {
+    "entities": 102,
+    "entities_with_facts": 194,
+    "answer": 11,
+    "value": 40,
+    "rejected": 10
+  },
+  "rejected_error_types": {
+    "KeyError": 3,
+    "UnboundLocalError": 5,
+    "ValueError": 2
+  },
+  "actual_divergence_functions": {
+    "Find": 35,
+    "Relate": 118,
+    "FilterNum": 14,
+    "FilterStr": 41,
+    "FilterConcept": 62,
+    "QFilterStr": 4,
+    "What": 3,
+    "FilterYear": 11,
+    "SelectBetween": 3,
+    "VerifyNum": 5,
+    "QueryRelationQualifier": 22,
+    "QueryAttrQualifier": 18,
+    "FilterDate": 5,
+    "QueryAttr": 4,
+    "SelectAmong": 1,
+    "QueryAttrUnderCondition": 2,
+    "QFilterYear": 2,
+    "QFilterNum": 1,
+    "Or": 3,
+    "FindAll": 2,
+    "VerifyYear": 1
+  },
+  "AC_accuracy_used": false,
+  "reference_answers_opened": false,
+  "interpretation": "Observable first reference-divergence events of the fixed constructible failed-I cohort. Executable and empty result labels describe tool observations, not manually annotated semantic error causes."
+}

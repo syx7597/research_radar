@@ -1,0 +1,25 @@
+{
+  "status": "failed",
+  "controller_pid": 188635,
+  "started_at": 1796137838.9924185,
+  "stages": {
+    "run": {
+      "pid": 188636,
+      "command": [
+        "/home/yxsong/research_radar/.venv/bin/python",
+        "-u",
+        "-m",
+        "experiments.agent_feedback.same_state_completion_runs",
+        "run"
+      ],
+      "started_at": 1796137838.9941618,
+      "returncode": 1,
+      "finished_at": 1796144130.7811337
+    }
+  },
+  "plan_sha256": "5ef083674c8b0b0715623baef9ceccb17b6706371353cca3705c0d6cba24a4f0",
+  "driver_sha256": "aeab084526c2ee7fc7b7c0735897d3a0770beedb008c2f8a2bb1436c87193672",
+  "phase": "run",
+  "heartbeat_at": 1796144129.4155083,
+  "finished_at": 1796144130.781139
+}

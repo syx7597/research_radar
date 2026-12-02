@@ -1,0 +1,79 @@
+{
+  "schema": "same_state_final_implementation_review_v3",
+  "date": "2026-12-02",
+  "status": "implementation_and_AI_review_passed",
+  "execution_completed_by_this_record": false,
+  "source_files_sha256": {
+    "experiments/agent_feedback/same_state_final_runs.py": "52a63e8411aa039f73895c6bbd41e61ba4580b969720d7955c6b7041c5b9d956",
+    "tests/test_same_state_final_assembly.py": "134ba8818852df39680fb3a4e6af71116130291fcd23284c95376840c94dff8a",
+    "tests/test_same_state_final_runs.py": "7442ba4f129416de11ede158b1311f4273fd171c09fb2cbb6432668b44b4e265"
+  },
+  "source_audit": {
+    "path": "results/agent_feedback/rebuild_20261130_v2/same_state_final_preparation_20261202/source_audit.json",
+    "sha256": "578aa8051e26c6499cf62497fc4072cadf703ef92c9506aa6f05b299d236d743"
+  },
+  "CPU_validation": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest tests.test_same_state_final_assembly tests.test_same_state_final_runs -q",
+    "passed": 20,
+    "elapsed_seconds": 6.189,
+    "evidence_kind": "cpu_fixture",
+    "py_compile_equivalent_passed": true
+  },
+  "independent_AI_review": {
+    "reviewer": "/root/rebuild_evaluation_preparation/historical_eval_costs",
+    "status": "passed",
+    "pure_assembly_tests": 9,
+    "scope": [
+      "three fixed pair slices and two immutable overlaps",
+      "V2 failed stage handled through individual source records",
+      "historical10 plus new3 shared fees",
+      "derived binding compatible with original analysis CLI",
+      "missing tail blocks assembly and scoring"
+    ]
+  },
+  "parent_reported_tests": {
+    "independent_recount": 5,
+    "domain_V3_gate": 4,
+    "combined_passed": 29,
+    "combined_seconds": 6.533
+  },
+  "scope": {
+    "arm": "A_20261004",
+    "tail_slices": [
+      [
+        494,
+        568
+      ],
+      [
+        568,
+        642
+      ],
+      [
+        642,
+        714
+      ]
+    ],
+    "generated_rows": 220,
+    "new_retained_rows": 219,
+    "retained_source_rows": 2637,
+    "final_four_arm_rows": 2856,
+    "questions": 357
+  },
+  "budget": {
+    "historical_actual_gpu_seconds": 32667.667358398438,
+    "original_round_cap_seconds": 32700,
+    "additional_shared_cap_gpu_seconds": 5400,
+    "maximum_combined_actual_gpu_seconds": 38067.66735839844,
+    "project_cap_gpu_hours": 72,
+    "reserved_domain_gpu_hours": 8,
+    "old_round_records_changed": false
+  },
+  "server_or_GPU_used_by_implementer": false,
+  "old_source_or_partial_or_job_or_audit_modified": false,
+  "remaining": [
+    "server CPU/source/runtime verification and freeze",
+    "three genuine A2 tails",
+    "complete literal assembly and replay",
+    "original analysis plus independent mirror/recount"
+  ]
+}

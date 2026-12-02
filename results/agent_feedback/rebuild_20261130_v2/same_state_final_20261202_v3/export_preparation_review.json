@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "status": "exporter_ready_pending_real_completed_analysis",
+  "CPU_tests_passed": 18,
+  "real_invocation_status": "pending",
+  "real_export_files_created": false,
+  "source_files_sha256": {
+    "scripts/same_state_final_20261202/export_report.py": "6c24e03b8a909eeec24f2f60b68e71cd02fc6c3053a18eff6181fee27463347e",
+    "tests/test_same_state_final_export.py": "fa600df4ad120f41bf7b00636590dd63a804538be34175c457b502423bd6c637",
+    "tests/test_same_state_final_export_metrics.py": "cd8c0c720fec61f209247557d469dce7367ac3c2f1512c3758ae054007284ce6"
+  },
+  "output_contents": [
+    "REPORT.md",
+    "five CSV tables",
+    "five LaTeX tables",
+    "export_manifest.json"
+  ],
+  "score_sources": [
+    "analysis/summary.json",
+    "parent_result_review.json"
+  ],
+  "reference_answers_opened": false,
+  "new_GPU_work": false,
+  "current_external_blocker": "SSH TCP connection timeout; remote final state unverified."
+}

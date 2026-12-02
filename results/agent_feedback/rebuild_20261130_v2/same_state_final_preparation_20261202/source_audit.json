@@ -1,0 +1,91 @@
+{
+  "schema": "same_state_final_source_audit_v3",
+  "date": "2026-12-02",
+  "status": "verified_terminal_source_fragments",
+  "all_server_local_hashes_match": true,
+  "source_files_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/plan.json": "5ef083674c8b0b0715623baef9ceccb17b6706371353cca3705c0d6cba24a4f0",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/freeze_record.json": "ff7bdb37c9f2e26c9bf095cbddd2076b5925cb04a4a6d2913195bfc23b368cfc",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments.started.json": "2efbe51686ce365c0f7f91fb5122368ea9868605935b397871058764e1d6b85c",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments.failed.json": "9a26b4abf359f9b389d9ba8baee2c15e07b064bd7e99d2ceb5549e508543528e",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/sequence_status.json": "2a07bd811aa0074e464bcdb95780f7016275f0659d8b84e9f8dd5fc75326c60f",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/driver_status.json": "5e61efc1bcebff7835c98b943937b0375a3b3be244ad738d15562e812345b25c",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/A_20261003.runtime.json": "96cb3efe916f0f13cfbf1a7c8de46f196646ed961400b1bea2f4c4e47bd49a0b",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/A_20261003.jsonl": "d099abb971887359f2efbadec95acbe80cd7bab6891e9dccf75e112ba4dfbfc9",
+    "results/agent_feedback/jobs/same_state_completion_20261201_v2_segment_A_20261003.json": "1f6bfe7e304f93660eed23e77ff17db2f65ab58165adfb25707fd3bf4f3a2099",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/C_20261003.runtime.json": "53b43a2bd258b1493eba0d67014385a51c9fa2db22235ee05c998ddac5e2c1f2",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/C_20261003.jsonl": "7f9a820936eb08ca74b706d47e37aa22c214dfdb8163aa83ec2e31e115542325",
+    "results/agent_feedback/jobs/same_state_completion_20261201_v2_segment_C_20261003.json": "ce1bdb4c7ae4809ecbf2ee669acfdf5a51d2549513525921bc951189fde467f3",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/A_20261004.jsonl": "90b014408e7da8f0d957b98929da54a7daa5e9b8036b44dc69dbfc743cd9bb4b",
+    "results/agent_feedback/jobs/same_state_completion_20261201_v2_segment_A_20261004.json": "8f1f9df5d8d3393e3e5edd12430999a8880888726edd6adca3b070214bf5d030",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/C_20261004.runtime.json": "322564e5a526b08d34515847c515a61b9655a68258f5fbe04045407f308d4b88",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/C_20261004.jsonl": "96979b5b483e01f17ffac8ea5f8f6ba85c066794c2bd6abae9cc9dba13fe4c44",
+    "results/agent_feedback/jobs/same_state_completion_20261201_v2_segment_C_20261004.json": "cce772b6b9044e00bf25129ac53f0a31240b45b94e3ba812045509b99a006239",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.states.jsonl": "1fa9d24cc0b4a1bbc77213eb5f783120548a1efa0544027bb117699683e0ff55",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.json": "bae4c99e55b30de0df3179f6017294be5393756cd7b07f54859d791b04212c47",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/A_20261003.jsonl": "0bb54c54a736d145741c960a1c0b483beff001dec0cdf3e78c64b966fbaad3d2",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/C_20261003.jsonl": "f4affa3e123cab9c1330c7934bd356dd54b43bb0509988645f305b64eac157b8",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/C_20261004.jsonl": "e58b106b9198e576b3c9071aa544b9b636eba5fa18d9e7ce2b1d1a0f241db63a"
+  },
+  "states_per_arm": 714,
+  "questions": 357,
+  "A2_prefix_rows": 495,
+  "v2_segment_rows": {
+    "A_20261003": 28,
+    "C_20261003": 144,
+    "A_20261004": 495,
+    "C_20261004": 148
+  },
+  "v2_jobs": {
+    "A_20261003": {
+      "status": "completed",
+      "gpu_seconds": 332.0759902000427,
+      "stop_reason": null
+    },
+    "C_20261003": {
+      "status": "completed",
+      "gpu_seconds": 1525.232250213623,
+      "stop_reason": null
+    },
+    "A_20261004": {
+      "status": "failed",
+      "gpu_seconds": 6243.926267623901,
+      "stop_reason": "Shared same-state/project allowance reached"
+    },
+    "C_20261004": {
+      "status": "completed",
+      "gpu_seconds": 1745.7121419906616,
+      "stop_reason": null
+    }
+  },
+  "retained_unique_rows": 2637,
+  "remaining_unique_rows": 219,
+  "tail_pair_start": 494,
+  "tail_slices": [
+    [
+      494,
+      568
+    ],
+    [
+      568,
+      642
+    ],
+    [
+      642,
+      714
+    ]
+  ],
+  "additional_overlap_rows": 1,
+  "reference_answers_opened": false,
+  "model_accuracy_computed": false,
+  "new_gpu_jobs_started": 0,
+  "budget_snapshot": {
+    "source_same_state_gpu_seconds": 32667.667358398438,
+    "project_gpu_hours": 45.619178502687085,
+    "additional_pool_gpu_seconds": 5400,
+    "project_cap_hours": 72,
+    "reserved_domain_hours": 8,
+    "original_32700_second_limit_records_preserved": true,
+    "amendment": "Complete the fixed remaining states using at most 1.5 GPU hours from the existing project allowance; report combined actual fees."
+  }
+}

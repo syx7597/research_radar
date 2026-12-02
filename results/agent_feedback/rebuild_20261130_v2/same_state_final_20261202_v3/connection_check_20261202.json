@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "status": "waiting_for_ssh_connectivity",
+  "ssh_port": 22,
+  "tcp_checks": "nc and Python socket both timed out before authentication",
+  "authentication_reached": false,
+  "route_interface": "en0",
+  "remote_jobs_interrupted": false,
+  "remote_final_status_verified": false,
+  "last_local_tail_rows": [
+    17,
+    12,
+    22
+  ],
+  "last_local_rows_are_stale": true,
+  "local_monitors": [
+    {
+      "pid": 683,
+      "script": "scripts/same_state_final_20261202/mirror_results.py",
+      "status": "stopped_local_monitor_only"
+    },
+    {
+      "pid": 684,
+      "script": "scripts/same_state_final_20261202/watch_result_review.py",
+      "status": "stopped_local_monitor_only"
+    }
+  ],
+  "next": "Reconnect using the confirmed host key, read remote terminal state before any new launch, mirror complete evidence, then run independent review and export."
+}
