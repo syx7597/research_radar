@@ -1,0 +1,73 @@
+{
+  "schema": "domain_scoring_completion_review_v1",
+  "status": "verified_complete_with_versioned_guard",
+  "date": "2026-12-05",
+  "full_ordered_questions": 108,
+  "source_and_output_sha256": {
+    "results/radar_domain/I_dev_attempt_20261205_v2/score_predicate_guard_v1.json": "c8c38e2dbbe54519564699181c4928e22ea30d41a2406e99a081e95dca422b3f",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev_attempt_20261205_v2/generation.json": "c9c3a0c59f830f9589b365c6d405c699252c7a4d9cd7e81c82484fe0ba070bf3",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev_attempt_20261205_v2/scored_predicate_guard_v1.jsonl": "a4348c933b8da02097e0b128e42c25936173e755f78b10db6ba409d22988ea08",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev_attempt_20261205_v2/rollouts.jsonl": "0b6ae44e800243d6296bc7f3304bfc816aacef4374d1b971f91f9935cb91ab6f",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/questions.jsonl": "56bf2aa197a0122ee19b2d821dc5b05217194622dd1e08f454e7a4af56437fb6",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/references.jsonl": "807931f528eb29a0a0cfc33ddfbbbac3ec60e6e974de090dc0e68c8dcce1f7a9",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/metadata.jsonl": "c55907b00ed8732ba2a90b23b9313ab583902efd95e29938f15faddc319f7f0a",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/catalog.json": "14afa129f7349cc50c4a75925ba854fb0b47398e8078879b1b1ea1f9f13420b3",
+    "experiments/radar_domain/table_inference.py": "588664f6111d15153c1a5c1ef7a6b7b5a9f8109f5ff2e387486f851614e38067",
+    "experiments/radar_domain/table_runtime.py": "66b59d947a1d06a5d1f81ba6d2784c171bacbecfc0dc318aa6dd24f7e23cac95",
+    "experiments/radar_domain/table_runtime_executor.py": "6ade1c22ea2aaf86b21d1246fa33ac53a2e996c0f393299501e69c2dea16c9e8",
+    "experiments/radar_domain/table_program.py": "34d79819f5a9da14900da90879c12ba1f700650faaac091320aa32a42a77d182",
+    "experiments/radar_domain/table_job_budget.py": "ddfebf8bab1c03fe672d1b4c0ee480e6ab3181deed1f99840b89cd821d494924",
+    "experiments/radar_domain/predicate_scoring_guard.py": "961c48b4ecba428f4f58a51992102d704803aa4e838ef1a22dcada59587c4be5",
+    "results/radar_domain/I_dev_attempt_20261205_v2/generation.complete.json": "2c5188e610c315c4a2c9325c67c554644c8dbcd5a13001f0d18e7915d6cd7d94",
+    "results/radar_domain/I_dev_attempt_20261205_v2/predicate_guard_review.json": "22f54b1ac13f3e1b2fd29a3ae46f30f61771afc63ebc3eca408b6c52126ece1f",
+    "results/radar_domain/I_dev_attempt_20261205_v2/prefix_consistency.json": "4f24e27666e23a7f7d9ec8bd88e1fa3d1e9c1595613bf20b9b2d9c49919853cc",
+    "results/radar_domain/I_dev_attempt_20261205_v2/status.json": "c6682b9982add99e07a85146e80f51179af49fea903f1d6cec609633cbf31711"
+  },
+  "exact_aggregate_recount": true,
+  "original_scoring_failure_preserved": true,
+  "original_status": "failed_after_generation_complete",
+  "full_token_and_execution_replay_evidence": {
+    "path": "results/radar_domain/I_dev_attempt_20261205_v2/score_predicate_guard_v1.json",
+    "sha256": "c8c38e2dbbe54519564699181c4928e22ea30d41a2406e99a081e95dca422b3f"
+  },
+  "model_performance": {
+    "real_development": {
+      "questions": 12,
+      "correct": 0,
+      "accuracy": 0.0,
+      "completed": 8,
+      "well_formed": 2,
+      "stop_reasons": {
+        "finished": 8,
+        "call_budget": 4
+      },
+      "totals": {
+        "calls": 165,
+        "invalid_calls": 89,
+        "input_tokens": 259506,
+        "generated_tokens": 8617,
+        "total_tokens": 268123
+      }
+    },
+    "synthetic_development": {
+      "questions": 96,
+      "correct": 0,
+      "accuracy": 0.0,
+      "completed": 90,
+      "well_formed": 71,
+      "stop_reasons": {
+        "finished": 90,
+        "generation_budget": 1,
+        "call_budget": 5
+      },
+      "totals": {
+        "calls": 753,
+        "invalid_calls": 201,
+        "input_tokens": 892676,
+        "generated_tokens": 30819,
+        "total_tokens": 923495
+      }
+    }
+  },
+  "next_action": "One complete same-I development directory-visibility diagnostic; no new training until review."
+}

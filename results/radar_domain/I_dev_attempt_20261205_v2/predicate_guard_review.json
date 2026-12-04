@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-05",
+  "status": "passed_static_differential_check",
+  "complete_questions": 108,
+  "unchanged_base_judgments": 107,
+  "old_crashes_converted_to_invalid_predictions": [
+    {
+      "id": "SYN-D-0011:Q04",
+      "judgment": {
+        "correct": false,
+        "well_formed": false,
+        "reason": "predicate_must_be_object"
+      }
+    }
+  ],
+  "reference_errors_swallowed": false,
+  "original_data_modified": false,
+  "generation_sha256": "c9c3a0c59f830f9589b365c6d405c699252c7a4d9cd7e81c82484fe0ba070bf3",
+  "base_scoring_sha256": "2d4ee02fe69c551d32d6a947e6c77e55313be8d79f44a3e59cbd35fc5b732b35",
+  "adapter_sha256": "961c48b4ecba428f4f58a51992102d704803aa4e838ef1a22dcada59587c4be5",
+  "full_replay_and_token_accounting": "Pending original Linux evaluator under this explicit type guard"
+}

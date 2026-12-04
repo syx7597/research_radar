@@ -1,0 +1,70 @@
+{
+  "schema": "domain_development_diagnosis_v1",
+  "date": "2026-12-05",
+  "status": "verified",
+  "reviewer": "primary agent reproducible recount following independent AI inspection",
+  "source_files_sha256": {
+    "results/radar_domain/I_dev_attempt_20261205_v2/score_predicate_guard_v1.json": "c8c38e2dbbe54519564699181c4928e22ea30d41a2406e99a081e95dca422b3f",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev_attempt_20261205_v2/generation.json": "c9c3a0c59f830f9589b365c6d405c699252c7a4d9cd7e81c82484fe0ba070bf3",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev_attempt_20261205_v2/rollouts.jsonl": "0b6ae44e800243d6296bc7f3304bfc816aacef4374d1b971f91f9935cb91ab6f",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/references.jsonl": "807931f528eb29a0a0cfc33ddfbbbac3ec60e6e974de090dc0e68c8dcce1f7a9",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/metadata.jsonl": "c55907b00ed8732ba2a90b23b9313ab583902efd95e29938f15faddc319f7f0a",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/questions.jsonl": "56bf2aa197a0122ee19b2d821dc5b05217194622dd1e08f454e7a4af56437fb6",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/catalog.json": "14afa129f7349cc50c4a75925ba854fb0b47398e8078879b1b1ea1f9f13420b3",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev_attempt_20261205_v2/scored_predicate_guard_v1.jsonl": "a4348c933b8da02097e0b128e42c25936173e755f78b10db6ba409d22988ea08",
+    "scripts/radar_restart_20261205/audit_dev_failures.py": "5bdf6028f2dc9e2d13ae06b446cf49c3f48dce7f65998c9fad790177915bc844",
+    "experiments/radar_domain/predicate_scoring_guard.py": "961c48b4ecba428f4f58a51992102d704803aa4e838ef1a22dcada59587c4be5",
+    "experiments/radar_domain/table_scoring.py": "2d4ee02fe69c551d32d6a947e6c77e55313be8d79f44a3e59cbd35fc5b732b35",
+    "experiments/radar_domain/table_program.py": "34d79819f5a9da14900da90879c12ba1f700650faaac091320aa32a42a77d182",
+    "experiments/radar_domain/table_runtime_executor.py": "6ade1c22ea2aaf86b21d1246fa33ac53a2e996c0f393299501e69c2dea16c9e8"
+  },
+  "catalog_records": 790,
+  "catalog_families": 24,
+  "full_ordered_questions": 108,
+  "by_origin": {
+    "real_development": {
+      "questions": 12,
+      "prompt_matches_original": 12,
+      "submitted_answer_scope_matches_catalog": 8,
+      "scan_events": 12,
+      "questions_with_scan": 11,
+      "actual_scan_calls": 11,
+      "scan_unknown_family": 11,
+      "scan_ok_empty": 11,
+      "scan_ok_nonempty": 0,
+      "scan_rejected": 0,
+      "first_scan_unknown_family": 10,
+      "first_scan_uses_training_synthetic_namespace": 0,
+      "reference_scan_calls": 28,
+      "reference_scan_nonempty": 28,
+      "original_judgment_unchanged": 12,
+      "scan_unparseable_config": 1
+    },
+    "synthetic": {
+      "questions": 96,
+      "prompt_matches_original": 96,
+      "submitted_answer_scope_matches_catalog": 90,
+      "scan_events": 108,
+      "questions_with_scan": 96,
+      "actual_scan_calls": 108,
+      "scan_unknown_family": 108,
+      "scan_ok_empty": 102,
+      "scan_ok_nonempty": 0,
+      "scan_rejected": 6,
+      "first_scan_unknown_family": 96,
+      "first_scan_uses_training_synthetic_namespace": 96,
+      "reference_scan_calls": 112,
+      "reference_scan_nonempty": 112,
+      "original_judgment_unchanged": 95,
+      "original_attribute_error_rejected_by_guard": 1
+    }
+  },
+  "guarded_error_question_ids": [
+    "SYN-D-0011:Q04"
+  ],
+  "confirmed": "All 119 parseable Scan configs request absent families; one further Scan config is malformed. Reference Scans read records; original prompts and submitted catalog scopes match.",
+  "inference": "Missing source alias/ID visibility is an entry obstacle. Later path/condition errors can remain after exposing the directory.",
+  "final_holdout_opened": false,
+  "human_review": false,
+  "gpu_used_by_this_audit": false
+}

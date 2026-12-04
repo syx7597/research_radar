@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-05",
+  "status": "cpu_preparation_verified_then_supervisor_launched",
+  "checks": {
+    "local_unittests": 20,
+    "server_unittests": 20,
+    "full_dev_order": 108,
+    "directory_entries": 37,
+    "directory_families": 24
+  },
+  "directory_sha256": "2b4abab6e26bad355b50b37f82ba1334010ff91ca2a8d4b13fc5899d818ee42a",
+  "first_prompt_tokens": {
+    "min": 1578,
+    "max": 1654
+  },
+  "files_sha256": {
+    "experiments/radar_domain/catalog_visibility_20261205.py": "dd308620b38233ac115c2e90e52f0c5a9c7fe3c1ea3a593e96878215211399d7",
+    "experiments/radar_domain/catalog_dev_runs_20261205.py": "fa7cf2094dec23b84b40dc8062ce2b64e0cbd162798ccb763fa685ea96089929",
+    "experiments/radar_domain/predicate_scoring_guard.py": "961c48b4ecba428f4f58a51992102d704803aa4e838ef1a22dcada59587c4be5",
+    "tests/test_catalog_visibility.py": "26d3fcaee3d280e6ed29a7f85dcd71e0e982071d2f5cfc6a26c66c20583b8560",
+    "tests/test_catalog_dev_runs.py": "8d03be1fdfd336593c9902b3ee2b04023f2332c4be211754c289b5dba418b851",
+    "tests/test_predicate_scoring_guard.py": "9ffb36cbd5f6e824260352aa2954b06c02b46044b11e7a518c15ff595215a29b",
+    "scripts/radar_restart_20261205/catalog_launch.py": "9ab40a2a4a11041dc1b6358568a26626b32bff8021ce92d759861910ce4dc693",
+    "scripts/radar_restart_20261205/catalog_mirror.py": "d6b7efcee5a2f5bd455bad8e9bd72396f2699174e3954ae42e22af57b3d65188"
+  },
+  "supervisor_launch": {
+    "date": "2026-12-05",
+    "pid": 397137,
+    "user": "yxsong",
+    "launched_at": 1796405166.9890897,
+    "command": [
+      "/home/yxsong/research_radar/.venv/bin/python",
+      "-u",
+      "-m",
+      "experiments.radar_domain.catalog_dev_runs_20261205",
+      "run"
+    ],
+    "plan_sha256": "e715d365cc2e7fac91b9621c66b904b41a2149738a4d59f8cdac56c982f88a76",
+    "launcher_sha256": "9ab40a2a4a11041dc1b6358568a26626b32bff8021ce92d759861910ce4dc693"
+  }
+}
