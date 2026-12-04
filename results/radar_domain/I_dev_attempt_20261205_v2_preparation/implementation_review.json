@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "status": "reviewed_pending_real_attempt",
+  "local_cpu_tests": 6,
+  "linux_cpu_tests": 6,
+  "changed_inference_parameters": [],
+  "runtime_changes": [
+    "unique attempt/job identities",
+    "outer 2700 seconds including preflight/loading",
+    "inner generation allowance 0.75 hours"
+  ],
+  "fixed_questions": 108,
+  "original_partial_rows_preserved": 65,
+  "model_retrained": false,
+  "source_files_sha256": {
+    "experiments/radar_domain/idev_attempt_20261205.py": "05474b6f0c46a10adf83d46f2066a41593c6c47c33c74ccbf0ad710daf36fd4c",
+    "tests/test_radar_idev_attempt.py": "6866cf9cb3ecdecb06691866780a7a325bc9ca493de3ad6b1d3ca8e8a32c9ff3"
+  },
+  "legacy_inner_policy": "Original four entries retain their exact values and hashes, including the conservative 0.25-hour reservation for the terminated attempt."
+}

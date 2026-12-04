@@ -1,0 +1,34 @@
+{
+  "schema": "radar_I_dev_attempt_source_audit_v1",
+  "date": "2026-12-05",
+  "status": "terminal_outer_failure_with_preserved_sources",
+  "source_files_sha256": {
+    "results/agent_feedback/jobs/radar_restart_20261201_v1_train_I_supervised.json": "49a3111fe98b2a218a37dd243e8629765b37789704e6b9902cc0b9e59e0755bd",
+    "results/agent_feedback/jobs/radar_restart_20261201_v1_generate_I_dev_supervised.json": "a8a1ef10692a8eabca3e0cbe95c5ab4d841346507a35a9b533501eec7cb50701",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev/rollouts.jsonl": "0df03d3e54051550c2cfc13295afece263ff9a1bb8107ae2c43bc5995d396180",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev/generation.json": "61961073f3bde4c16ca34604f94ddcca048b502a5436f532952541b364b568c5",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/run_result.json": "4831ab6b045dd200d25e62f7cedf40422f884d9a4761b4f65929be483ab854b7",
+    "experiments/radar_domain/configs/restart_20261201_v1/generate_I_dev.json": "1f99007ce4117838cc2f689c248518175b198ce313ef1edf51ea2acd507d1f10",
+    "results/radar_domain/I_dev_attempt_20261205_v2_preparation/inner_ledger_before.json": "c9de05a187dd34e5030e7edd46d6f04871e9b39171bcaeb257fca80c26850c91"
+  },
+  "old_saved_rows": 65,
+  "complete_development_questions": 108,
+  "old_outer_gpu_seconds": 925.8569147586823,
+  "old_domain_outer_total_seconds": 1842.8361630439758,
+  "source_processes_checked_dead": [
+    390692,
+    390804,
+    390889
+  ],
+  "GPUs_idle_at_readonly_check": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "old_inner_entry_policy": "Retain the unfinalized running entry and conservatively keep its 0.25-hour reservation; do not claim it completed or add it again to global outer accounting.",
+  "old_predictions_scored": false,
+  "planned_change": "New complete 108-question attempt with identical model/data/decoding and 2700-second outer allocation; preserve and charge previous attempt.",
+  "domain_round_cap_hours": 8,
+  "project_cap_hours": 72
+}

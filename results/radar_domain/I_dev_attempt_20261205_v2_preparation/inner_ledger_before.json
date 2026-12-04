@@ -1,0 +1,57 @@
+{
+  "schema": "radar_domain_gpu_budget_v1",
+  "round_cap_gpu_hours": 8.0,
+  "prior_project_gpu_hours": 24.192471,
+  "project_cap_gpu_hours": 72.0,
+  "jobs": [
+    {
+      "job_id": "radar_restart_20261201_v1_train_I_cuda_preflight",
+      "phase": "probe",
+      "pid": 389783,
+      "status": "completed",
+      "started_at_utc": "2026-12-04T15:22:19.841908+00:00",
+      "gpu_count": 1,
+      "reserved_gpu_hours": 0.016666666666666666,
+      "accounting": "wall-clock allocation including loading, model smoke, compute and saving",
+      "finished_at_utc": "2026-12-04T15:22:21.298599+00:00",
+      "elapsed_seconds": 1.4565328400349244,
+      "gpu_hours": 0.0004045924555652568
+    },
+    {
+      "job_id": "radar_restart_20261201_v1_train_I",
+      "phase": "training",
+      "pid": 389805,
+      "status": "completed",
+      "started_at_utc": "2026-12-04T15:22:34.909144+00:00",
+      "gpu_count": 1,
+      "reserved_gpu_hours": 2.0,
+      "accounting": "wall-clock allocation including loading, model smoke, compute and saving",
+      "finished_at_utc": "2026-12-04T15:35:45.735829+00:00",
+      "elapsed_seconds": 790.8265618160367,
+      "gpu_hours": 0.21967404494889908
+    },
+    {
+      "job_id": "radar_restart_20261201_v1_generate_I_dev_cuda_preflight",
+      "phase": "probe",
+      "pid": 390868,
+      "status": "completed",
+      "started_at_utc": "2026-12-04T15:44:08.406814+00:00",
+      "gpu_count": 1,
+      "reserved_gpu_hours": 0.016666666666666666,
+      "accounting": "wall-clock allocation including loading, model smoke, compute and saving",
+      "finished_at_utc": "2026-12-04T15:44:09.837778+00:00",
+      "elapsed_seconds": 1.4305719870026223,
+      "gpu_hours": 0.0003973811075007284
+    },
+    {
+      "job_id": "radar_restart_20261201_v1_generate_I_dev",
+      "phase": "generation",
+      "pid": 390889,
+      "status": "running",
+      "started_at_utc": "2026-12-04T15:44:26.519952+00:00",
+      "gpu_count": 1,
+      "reserved_gpu_hours": 0.25,
+      "accounting": "wall-clock allocation including loading, model smoke, compute and saving"
+    }
+  ]
+}
