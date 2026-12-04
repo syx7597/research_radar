@@ -161,7 +161,7 @@ def verify(root):
     summary, scored = read(root / "analysis/summary.json"), rows(root / "analysis/question_results.private.jsonl")
     if summary.get("continuation_replay_passed") is not True: raise ValueError("Original execution replay must pass")
     contrasts, means = recount(summary, scored, states, predictions)
-    return {"schema": "same_state_final_result_review_v3", "date": "2026-12-02", "status": "passed", "evidence_kind": "real_model",
+    return {"schema": "same_state_final_result_review_v3", "date": "2026-12-04", "status": "passed", "evidence_kind": "real_model",
             "reviewer": "AI /root independent literal assembly and statistical recount", "independent_recompute": True,
             "questions": 357, "assembled_rows": 2856, "retained_prior_unique_rows": 2637, "new_unique_rows": 219,
             "additional_overlap_rows": 1, "contrasts": contrasts, "mean_accuracy_percent": means,

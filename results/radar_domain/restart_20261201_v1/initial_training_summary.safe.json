@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-05",
+  "status": "trained_verified_and_backed_up",
+  "model": "Qwen2.5-3B-Instruct + LoRA domain I",
+  "training_records": 576,
+  "epochs": 2,
+  "global_steps": 144,
+  "actual_supervised_tokens": 277766,
+  "actual_input_tokens": 2602430,
+  "training_metrics": {
+    "train_runtime": 778.3206,
+    "train_samples_per_second": 1.48,
+    "train_steps_per_second": 0.185,
+    "train_loss": 0.03565304378136918,
+    "epoch": 2.0
+  },
+  "outer_accounted_gpu_seconds": 916.9792482852936,
+  "source_run_result_sha256": "4831ab6b045dd200d25e62f7cedf40422f884d9a4761b4f65929be483ab854b7",
+  "adapter_sha256": "0b09a7c19f3950f09f6bf824c07b6ebaefb451967610e6a28659c9ff4f9d733f",
+  "backup_files_verified": 13,
+  "inner_ledger_entries_verified": 2,
+  "public_same_state_review_passed_before_training": true,
+  "final_domain_accuracy_reported": false
+}

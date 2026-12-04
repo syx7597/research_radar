@@ -1,0 +1,46 @@
+{
+  "schema": "same_state_final_assembled_runtime_v3",
+  "status": "completed",
+  "derived_from_fragments": true,
+  "arm": "A_20261003",
+  "states": 714,
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "transformers": "5.18.0",
+    "peft": "0.21.2"
+  },
+  "binding_sha256": "e88f42c2258ec59a2ee065be9fac308414f2e53caad397603501ddd59dc5eaca",
+  "predictions_sha256": "a61d5aaed4dfcb4d641825bc9634f2524eb62c0c07014c4ea02176c2af2be128",
+  "fragment_sources": {
+    "fragments": [
+      {
+        "path": "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/A_20261003.jsonl",
+        "sha256": "0bb54c54a736d145741c960a1c0b483beff001dec0cdf3e78c64b966fbaad3d2",
+        "rows": 686,
+        "state_start": 0,
+        "take": [
+          0,
+          686
+        ]
+      },
+      {
+        "path": "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/A_20261003.jsonl",
+        "sha256": "d099abb971887359f2efbadec95acbe80cd7bab6891e9dccf75e112ba4dfbfc9",
+        "rows": 28,
+        "state_start": 686,
+        "take": [
+          0,
+          28
+        ]
+      }
+    ],
+    "overlap_checks": [],
+    "assembled": {
+      "path": "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/A_20261003.jsonl",
+      "sha256": "a61d5aaed4dfcb4d641825bc9634f2524eb62c0c07014c4ea02176c2af2be128",
+      "rows": 714
+    }
+  },
+  "evidence_kind": "real_model",
+  "gpu_seconds_from_all_fragment_jobs": 5698.017684459686
+}

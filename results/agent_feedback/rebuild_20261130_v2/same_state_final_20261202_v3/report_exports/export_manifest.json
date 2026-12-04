@@ -1,0 +1,41 @@
+{
+  "schema": "same_state_final_report_exports_v3",
+  "status": "completed",
+  "evidence_kind": "real_model_aggregate_export",
+  "inputs_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/analysis.complete.json": "659784a31b784e610f32a4ef959a0bc7978021eff2eb6ca0c225bfda4a695712",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/plan.json": "6e60fe51fe9c9cf2bf5ace8ca913b09c7790bfc947823007ecc1b12bbf2c4869",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/analysis/summary.json": "6fac713e79b64af6e8dae891fced2effffcf623846b91a4b1476cc3531692915",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/analysis/question_results.private.jsonl": "7c6f31750696cfacf49ff9b6c7a007694a6a30273d7a29358d9e815c58471eec",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.json": "bae4c99e55b30de0df3179f6017294be5393756cd7b07f54859d791b04212c47",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/assembly_manifest.json": "dcb7873993a71720cd24eb0eb5965b223ebb8ef3a422b19d4398908d9d81251c",
+    "scripts/same_state_final_20261202/verify_results.py": "8595d1f00f472604e199fae7b6f2c9a602e068a485452b36394924e72f59dba3",
+    "scripts/same_state_completion_20261201/verify_results.py": "6408d2fbb933374ae24a37b921152968da1065377764bd769078aac0393e33b4",
+    "scripts/same_state_recheck_20261201/verify_results.py": "d252e2169a451d4d9b4a6c55900cf82057342e8e66145e7748e502a71f7c849d",
+    "experiments/agent_feedback/same_state_analysis.py": "82f00c5d6fc800f26d22d0972b8d8b9327fb6bb54f077cfd70be0c780ab3f508",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/parent_result_review.json": "089b95b4e9ce57ea503298163fb69bd3c2c8d943fbbb4dc54604d529283f916d",
+    "scripts/same_state_final_20261202/export_report.py": "6c24e03b8a909eeec24f2f60b68e71cd02fc6c3053a18eff6181fee27463347e"
+  },
+  "outputs_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/results.csv": "048e1becbf6632f156f362084e84c0ffde25c2efa444b5aca826d52d3d176296",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/costs.csv": "b6b8d280bf573d1d79b7c74521d1980b1a0c481165fed7315f896485857a480f",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/contrasts.csv": "c7d35bff86dde01890a86cd4204c3040936236f64c01d71ec0d586a09080e100",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/cohort_flow.csv": "680d788ddedf6ee0288194b1c5e87f95efae59149a40f4c1a633e62d41edaab7",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/gpu_costs.csv": "cbddef2cbddf596594157ba549afbf1239155fb785b530e673be684f462f3fae",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/table_results.tex": "f4eafed68ff643e57463212a4c5b825bf337763563a8d53747f35e92f54291ec",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/table_costs.tex": "95f3cb7db7b77302a26dd61c6f9ef7080c3fe0cc2b29e46e5990199e1a460760",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/table_contrasts.tex": "34677342637b765f51afcd6d0278aadc2456a52b2e8239291a050d3c94f6e972",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/table_cohort.tex": "6d72dc5ff104da89b1ec149a0f34c54e681d37bc2477ae0d907f854050a18151",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/table_gpu.tex": "65d47ce6d207a9ea0f87267339d681a652ab240f05135290442453888f4c6bfb",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/REPORT.md": "7e0a926055317016caf3bd0dc58330e9412ba8b45921fad6180ab79a2142e43e"
+  },
+  "exporter_sha256": "6c24e03b8a909eeec24f2f60b68e71cd02fc6c3053a18eff6181fee27463347e",
+  "source_integrity_scope": "Aggregate inputs and private scored-row bytes checked against completed independent review; full model/trajectory inventory remains bound by the review artifact.",
+  "raw_prediction_rows_parsed": false,
+  "reference_answers_opened": false,
+  "private_correctness_rows_parsed": false,
+  "bootstrap_recomputed": false,
+  "aggregate_formulas_checked": true,
+  "display_rounding_only": true,
+  "original_analysis_or_thesis_modified": false
+}

@@ -45,6 +45,16 @@ def check_sources():
     for exporter in EXPORTS:
         subprocess.run([sys.executable, str(HERE / exporter), "--check"], cwd=ROOT, check=True)
     files, text = scan_inputs(ENTRY)
+    same_state_manifest = HERE / "same_state_evidence_manifest.json"
+    same_state = json.loads(same_state_manifest.read_text())
+    if same_state.get("status") != "verified_from_completed_results":
+        raise ValueError("Completed same-state evidence review required")
+    for name, expected in same_state["inputs_sha256"].items():
+        path = ROOT / name
+        if not path.is_file() or sha(path) != expected:
+            raise ValueError("Same-state manuscript evidence changed: " + name)
+        files.add(path)
+    files.add(same_state_manifest)
     body, separator, appendices = text.partition(r"\appendix")
     chapters = re.findall(r"\\chapter\{([^}]+)\}", body)
     appendix_chapters = re.findall(r"\\chapter\{([^}]+)\}", appendices) if separator else []

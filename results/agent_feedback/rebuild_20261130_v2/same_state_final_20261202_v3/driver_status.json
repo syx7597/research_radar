@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "controller_pid": 196961,
+  "started_at": 1796158141.907849,
+  "stages": {
+    "run": {
+      "pid": 196962,
+      "command": [
+        "/home/yxsong/research_radar/.venv/bin/python",
+        "-u",
+        "-m",
+        "experiments.agent_feedback.same_state_final_runs",
+        "run"
+      ],
+      "started_at": 1796158141.9091945,
+      "returncode": 0,
+      "finished_at": 1796159223.49065
+    },
+    "assemble": {
+      "pid": 197152,
+      "command": [
+        "/home/yxsong/research_radar/.venv/bin/python",
+        "-u",
+        "-m",
+        "experiments.agent_feedback.same_state_final_runs",
+        "assemble"
+      ],
+      "started_at": 1796159223.4920096,
+      "returncode": 0,
+      "finished_at": 1796159492.0309448
+    },
+    "analyze": {
+      "pid": 197175,
+      "command": [
+        "/home/yxsong/research_radar/.venv/bin/python",
+        "-u",
+        "-m",
+        "experiments.agent_feedback.same_state_final_runs",
+        "analyze"
+      ],
+      "started_at": 1796159492.0324285,
+      "returncode": 0,
+      "finished_at": 1796160031.2400784
+    }
+  },
+  "plan_sha256": "6e60fe51fe9c9cf2bf5ace8ca913b09c7790bfc947823007ecc1b12bbf2c4869",
+  "driver_sha256": "c9554f53cc5d3d7486cff438c6d85596ca4fdeaf5ea3fad3bd82c6ff02f175b1",
+  "phase": "analysis_completed",
+  "heartbeat_at": 1796160022.063476,
+  "finished_at": 1796160031.240087
+}

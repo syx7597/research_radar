@@ -7,6 +7,8 @@
 
 基于Qwen2.5-3B-Instruct与LoRA续训，在KQA Pro的2,000题项目留出集上，两个续训种子的平均准确率由78.75\%提高至83.50\%，增量4.75个百分点，题级配对95\%区间为$[3.53,5.98]$。相对对应的普通续训组，累计输入与生成token合计分别减少8.84\%和4.17\%。414对可比历史的构造诊断中，全部后缀调用可执行数由原编号拼接的65提高到依赖映射的414。
 
+同方案重训复现取得4.725个百分点的准确率增量。在重建初始模型求解失败且可构造接续状态的357道问题上，同状态评价显示，偏离历史下平均准确率由4.06\%提高至39.50\%；相对于正常历史的额外增量为20.59个百分点，95\%区间为$[15.97,25.49]$，体现了恢复监督对偏离后继续求解的作用。
+
 专业资料应用以雷达参数查询为案例，将量值、条件与来源纳入同一类型执行接口，完成来源隔离任务与参考程序验证，为同一恢复方法的域内对照提供基础。
 
 研究建立了恢复目标构造、受控训练与执行分析相衔接的流程，为训练集具有参考程序的只读多步知识查询提供了改善完整求解的方法与实证。
@@ -21,6 +23,8 @@ Small language models encounter divergent histories during multi-step knowledge 
 A fixed initial model produces unsuccessful training episodes. A common successful prefix and one reference-divergent action are retained; reference dependencies are mapped to current result handles, and deterministic replay verifies the suffix. The resulting 418 ordinary/recovery pairs supervise subsequent assistant actions while sharing the initialization, successful examples, and supervised-token budget.
 
 Paired LoRA continuation training uses Qwen2.5-3B-Instruct. On a project-held-out set of 2,000 KQA Pro questions, mean accuracy across two continuation seeds increases from 78.75\% to 83.50\%, a gain of 4.75 percentage points with a question-paired 95\% interval of $[3.53,5.98]$. Relative to the corresponding ordinary-continuation models, cumulative input-plus-generated tokens decrease by 8.84\% and 4.17\%, respectively. In a construction diagnostic on 414 comparable historical pairs, all suffix calls execute in 65 direct-splice cases and in all 414 dependency-remapped cases.
+
+A reconstruction of the same training recipe reproduces a gain of 4.725 percentage points. On 357 questions with constructible continuation states, selected from the reconstructed initial model's failed episodes, same-state evaluation improves mean accuracy under divergent histories from 4.06\% to 39.50\%. The gain exceeds that under normal histories by 20.59 percentage points, with a 95\% interval of $[15.97,25.49]$, providing behavioral evidence of improved continuation after divergence.
 
 An application case based on radar technical documents incorporates parameter values, conditions, and sources into a typed execution interface. Source-separated tasks and reference-program validation establish a basis for evaluating the same recovery-supervision method in professional-document queries.
 

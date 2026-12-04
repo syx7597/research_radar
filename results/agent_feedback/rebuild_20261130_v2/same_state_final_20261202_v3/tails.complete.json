@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "plan_sha256": "6e60fe51fe9c9cf2bf5ace8ca913b09c7790bfc947823007ecc1b12bbf2c4869",
+  "started_sha256": "0a20e773e29784f0d10b31d10fa6d31b8e85d7b5b499f610aa59b72901ba1d2b",
+  "outputs_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_0.jsonl": "cae64c8622771815497f6a67e9f2f358b6ea8ee0171006b76f28cb689d10baeb",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_0.runtime.json": "61a70d0bf7a428465f73dcbf797fc4e3503766012f17fcb5b263bdf5cf37f126",
+    "results/agent_feedback/jobs/same_state_final_20261202_v3_A2_slice_0.json": "06953ca568e3c73b7f8927472509b0d3f2a237ce8e38d1be8bb07cf40e77e418",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_1.jsonl": "2c097eaf84038af62af8789d0de4717016399a294690ae82f46c7f575fa58b7b",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_1.runtime.json": "45f775c9d28b68983c0e6d4ce59e2d4726642b6f40e86e001eb44a0f2732d3f3",
+    "results/agent_feedback/jobs/same_state_final_20261202_v3_A2_slice_1.json": "898a887e0e7efbaf0491496d6e88793739f93b2e8f658d88d98148fcdce345c3",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_2.jsonl": "6f54182cdafd97305ecf373db7e05f1b2f2246343e4ac8080b2792651d1e7d50",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_2.runtime.json": "f14ad69499e76fa3e3d92e6a269e17d2675dfc37abe1738bf1374c6f956f31ab",
+    "results/agent_feedback/jobs/same_state_final_20261202_v3_A2_slice_2.json": "d5e9b2ca36530ae55c8c96a30b0ad3a6f06356febaed52350f2a88dd1463a7f7"
+  },
+  "gold_opened": false,
+  "evidence_kind": "real_model",
+  "budget": {
+    "source_same_state_gpu_seconds": 32667.667358398438,
+    "additional_gpu_seconds": 2716.741406440735,
+    "same_state_gpu_seconds": 35384.40876483917,
+    "additional_cap_gpu_seconds": 5400,
+    "project_gpu_hours": 46.37382889336507,
+    "reserved_domain_hours": 8,
+    "active_slices": 0,
+    "shutdown_margin_seconds": 0,
+    "captured_after_rows_at": 1796159222.9075696
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "schema": "same_state_analysis_v1",
+  "questions": 357,
+  "contrasts": {
+    "divergent_C_minus_A": {
+      "delta_pp": 35.43417366946779,
+      "ci95_pp": [
+        30.81232492997199,
+        40.33613445378151
+      ],
+      "questions": 357,
+      "interval_assessment": "entirely_above_zero"
+    },
+    "clean_C_minus_A": {
+      "delta_pp": 14.84593837535014,
+      "ci95_pp": [
+        10.644257703081232,
+        19.18767507002801
+      ],
+      "questions": 357,
+      "interval_assessment": "entirely_above_zero"
+    },
+    "difference_of_differences": {
+      "delta_pp": 20.58823529411765,
+      "ci95_pp": [
+        15.966386554621849,
+        25.49019607843137
+      ],
+      "questions": 357,
+      "interval_assessment": "entirely_above_zero"
+    }
+  },
+  "arms": {
+    "A_20261003": {
+      "clean": {
+        "questions": 357,
+        "correct": 110,
+        "finished": 236,
+        "stop_reasons": {
+          "finished": 236,
+          "call_budget": 121
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 3694,
+            "mean": 10.34733893557423,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 2075,
+            "mean": 5.812324929971989,
+            "p95": 20.0
+          },
+          "input_tokens": {
+            "total": 6336547,
+            "mean": 17749.43137254902,
+            "p95": 45786.99999999999
+          },
+          "generated_tokens": {
+            "total": 62305,
+            "mean": 174.52380952380952,
+            "p95": 636.0
+          },
+          "total_tokens": {
+            "total": 6398852,
+            "mean": 17923.95518207283,
+            "p95": 45993.79999999999
+          }
+        }
+      },
+      "divergent": {
+        "questions": 357,
+        "correct": 14,
+        "finished": 189,
+        "stop_reasons": {
+          "call_budget": 168,
+          "finished": 189
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 4323,
+            "mean": 12.109243697478991,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 3001,
+            "mean": 8.406162464985995,
+            "p95": 21.0
+          },
+          "input_tokens": {
+            "total": 7884081,
+            "mean": 22084.26050420168,
+            "p95": 50257.2
+          },
+          "generated_tokens": {
+            "total": 60174,
+            "mean": 168.5546218487395,
+            "p95": 666.1999999999998
+          },
+          "total_tokens": {
+            "total": 7944255,
+            "mean": 22252.81512605042,
+            "p95": 50883.8
+          }
+        }
+      }
+    },
+    "C_20261003": {
+      "clean": {
+        "questions": 357,
+        "correct": 173,
+        "finished": 307,
+        "stop_reasons": {
+          "finished": 307,
+          "call_budget": 50
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 3006,
+            "mean": 8.420168067226891,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 772,
+            "mean": 2.1624649859943976,
+            "p95": 16.19999999999999
+          },
+          "input_tokens": {
+            "total": 4958664,
+            "mean": 13889.81512605042,
+            "p95": 40834.799999999996
+          },
+          "generated_tokens": {
+            "total": 80829,
+            "mean": 226.41176470588235,
+            "p95": 645.1999999999999
+          },
+          "total_tokens": {
+            "total": 5039493,
+            "mean": 14116.226890756303,
+            "p95": 41328.2
+          }
+        }
+      },
+      "divergent": {
+        "questions": 357,
+        "correct": 142,
+        "finished": 294,
+        "stop_reasons": {
+          "finished": 294,
+          "call_budget": 63
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 3040,
+            "mean": 8.515406162464986,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 921,
+            "mean": 2.5798319327731094,
+            "p95": 18.0
+          },
+          "input_tokens": {
+            "total": 5388945,
+            "mean": 15095.084033613446,
+            "p95": 44216.6
+          },
+          "generated_tokens": {
+            "total": 80677,
+            "mean": 225.9859943977591,
+            "p95": 696.9999999999999
+          },
+          "total_tokens": {
+            "total": 5469622,
+            "mean": 15321.070028011205,
+            "p95": 45007.4
+          }
+        }
+      }
+    },
+    "A_20261004": {
+      "clean": {
+        "questions": 357,
+        "correct": 125,
+        "finished": 232,
+        "stop_reasons": {
+          "finished": 232,
+          "call_budget": 123,
+          "generation_budget": 2
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 3675,
+            "mean": 10.294117647058824,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 1712,
+            "mean": 4.795518207282913,
+            "p95": 20.0
+          },
+          "input_tokens": {
+            "total": 6819930,
+            "mean": 19103.44537815126,
+            "p95": 51655.999999999985
+          },
+          "generated_tokens": {
+            "total": 92987,
+            "mean": 260.4677871148459,
+            "p95": 894.9999999999999
+          },
+          "total_tokens": {
+            "total": 6912917,
+            "mean": 19363.913165266105,
+            "p95": 52428.999999999985
+          }
+        }
+      },
+      "divergent": {
+        "questions": 357,
+        "correct": 15,
+        "finished": 167,
+        "stop_reasons": {
+          "call_budget": 185,
+          "finished": 167,
+          "generation_budget": 5
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 4600,
+            "mean": 12.88515406162465,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 2811,
+            "mean": 7.873949579831932,
+            "p95": 21.0
+          },
+          "input_tokens": {
+            "total": 9203816,
+            "mean": 25780.99719887955,
+            "p95": 57791.19999999999
+          },
+          "generated_tokens": {
+            "total": 112916,
+            "mean": 316.2913165266107,
+            "p95": 1132.6
+          },
+          "total_tokens": {
+            "total": 9316732,
+            "mean": 26097.288515406162,
+            "p95": 59336.6
+          }
+        }
+      }
+    },
+    "C_20261004": {
+      "clean": {
+        "questions": 357,
+        "correct": 168,
+        "finished": 312,
+        "stop_reasons": {
+          "finished": 312,
+          "call_budget": 45
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 2997,
+            "mean": 8.394957983193278,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 609,
+            "mean": 1.7058823529411764,
+            "p95": 10.0
+          },
+          "input_tokens": {
+            "total": 4966919,
+            "mean": 13912.93837535014,
+            "p95": 40419.99999999999
+          },
+          "generated_tokens": {
+            "total": 83390,
+            "mean": 233.58543417366946,
+            "p95": 626.0
+          },
+          "total_tokens": {
+            "total": 5050309,
+            "mean": 14146.52380952381,
+            "p95": 41391.2
+          }
+        }
+      },
+      "divergent": {
+        "questions": 357,
+        "correct": 140,
+        "finished": 293,
+        "stop_reasons": {
+          "finished": 293,
+          "call_budget": 64
+        },
+        "costs": {
+          "continuation_calls": {
+            "total": 3072,
+            "mean": 8.605042016806722,
+            "p95": 22.0
+          },
+          "invalid_calls": {
+            "total": 802,
+            "mean": 2.246498599439776,
+            "p95": 14.0
+          },
+          "input_tokens": {
+            "total": 5552159,
+            "mean": 15552.266106442577,
+            "p95": 46066.6
+          },
+          "generated_tokens": {
+            "total": 85722,
+            "mean": 240.11764705882354,
+            "p95": 652.5999999999999
+          },
+          "total_tokens": {
+            "total": 5637881,
+            "mean": 15792.3837535014,
+            "p95": 46740.2
+          }
+        }
+      }
+    }
+  },
+  "per_seed_paired_outcomes": {
+    "20261003": {
+      "clean": {
+        "both_correct": 88,
+        "both_wrong": 162,
+        "corrected": 85,
+        "regressed": 22,
+        "delta_pp": 17.647058823529413
+      },
+      "divergent": {
+        "both_correct": 7,
+        "both_wrong": 208,
+        "corrected": 135,
+        "regressed": 7,
+        "delta_pp": 35.85434173669468
+      }
+    },
+    "20261004": {
+      "clean": {
+        "both_correct": 95,
+        "both_wrong": 159,
+        "corrected": 73,
+        "regressed": 30,
+        "delta_pp": 12.044817927170868
+      },
+      "divergent": {
+        "both_correct": 8,
+        "both_wrong": 210,
+        "corrected": 132,
+        "regressed": 7,
+        "delta_pp": 35.0140056022409
+      }
+    }
+  },
+  "descriptive_overlapping_strata": {
+    "executable": {
+      "questions": 347,
+      "correct_counts": {
+        "A_20261003": {
+          "clean": 106,
+          "divergent": 14
+        },
+        "C_20261003": {
+          "clean": 167,
+          "divergent": 139
+        },
+        "A_20261004": {
+          "clean": 123,
+          "divergent": 15
+        },
+        "C_20261004": {
+          "clean": 164,
+          "divergent": 138
+        }
+      }
+    },
+    "rejected": {
+      "questions": 10,
+      "correct_counts": {
+        "A_20261003": {
+          "clean": 4,
+          "divergent": 0
+        },
+        "C_20261003": {
+          "clean": 6,
+          "divergent": 3
+        },
+        "A_20261004": {
+          "clean": 2,
+          "divergent": 0
+        },
+        "C_20261004": {
+          "clean": 4,
+          "divergent": 2
+        }
+      }
+    },
+    "empty_entity": {
+      "questions": 172,
+      "correct_counts": {
+        "A_20261003": {
+          "clean": 56,
+          "divergent": 5
+        },
+        "C_20261003": {
+          "clean": 96,
+          "divergent": 83
+        },
+        "A_20261004": {
+          "clean": 65,
+          "divergent": 5
+        },
+        "C_20261004": {
+          "clean": 92,
+          "divergent": 80
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 20261018,
+    "unit": "question",
+    "retains": "both seeds and both conditions jointly",
+    "confidence_level": 0.95
+  },
+  "limitations": [
+    "Conditional on fixed checkpoints and constructible failed-I states, not all errors.",
+    "Intervals do not estimate training-seed uncertainty or correct multiple comparisons.",
+    "Empty entities and first reference divergence are not semantic error annotations.",
+    "Recorded token counters are not FLOPs or speed; continuation replay verifies outcomes.",
+    "Neither contrast alone establishes semantic error recognition."
+  ],
+  "new_training_authorized_by_analysis": false,
+  "inputs_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/execution_binding.json": "e88f42c2258ec59a2ee065be9fac308414f2e53caad397603501ddd59dc5eaca",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.states.jsonl": "1fa9d24cc0b4a1bbc77213eb5f783120548a1efa0544027bb117699683e0ff55",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/plan.json": "6e60fe51fe9c9cf2bf5ace8ca913b09c7790bfc947823007ecc1b12bbf2c4869",
+    "results/agent_feedback/same_state_v1/pool_manifest.json": "81d6ffc88cb1f6400db0a307330eddad6d30d3bb800e619355805b4730fc5e84",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/A_20261003.jsonl": "a61d5aaed4dfcb4d641825bc9634f2524eb62c0c07014c4ea02176c2af2be128",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/A_20261003.runtime.json": "708835d81df6f61a5832bacd8c2ae5474506c986889d1d462e13e506d4fa233f",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/C_20261003.jsonl": "ea654fe43d8c854e778823e6a72b279d5c04496a1e4206d671405f6d96b232bd",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/C_20261003.runtime.json": "d3c21108c196ee6b6c2a152b77b6d6c013ecca01da1faa54b23e30917cc5d3b9",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/A_20261004.jsonl": "9dab339be41185e866a22484a398c0b7bc03ccd92c9d9c273cd9022b1c624d9f",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/A_20261004.runtime.json": "927b0819cd83e5f5418d74dffb63cc7228065cf71a64c61b336db4099e8bc116",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/C_20261004.jsonl": "782c5ef84525a800dd5561556949875cc132d471616c652010cf8c8cdbedf000",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/C_20261004.runtime.json": "c37558ee2ac1485a7c7b2af6928fdfdbb4c63efa9b913f2b8a7859e6a25f883a",
+    "data/agent_feedback/same_state_v1/pool.gold.jsonl": "24e27bd49e1e50e9fda659d9045925290de47221c62f47b318fbfc26a7fadc74",
+    "/home/yxsong/research_radar/experiments/agent_feedback/same_state_analysis.py": "82f00c5d6fc800f26d22d0972b8d8b9327fb6bb54f077cfd70be0c780ab3f508"
+  },
+  "continuation_replay_passed": true
+}

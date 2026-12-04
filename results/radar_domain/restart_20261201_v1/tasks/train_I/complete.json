@@ -1,0 +1,26 @@
+{
+  "task": "train_I",
+  "status": "completed",
+  "evidence_kind": "real_model",
+  "binding_sha256": "dbb611bbcdedab023abdd22eae24bd431231b343f6b6aaacce1466f898ab9b25",
+  "started_sha256": "a5f3491c411ab554a66f091eba4cd2a70790aa4a8ffe21dea687d5175d83e237",
+  "outputs_sha256": {
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model/training_args.bin": "98769b46aa12b5db574968278fe379531b193d56e65abcbd359870fab7c1271f",
+    "results/agent_feedback/jobs/radar_restart_20261201_v1_train_I_supervised.json": "49a3111fe98b2a218a37dd243e8629765b37789704e6b9902cc0b9e59e0755bd",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/train_I.runtime.json": "18df5ce00cc6b8bef4281b732eef1eb635ad7d17c25e46293f419d3f71d13d80",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/input_manifest.json": "182a148c624bdb3991a44a397c161d8f4f6b127f250fe1db29a1a23b5367ffa9",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model/adapter_model.safetensors": "0b09a7c19f3950f09f6bf824c07b6ebaefb451967610e6a28659c9ff4f9d733f",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model/adapter_config.json": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/worker_result.json": "8b33dd57718255bce30a9f395483b88a295dcb6c9824d2f49bb007e83a555315",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model/tokenizer_config.json": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model/README.md": "56df1aadf887f0afe22ff63853fb6c21bcb3a4ab5069fa61a3e10691e62476aa",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model/chat_template.jinja": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model/tokenizer.json": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/run_result.json": "4831ab6b045dd200d25e62f7cedf40422f884d9a4761b4f65929be483ab854b7",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I/model_probe.json": "ddb5c30e7d972065cbb0fc9e72c2adc671e7aef737e05a2b7a81ad01b3cc9d52"
+  },
+  "inner_job_hashes": {
+    "radar_restart_20261201_v1_train_I_cuda_preflight": "3a912e20c4835b3b2a589838a6e67787a86c769d789b12ce6fd4e11910342a32",
+    "radar_restart_20261201_v1_train_I": "d5e481e14ac90b3ffe4fae814a8a04dfd26bf1a010e4958b1789fd23fd98cd82"
+  }
+}

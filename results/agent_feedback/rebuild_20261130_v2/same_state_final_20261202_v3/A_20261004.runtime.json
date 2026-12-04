@@ -1,0 +1,74 @@
+{
+  "schema": "same_state_final_assembled_runtime_v3",
+  "status": "completed",
+  "derived_from_fragments": true,
+  "arm": "A_20261004",
+  "states": 714,
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "transformers": "5.18.0",
+    "peft": "0.21.2"
+  },
+  "binding_sha256": "e88f42c2258ec59a2ee065be9fac308414f2e53caad397603501ddd59dc5eaca",
+  "predictions_sha256": "9dab339be41185e866a22484a398c0b7bc03ccd92c9d9c273cd9022b1c624d9f",
+  "fragment_sources": {
+    "fragments": [
+      {
+        "path": "results/agent_feedback/rebuild_20261130_v2/same_state_completion_20261201_v2/segments/A_20261004.jsonl",
+        "sha256": "90b014408e7da8f0d957b98929da54a7daa5e9b8036b44dc69dbfc743cd9bb4b",
+        "rows": 495,
+        "state_start": 0,
+        "take": [
+          0,
+          495
+        ]
+      },
+      {
+        "path": "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_0.jsonl",
+        "sha256": "cae64c8622771815497f6a67e9f2f358b6ea8ee0171006b76f28cb689d10baeb",
+        "rows": 74,
+        "state_start": 494,
+        "take": [
+          1,
+          74
+        ]
+      },
+      {
+        "path": "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_1.jsonl",
+        "sha256": "2c097eaf84038af62af8789d0de4717016399a294690ae82f46c7f575fa58b7b",
+        "rows": 74,
+        "state_start": 568,
+        "take": [
+          0,
+          74
+        ]
+      },
+      {
+        "path": "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/tails/A_20261004.slice_2.jsonl",
+        "sha256": "6f54182cdafd97305ecf373db7e05f1b2f2246343e4ac8080b2792651d1e7d50",
+        "rows": 72,
+        "state_start": 642,
+        "take": [
+          0,
+          72
+        ]
+      }
+    ],
+    "overlap_checks": [
+      {
+        "global_index": 494,
+        "earlier_fragment": 0,
+        "later_fragment": 1,
+        "equal": true,
+        "policy": "keep_earlier"
+      }
+    ],
+    "assembled": {
+      "path": "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/A_20261004.jsonl",
+      "sha256": "9dab339be41185e866a22484a398c0b7bc03ccd92c9d9c273cd9022b1c624d9f",
+      "rows": 714
+    }
+  },
+  "evidence_kind": "real_model",
+  "gpu_seconds_from_all_fragment_jobs": 8960.667674064636
+}
