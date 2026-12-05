@@ -1,0 +1,47 @@
+{
+  "status": "cpu_verified",
+  "tests_local": 26,
+  "tests_server": 26,
+  "fixed_action_replay_questions": 108,
+  "fixed_action_replay_events": 789,
+  "data_inventory": {
+    "train": {
+      "families": 96,
+      "family_metadata_tokens_min": 86,
+      "family_metadata_tokens_max": 91,
+      "maximum_names_per_family_field": {
+        "subjects": 3,
+        "components": 3,
+        "attributes": 6
+      }
+    },
+    "dev": {
+      "families": 24,
+      "family_metadata_tokens_min": 87,
+      "family_metadata_tokens_max": 347,
+      "maximum_names_per_family_field": {
+        "subjects": 6,
+        "components": 21,
+        "attributes": 53
+      }
+    }
+  },
+  "initial_prompt_unchanged": true,
+  "adapter_sha256": "c909351694c623e50d34cce65c564c3f61e9bf601f732e31da37b136cff74a8b",
+  "independent_ai_code_review": "passed; no blocking issue",
+  "supervisor_launch": {
+    "date": "2026-12-05",
+    "pid": 462599,
+    "user": "yxsong",
+    "launched_at": 1796475912.299574,
+    "command": [
+      "/home/yxsong/research_radar/.venv/bin/python",
+      "-u",
+      "-m",
+      "experiments.radar_domain.schema_dev_runs_20261205",
+      "run"
+    ],
+    "plan_sha256": "decc337c0ac346ce48fa0a2a1a1db42cb29b7c0609caa62776bd524d2340898c",
+    "launcher_sha256": "42d3eed3261ba43d7ca67daedd512624690e62ce2b0cf92fec3b159c2cfca135"
+  }
+}

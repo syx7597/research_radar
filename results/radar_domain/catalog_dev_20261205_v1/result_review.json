@@ -1,0 +1,91 @@
+{
+  "schema": "radar_catalog_result_review_v1",
+  "status": "passed",
+  "date": "2026-12-05",
+  "questions": 108,
+  "score_sha256": "36b7f315965fab310c30ff8aba866549a154f3026cee04f73e3534c764716455",
+  "source_files_sha256": {
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/generation.json": "10d092d32473c2605c496c183a129e96b66f12dee7c9a42c8a12276512a5282d",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/rollouts.jsonl": "eda223f708a6e088d7d18eadf78c79d991d00730cfa67936e0f4047483f6bbec",
+    "results/radar_domain/catalog_dev_20261205_v1/runtime.json": "9dec912bb8d83a7f66d04e007507853fe21e513692475f052ea5a52ef6d475a2",
+    "results/agent_feedback/jobs/radar_domain_catalog_20261205_v1_outer.json": "ad79910a8f8cfa1b67848e47fd34ad561416e4f3ef48fbecff5617a745320416",
+    "results/radar_domain/catalog_dev_20261205_v1/generation.complete.json": "84e9646ff090615f72bb667750e487605a018a1620c07e1fda0ab75d53e7ffbf",
+    "results/radar_domain/catalog_dev_20261205_v1/score.json": "36b7f315965fab310c30ff8aba866549a154f3026cee04f73e3534c764716455",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/scored.jsonl": "1a6eaa2e36ecec0e32e208f9df5fe9634789ec70f69882751cd0ae7d02a1456f",
+    "results/radar_domain/catalog_dev_20261205_v1/complete.json": "ae3d9a894e90b51289c3687f0091cbb0096765853011337fbd162666b1008deb",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/references.jsonl": "807931f528eb29a0a0cfc33ddfbbbac3ec60e6e974de090dc0e68c8dcce1f7a9",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/metadata.jsonl": "c55907b00ed8732ba2a90b23b9313ab583902efd95e29938f15faddc319f7f0a",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/questions.jsonl": "56bf2aa197a0122ee19b2d821dc5b05217194622dd1e08f454e7a4af56437fb6",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/catalog.json": "14afa129f7349cc50c4a75925ba854fb0b47398e8078879b1b1ea1f9f13420b3",
+    "scripts/radar_restart_20261205/review_catalog_results.py": "3544f8e16040947677b2a3b6735a8b2a5be25245bd5d43e3df26208135e668dc",
+    "experiments/radar_domain/schema_feedback_20261205.py": "c909351694c623e50d34cce65c564c3f61e9bf601f732e31da37b136cff74a8b",
+    "experiments/radar_domain/catalog_visibility_20261205.py": "dd308620b38233ac115c2e90e52f0c5a9c7fe3c1ea3a593e96878215211399d7",
+    "experiments/radar_domain/table_program.py": "34d79819f5a9da14900da90879c12ba1f700650faaac091320aa32a42a77d182",
+    "experiments/radar_domain/table_runtime_executor.py": "6ade1c22ea2aaf86b21d1246fa33ac53a2e996c0f393299501e69c2dea16c9e8"
+  },
+  "by_population": {
+    "real_development": {
+      "questions": 12,
+      "correct": 0,
+      "accuracy": 0.0,
+      "completed": 6,
+      "well_formed": 1,
+      "stop_reasons": {
+        "generation_budget": 1,
+        "finished": 6,
+        "call_budget": 5
+      },
+      "totals": {
+        "calls": 187,
+        "invalid_calls": 135,
+        "input_tokens": 465019,
+        "generated_tokens": 8611,
+        "total_tokens": 473630
+      }
+    },
+    "synthetic_development": {
+      "questions": 96,
+      "correct": 86,
+      "accuracy": 0.8958333333333334,
+      "completed": 94,
+      "well_formed": 92,
+      "stop_reasons": {
+        "finished": 94,
+        "call_budget": 2
+      },
+      "totals": {
+        "calls": 602,
+        "invalid_calls": 50,
+        "input_tokens": 1534116,
+        "generated_tokens": 23842,
+        "total_tokens": 1557958
+      }
+    }
+  },
+  "cpu_fixed_action_audit": {
+    "synthetic": {
+      "questions": 96,
+      "scan_events": 110,
+      "scan_rejected": 1,
+      "scan_nonempty": 102,
+      "events_identical_except_added_metadata": 602,
+      "episodes_with_identical_answer_and_call_count": 96,
+      "questions_eligible_for_feedback": 7,
+      "feedback_eligible_scan_events": 7
+    },
+    "real_development": {
+      "questions": 12,
+      "feedback_eligible_scan_events": 7,
+      "scan_events": 17,
+      "scan_rejected": 10,
+      "scan_nonempty": 0,
+      "events_identical_except_added_metadata": 187,
+      "episodes_with_identical_answer_and_call_count": 12,
+      "questions_eligible_for_feedback": 7
+    }
+  },
+  "new_model_predictions_produced_by_audit": false,
+  "final_holdout_opened": false,
+  "interpretation": "Source-directory intervention improved synthetic dev from 0/96 to 86/96; real dev remains 0/12. This is unchanged-model interface evidence.",
+  "next_intervention": "One same-I full-dev evaluation with metadata after accepted empty Scan; initial prompt/query semantics/scoring unchanged."
+}
