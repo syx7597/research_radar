@@ -1,0 +1,285 @@
+{
+  "schema": "radar_schema_result_review_v1",
+  "status": "passed",
+  "date": "2026-12-06",
+  "questions": 108,
+  "score_sha256": "ad4619bf2b7ea952d311e71f60bf7ff84d2e220dde0733a29e7559fedf00d9cb",
+  "source_files_sha256": {
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/catalog.json": "14afa129f7349cc50c4a75925ba854fb0b47398e8078879b1b1ea1f9f13420b3",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/metadata.jsonl": "c55907b00ed8732ba2a90b23b9313ab583902efd95e29938f15faddc319f7f0a",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/questions.jsonl": "56bf2aa197a0122ee19b2d821dc5b05217194622dd1e08f454e7a4af56437fb6",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/references.jsonl": "807931f528eb29a0a0cfc33ddfbbbac3ec60e6e974de090dc0e68c8dcce1f7a9",
+    "data/radar_domain_recovery_v2/frozen_20261107/split_manifest.json": "c99481974f3906b4673a7d14bc58b8925be66362f5d905caf821b47d4f871952",
+    "data/radar_domain_recovery_v2/frozen_20261107/train/catalog.json": "889ed133ed9bbd52a1ed6635e9a21a3f5078f057163cde281b4733b32e9e9a03",
+    "data/radar_domain_recovery_v2/frozen_20261107/train/metadata.jsonl": "885413e97e2838d2c2d5ae7e23b7b47fa790a28a436c64da64deb94e2534dfa0",
+    "data/radar_domain_recovery_v2/frozen_20261107/train/questions.jsonl": "abaf611201f75e06cc025a444fa7a5cf031191fd8cb0dce734c7fec23784b8a0",
+    "data/radar_domain_recovery_v2/frozen_20261107/train/references.jsonl": "6f36b6c96de0ba94ec59d246db160bf98bd27184958cdf4fc807fab483cfd5b3",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/generation.json": "10d092d32473c2605c496c183a129e96b66f12dee7c9a42c8a12276512a5282d",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/rollouts.jsonl": "eda223f708a6e088d7d18eadf78c79d991d00730cfa67936e0f4047483f6bbec",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/scored.jsonl": "1a6eaa2e36ecec0e32e208f9df5fe9634789ec70f69882751cd0ae7d02a1456f",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/schema_dev_20261205_v1/generation.json": "52a64872ac337ef3da056a7d55cb3af4ff27371431222cf1f53b663e3d381927",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/schema_dev_20261205_v1/rollouts.jsonl": "0f6c9ea282c6179555d028a68e67a0f6833d64d49ded311bca93b5e7f8604382",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/schema_dev_20261205_v1/scored.jsonl": "fe9be078bf087345b0be425fc68409039a976dd6309fa9c780978574183eb09f",
+    "experiments/radar_domain/catalog_visibility_20261205.py": "dd308620b38233ac115c2e90e52f0c5a9c7fe3c1ea3a593e96878215211399d7",
+    "experiments/radar_domain/schema_feedback_20261205.py": "c909351694c623e50d34cce65c564c3f61e9bf601f732e31da37b136cff74a8b",
+    "results/agent_feedback/jobs/radar_domain_catalog_20261205_v1_outer.json": "ad79910a8f8cfa1b67848e47fd34ad561416e4f3ef48fbecff5617a745320416",
+    "results/agent_feedback/jobs/radar_domain_schema_20261205_v1_outer.json": "e5c5118d6d88c2fc70982b99c1c79f848883ab0d2e4cfe0be55fb7da01fd52c3",
+    "results/radar_domain/catalog_dev_20261205_v1/complete.json": "ae3d9a894e90b51289c3687f0091cbb0096765853011337fbd162666b1008deb",
+    "results/radar_domain/catalog_dev_20261205_v1/generation.complete.json": "84e9646ff090615f72bb667750e487605a018a1620c07e1fda0ab75d53e7ffbf",
+    "results/radar_domain/catalog_dev_20261205_v1/runtime.json": "9dec912bb8d83a7f66d04e007507853fe21e513692475f052ea5a52ef6d475a2",
+    "results/radar_domain/catalog_dev_20261205_v1/score.json": "36b7f315965fab310c30ff8aba866549a154f3026cee04f73e3534c764716455",
+    "results/radar_domain/schema_dev_20261205_v1/complete.json": "8a8be86fde885fd0420bbdad6f88e2063830f0233871f9588c8689be2f753f75",
+    "results/radar_domain/schema_dev_20261205_v1/generation.complete.json": "f9cac05960ddd670690edd819ee3a8bd9266f0b49331eeb4bbb7c93f81f0e0ca",
+    "results/radar_domain/schema_dev_20261205_v1/runtime.json": "64d1d8d6b782a45e9596efe294db529105f5692189a6b3ddd5792f565e139ffb",
+    "results/radar_domain/schema_dev_20261205_v1/score.json": "ad4619bf2b7ea952d311e71f60bf7ff84d2e220dde0733a29e7559fedf00d9cb",
+    "scripts/radar_restart_20261206/review_schema_results.py": "6ef6c2c81f71290d0352ace78c79a9019fbff0d518ebb0389ce923e9e2b1aa34"
+  },
+  "overall": {
+    "questions": 108,
+    "correct": 86,
+    "accuracy": 0.7962962962962963,
+    "completed": 100,
+    "well_formed": 91,
+    "stop_reasons": {
+      "finished": 100,
+      "call_budget": 8
+    },
+    "totals": {
+      "calls": 775,
+      "invalid_calls": 192,
+      "input_tokens": 1984963,
+      "generated_tokens": 30723,
+      "total_tokens": 2015686
+    }
+  },
+  "by_population": {
+    "real_development": {
+      "questions": 12,
+      "correct": 0,
+      "accuracy": 0.0,
+      "completed": 6,
+      "well_formed": 1,
+      "stop_reasons": {
+        "finished": 6,
+        "call_budget": 6
+      },
+      "totals": {
+        "calls": 181,
+        "invalid_calls": 142,
+        "input_tokens": 464408,
+        "generated_tokens": 7204,
+        "total_tokens": 471612
+      }
+    },
+    "synthetic_development": {
+      "questions": 96,
+      "correct": 86,
+      "accuracy": 0.8958333333333334,
+      "completed": 94,
+      "well_formed": 90,
+      "stop_reasons": {
+        "finished": 94,
+        "call_budget": 2
+      },
+      "totals": {
+        "calls": 594,
+        "invalid_calls": 50,
+        "input_tokens": 1520555,
+        "generated_tokens": 23519,
+        "total_tokens": 1544074
+      }
+    }
+  },
+  "paired_with_catalog_v1": {
+    "corrected": 0,
+    "regressed": 0
+  },
+  "feedback_behavior_by_population": {
+    "real_development": {
+      "triggered_questions": 7,
+      "feedback_events": 7,
+      "prefix_through_trigger_action_identical": 7,
+      "triggered_correct": 0,
+      "post_feedback_scan_calls": 0,
+      "post_feedback_nonempty_scan_calls": 0,
+      "untriggered_questions": 5,
+      "untriggered_identical_except_provenance": 5
+    },
+    "synthetic_development": {
+      "untriggered_questions": 89,
+      "untriggered_identical_except_provenance": 89,
+      "triggered_questions": 7,
+      "feedback_events": 7,
+      "prefix_through_trigger_action_identical": 7,
+      "triggered_correct": 0,
+      "post_feedback_scan_calls": 0,
+      "post_feedback_nonempty_scan_calls": 0
+    }
+  },
+  "feedback_behavior_total": {
+    "untriggered_questions": 94,
+    "untriggered_identical_except_provenance": 94,
+    "triggered_questions": 14,
+    "feedback_events": 14,
+    "prefix_through_trigger_action_identical": 14,
+    "triggered_correct": 0,
+    "post_feedback_scan_calls": 0,
+    "post_feedback_nonempty_scan_calls": 0
+  },
+  "fixed_reference_program_coverage": {
+    "synthetic_train": {
+      "questions": 576,
+      "source_groups": 96,
+      "task_types": {
+        "Q01": 96,
+        "Q02": 96,
+        "Q03": 96,
+        "Q04": 96,
+        "Q05": 96,
+        "Q06": 96
+      },
+      "function_calls": {
+        "Assemble": 576,
+        "Assess": 96,
+        "Derive": 96,
+        "Expand": 96,
+        "Filter": 288,
+        "Join": 96,
+        "Project": 864,
+        "Scan": 672,
+        "finish": 576
+      },
+      "function_sequence_patterns": 6,
+      "action_count_including_finish": {
+        "minimum": 4,
+        "maximum": 9,
+        "histogram": {
+          "4": 96,
+          "5": 192,
+          "6": 192,
+          "9": 96
+        }
+      },
+      "execution_steps_excluding_finish": {
+        "minimum": 3,
+        "maximum": 8
+      },
+      "scan_config_key_occurrences": {
+        "attribute": 672,
+        "component": 0,
+        "condition_absent": 0,
+        "conditions": 0,
+        "explode_subjects": 0,
+        "family_id": 672,
+        "subject": 288
+      },
+      "family_only_scan_calls": 0
+    },
+    "synthetic_development": {
+      "questions": 96,
+      "source_groups": 16,
+      "task_types": {
+        "Q01": 16,
+        "Q02": 16,
+        "Q03": 16,
+        "Q04": 16,
+        "Q05": 16,
+        "Q06": 16
+      },
+      "function_calls": {
+        "Assemble": 96,
+        "Assess": 16,
+        "Derive": 16,
+        "Expand": 16,
+        "Filter": 48,
+        "Join": 16,
+        "Project": 144,
+        "Scan": 112,
+        "finish": 96
+      },
+      "function_sequence_patterns": 6,
+      "action_count_including_finish": {
+        "minimum": 4,
+        "maximum": 9,
+        "histogram": {
+          "4": 16,
+          "5": 32,
+          "6": 32,
+          "9": 16
+        }
+      },
+      "execution_steps_excluding_finish": {
+        "minimum": 3,
+        "maximum": 8
+      },
+      "scan_config_key_occurrences": {
+        "attribute": 112,
+        "component": 0,
+        "condition_absent": 0,
+        "conditions": 0,
+        "explode_subjects": 0,
+        "family_id": 112,
+        "subject": 48
+      },
+      "family_only_scan_calls": 0
+    },
+    "real_development": {
+      "questions": 12,
+      "source_groups": 7,
+      "task_types": {
+        "source_composition": 12
+      },
+      "function_calls": {
+        "Assemble": 12,
+        "Assess": 3,
+        "Derive": 1,
+        "Expand": 7,
+        "Filter": 14,
+        "Join": 15,
+        "Project": 30,
+        "Scan": 28,
+        "finish": 12
+      },
+      "function_sequence_patterns": 12,
+      "action_count_including_finish": {
+        "minimum": 5,
+        "maximum": 18,
+        "histogram": {
+          "5": 3,
+          "8": 1,
+          "9": 3,
+          "11": 1,
+          "13": 1,
+          "14": 1,
+          "16": 1,
+          "18": 1
+        }
+      },
+      "execution_steps_excluding_finish": {
+        "minimum": 4,
+        "maximum": 17
+      },
+      "scan_config_key_occurrences": {
+        "attribute": 28,
+        "component": 28,
+        "condition_absent": 1,
+        "conditions": 7,
+        "explode_subjects": 7,
+        "family_id": 28,
+        "subject": 17
+      },
+      "family_only_scan_calls": 0
+    }
+  },
+  "gpu_cost": {
+    "old_domain_gpu_seconds": 4834.166847229004,
+    "attempt_gpu_seconds": 1319.4118390083313,
+    "domain_gpu_seconds": 6153.578686237335,
+    "project_gpu_hours": 48.08315630620877,
+    "attempt_gpu_hours": 0.36650328861342535
+  },
+  "local_backup_complete": true,
+  "new_model_predictions_produced_by_review": false,
+  "final_holdout_opened": false,
+  "interpretation": "Identical I model: 14 episodes received metadata feedback; none issued another structured Scan or became correct. Synthetic 86/96 and real 0/12 remain unchanged. This is an interface diagnostic, not an A/C recovery-training comparison."
+}
