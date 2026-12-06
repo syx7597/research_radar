@@ -9,3 +9,5 @@
 进度见status.json、local_mirror_status.json。生成结束后自动完整CPU重放评分并同步本地，最终24+12题保持待方案固定后评价。
 
 见[完整方案](../../../docs/RADAR_DISCOVERY_ADAPTATION_20261206.md)。
+
+已启动本地完整结果审阅等待任务，状态见review_watcher_status.json。全部生成、评分、备份完成后自动运行review_discovery_results.py，输出result_review.json；部分运行不评分，不自动追加GPU任务。
