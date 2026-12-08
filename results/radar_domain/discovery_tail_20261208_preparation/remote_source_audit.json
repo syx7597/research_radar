@@ -1,0 +1,60 @@
+{
+  "status": "source_verified_on_server",
+  "rows": 71,
+  "raw_sha256": "a15b2c5b76f5f01b1dfacbe7e9dd83a84be6572b98e3c9a1f5de25cd4a8c13f7",
+  "source_processes_checked_dead": [
+    544558,
+    544635
+  ],
+  "pid_checks": {
+    "544558": true,
+    "544635": true
+  },
+  "source_files_sha256": {
+    "results/radar_domain/discovery_dev_20261206_v1/plan.json": "6158a869957ec68dbf418fbf707fff9237afd3a21760e97fc4bafa639e7d0bac",
+    "results/radar_domain/discovery_dev_20261206_v1/freeze_record.json": "658b3e9134d811ee2db697f9eb67f2bd86b74c8962c3b4dfd803846768f9a7a0",
+    "results/radar_domain/discovery_dev_20261206_v1/config.json": "969dcb4fb34b8795e8b07fa03fbdbacb0b16bc3cdaf43ff4c8b57ac2b878652f",
+    "results/radar_domain/discovery_dev_20261206_v1/runtime.json": "5bd356552b4f171bb9d48bceb3db3124026e0cd8b3ede505e57958e85105c355",
+    "results/radar_domain/discovery_dev_20261206_v1/status.json": "fae4089f74cb3e648e0a319877b1fde0d8afd8a98eea9e0dbc68e19b52b263be",
+    "data/radar_domain_recovery_v2/discovery_dev_20261206_v1/generation.json": "c4f3abf48c1811ecc306c1b02aad1176aef42cef94964a9618a248a86d8c1f19",
+    "data/radar_domain_recovery_v2/discovery_dev_20261206_v1/rollouts.jsonl": "a15b2c5b76f5f01b1dfacbe7e9dd83a84be6572b98e3c9a1f5de25cd4a8c13f7",
+    "results/agent_feedback/jobs/radar_domain_discovery_dev_20261206_v1_outer.json": "4b0958fedf8775ad51eee3270f9e7f3d7951daafae6714f240e43a9ba4caf4fa"
+  },
+  "inner_preserved": {
+    "job_id": "radar_domain_discovery_dev_20261206_v1_generate",
+    "phase": "generation",
+    "pid": 544635,
+    "status": "running",
+    "started_at_utc": "2026-12-06T13:45:37.199658+00:00",
+    "gpu_count": 1,
+    "reserved_gpu_hours": 0.75,
+    "accounting": "wall-clock allocation including loading, model smoke, compute and saving"
+  },
+  "old_outer": {
+    "name": "radar_domain_discovery_dev_20261206_v1_outer",
+    "supervisor_pid": 544558,
+    "child_pid": 544635,
+    "user": "yxsong",
+    "uid": 1001,
+    "gpus": [
+      0
+    ],
+    "command": [
+      "/home/yxsong/research_radar/.venv/bin/python",
+      "-u",
+      "-m",
+      "experiments.radar_domain.discovery_dev_runs_20261206",
+      "worker"
+    ],
+    "started_at": 1796564695.597365,
+    "finished_at": 1796567364.5938857,
+    "status": "failed",
+    "plan_sha256": "6158a869957ec68dbf418fbf707fff9237afd3a21760e97fc4bafa639e7d0bac",
+    "cap_gpu_seconds": 2700,
+    "evidence_kind": "real_model",
+    "heartbeat_at": 1796567364.304298,
+    "stop_reason": "Attempt, domain or project allowance exhausted",
+    "returncode": -15,
+    "gpu_seconds": 2668.996520757675
+  }
+}

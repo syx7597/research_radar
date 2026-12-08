@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-08",
+  "status": "prefix_replay_and_tail_cpu_checks_passed",
+  "tests_local": 28,
+  "tests_server": 28,
+  "prefix_rows": 71,
+  "prefix_events_replayed": 995,
+  "prefix_predictions_scored": false,
+  "independent_review": "separate supervisor and evaluator agents; root checked interfaces, preserved provenance and shared scoring",
+  "segments": {
+    "part0": [
+      70,
+      90
+    ],
+    "part1": [
+      90,
+      108
+    ]
+  },
+  "new_questions": 37,
+  "overlap_diagnostic_questions": 1,
+  "launch": {
+    "date": "2026-12-08",
+    "pid": 704731,
+    "user": "yxsong",
+    "launched_at": 1796740143.2961993,
+    "command": [
+      "/home/yxsong/research_radar/.venv/bin/python",
+      "-u",
+      "-m",
+      "experiments.radar_domain.discovery_tail_runs_20261208",
+      "run"
+    ],
+    "plan_sha256": "db43ed33fd34188a61d0544bfbd41ac55ef6fb2a753a543c3a2368367b2f1a2f",
+    "launcher_sha256": "909f060abd5aea03090b65218eaf58821f9c3fdc8c2728c358a580a0a42e7ffb"
+  }
+}
