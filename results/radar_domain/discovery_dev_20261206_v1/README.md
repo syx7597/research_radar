@@ -11,3 +11,5 @@
 见[完整方案](../../../docs/RADAR_DISCOVERY_ADAPTATION_20261206.md)。
 
 已启动本地完整结果审阅等待任务，状态见review_watcher_status.json。全部生成、评分、备份完成后自动运行review_discovery_results.py，输出result_review.json；部分运行不评分，不自动追加GPU任务。
+
+12月8日核对：评价已因单任务2700秒上限停止，保留71条固定前缀。余下37题（25合成＋12真实）待接续；无完整评分。详见interruption_review_20261208.json。原generation中的running标签保留，实际状态以外层终止记录为准。

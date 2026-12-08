@@ -1,0 +1,36 @@
+{
+  "schema": "radar_discovery_dev_interruption_review_v1",
+  "date": "2026-12-08",
+  "status": "fixed_prefix_preserved_after_per_job_cap",
+  "completed_rows": 71,
+  "remaining_rows": 37,
+  "completed_population": {
+    "synthetic": 71,
+    "real_development": 0
+  },
+  "remaining_population": {
+    "synthetic": 25,
+    "real_development": 12
+  },
+  "prefix_ids_match_frozen_order": true,
+  "complete_score_available": false,
+  "partial_predictions_scored": false,
+  "outer_gpu_seconds": 2668.996520757675,
+  "outer_cap_seconds": 2700,
+  "cleanup_reserve_seconds": 35,
+  "stop_cause": "Per-job cap: elapsed plus cleanup reservation exceeds 2700 seconds; domain/project caps remain available.",
+  "domain_gpu_hours_from_archived_ledger": 2.7893841818968457,
+  "project_gpu_hours_from_archived_ledger": 49.163213075261915,
+  "raw_running_manifest_note": "Preserved manifest predates forced termination; outer job and status are terminal failed.",
+  "independent_ai_audit": "Prefix coverage, per-job cap and remaining budget independently confirmed.",
+  "next_step": "Prepare versioned completion of the remaining fixed 37 questions with the same checkpoint, prompts, budgets and deterministic decoding; then replay and score the complete 108.",
+  "source_files_sha256": {
+    "results/radar_domain/discovery_dev_20261206_v1/status.json": "fae4089f74cb3e648e0a319877b1fde0d8afd8a98eea9e0dbc68e19b52b263be",
+    "results/radar_domain/discovery_dev_20261206_v1/plan.json": "6158a869957ec68dbf418fbf707fff9237afd3a21760e97fc4bafa639e7d0bac",
+    "results/radar_domain/discovery_dev_20261206_v1/local_mirror_status.json": "dfebb2dac334e053ab95302b9e24982a90bf0e48d2e04dba0787ed64b6a35138",
+    "results/radar_domain/discovery_dev_20261206_v1/review_watcher_status.json": "c368a5f670ed461b126a458755ca7e065abd63f3abb3abe09e5cc010320e5608",
+    "data/radar_domain_recovery_v2/discovery_dev_20261206_v1/generation.json": "c4f3abf48c1811ecc306c1b02aad1176aef42cef94964a9618a248a86d8c1f19",
+    "data/radar_domain_recovery_v2/discovery_dev_20261206_v1/rollouts.jsonl": "a15b2c5b76f5f01b1dfacbe7e9dd83a84be6572b98e3c9a1f5de25cd4a8c13f7",
+    "results/agent_feedback/jobs/radar_domain_discovery_dev_20261206_v1_outer.json": "4b0958fedf8775ad51eee3270f9e7f3d7951daafae6714f240e43a9ba4caf4fa"
+  }
+}
