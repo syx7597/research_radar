@@ -1,0 +1,73 @@
+{
+  "schema": "radar_discovery_failure_mode_review_v1",
+  "status": "passed",
+  "date": "2026-12-08",
+  "baseline": {
+    "questions": 108,
+    "calls": 789,
+    "invalid_calls": 185,
+    "invalid_categories": {
+      "scan_unsupported_keys": 7,
+      "dependency_or_call_structure_requirement": 73,
+      "invalid_finish": 13,
+      "outer_tool_call_parse": 52,
+      "other_parameters_fields_operations": 27,
+      "inner_config_json": 13
+    },
+    "unsupported_scan_with_source_id": 1,
+    "first_call_rejected_source_id": {
+      "synthetic": 1
+    },
+    "questions_with_repeated_identical_error": 8,
+    "additional_repeated_identical_errors": 83
+  },
+  "adapted": {
+    "questions": 108,
+    "calls": 1636,
+    "invalid_calls": 1188,
+    "invalid_categories": {
+      "scan_unsupported_keys": 718,
+      "dependency_or_call_structure_requirement": 156,
+      "other_parameters_fields_operations": 124,
+      "inner_config_json": 125,
+      "outer_tool_call_parse": 60,
+      "invalid_finish": 5
+    },
+    "unsupported_scan_with_source_id": 699,
+    "first_call_rejected_source_id": {
+      "synthetic": 91,
+      "real_development": 5
+    },
+    "questions_with_repeated_identical_error": 55,
+    "additional_repeated_identical_errors": 869
+  },
+  "training_first_legal_family_only_scan_and_supervised_span_verified": 576,
+  "training_source_id_parameters": 0,
+  "training_prompts_verified": 576,
+  "development_prompts_verified": 216,
+  "representative_question_ids": [
+    "SYN-D-0001:Q01",
+    "RDR-DEV-01"
+  ],
+  "interpretation": "The observed regression includes unsupported source_id Scan keys and repeated invalid operations. Training targets and inference prompts match the registered interface. The causal training mechanism is not established by training loss.",
+  "final_holdout_opened": false,
+  "gpu_used": false,
+  "source_files_sha256": {
+    "data/radar_domain_recovery_v2/discovery_tail_20261208_v1/assembled.jsonl": "f16e4f200b144c21bf2d274bbd1b06db449cbceae347faa1564d9590641c496b",
+    "data/radar_domain_recovery_v2/discovery_tail_20261208_v1/scored.jsonl": "6076cd642ef9ebd8f41a323ab3bd969785a83e92418dd071309a14faebaf13a6",
+    "results/radar_domain/discovery_tail_20261208_v1/assembly_manifest.json": "911cb91ef20b0dcb9b1b1612b17175aca704383329da9b95b87a031551ced720",
+    "results/radar_domain/discovery_tail_20261208_v1/score.json": "799faa3e844fd8a736124350f8f51cc26357f8859f9ede16a8af869072e039f2",
+    "results/radar_domain/discovery_tail_20261208_v1/result_review.json": "336b2082414a309a04ad4f3079351e1a5d293ddf52e363f9c2680ac7ae51cd2f",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/rollouts.jsonl": "eda223f708a6e088d7d18eadf78c79d991d00730cfa67936e0f4047483f6bbec",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/questions.jsonl": "56bf2aa197a0122ee19b2d821dc5b05217194622dd1e08f454e7a4af56437fb6",
+    "data/radar_domain_recovery_v2/frozen_20261107/dev/catalog.json": "14afa129f7349cc50c4a75925ba854fb0b47398e8078879b1b1ea1f9f13420b3",
+    "data/radar_domain_recovery_v2/discovery_candidate_20261206_v1/references.jsonl": "1e7bd1039ef7cdbc8e76b7f04b4b955a5ad0863657ddd216f1eb51055bb09aca",
+    "data/radar_domain_recovery_v2/discovery_candidate_20261206_v1/trajectories.jsonl": "2f138c602d1b3862939770e2a84006b715902ce518a0ec4e72430072012fa05c",
+    "data/radar_domain_recovery_v2/discovery_candidate_20261206_v1/packed.jsonl": "a69a325629ce82107fdccf88b0ccf66b3b0e461ea4e6aa63bce6f3ff8f4300fe",
+    "cache/qwen2.5-3b-tokenizer/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "cache/qwen2.5-3b-tokenizer/tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "results/radar_domain/discovery_candidate_20261206_v1/preparation.json": "daa22898a2a34b78a1fb6a7fc4e907d24cef1b88781124057d7485826e603425",
+    "data/radar_domain_recovery_v2/frozen_20261107/train/catalog.json": "889ed133ed9bbd52a1ed6635e9a21a3f5078f057163cde281b4733b32e9e9a03",
+    "scripts/radar_restart_20261208/review_failure_modes.py": "1292edd975a417c95f1c537d971381b155cd517692e0bc0d76c69cafb6de7d62"
+  }
+}

@@ -11,3 +11,5 @@
 本地/服务器各28项CPU检查通过。无新训练，最终24+12题保持。
 
 详见[接续协议](../../../docs/RADAR_DISCOVERY_ADAPTATION_20261206.md)。
+
+最终状态（2026-12-09归档）：完整108题评分及独立复核已完成，见final_status.json、score.json、result_review.json。原status.json保留首次CPU判据失败；scoring_recovery.complete.json记录v2修复后的完成证据。合成39/96、真实0/12，本轮不进入A/C，决定见round_decision.json。

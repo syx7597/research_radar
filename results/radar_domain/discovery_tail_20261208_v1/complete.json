@@ -1,0 +1,39 @@
+{
+  "schema": "radar_discovery_tail_scoring_complete_v1",
+  "status": "completed",
+  "plan_sha256": "db43ed33fd34188a61d0544bfbd41ac55ef6fb2a753a543c3a2368367b2f1a2f",
+  "outputs_sha256": {
+    "data/radar_domain_recovery_v2/discovery_tail_20261208_v1/assembled.jsonl": "f16e4f200b144c21bf2d274bbd1b06db449cbceae347faa1564d9590641c496b",
+    "data/radar_domain_recovery_v2/discovery_tail_20261208_v1/scored.jsonl": "6076cd642ef9ebd8f41a323ab3bd969785a83e92418dd071309a14faebaf13a6",
+    "results/radar_domain/discovery_tail_20261208_v1/assembly_manifest.json": "911cb91ef20b0dcb9b1b1612b17175aca704383329da9b95b87a031551ced720",
+    "results/radar_domain/discovery_tail_20261208_v1/score.json": "799faa3e844fd8a736124350f8f51cc26357f8859f9ede16a8af869072e039f2",
+    "results/radar_domain/discovery_tail_20261208_v1/result_review.json": "336b2082414a309a04ad4f3079351e1a5d293ddf52e363f9c2680ac7ae51cd2f"
+  },
+  "budget": {
+    "prior_domain_gpu_seconds": 10041.783054828644,
+    "segments_gpu_seconds": {
+      "part0": 782.4353673458099,
+      "part1": 925.8355498313904
+    },
+    "additional_gpu_seconds": 1708.2709171772003,
+    "domain_gpu_seconds": 11750.053972005844,
+    "project_gpu_hours": 49.637732774477804,
+    "preserved_prefix_attempt_gpu_seconds": 2668.996520757675,
+    "adapted_evaluation_gpu_seconds": 4377.2674379348755,
+    "selected_108_complete_row_totals": {
+      "calls": 1636,
+      "invalid_calls": 1188,
+      "input_tokens": 4846630,
+      "generated_tokens": 101888,
+      "total_tokens": 4948518
+    },
+    "all_109_recorded_complete_row_totals": {
+      "calls": 1644,
+      "invalid_calls": 1190,
+      "input_tokens": 4867296,
+      "generated_tokens": 102196,
+      "total_tokens": 4969492
+    },
+    "unpersisted_interrupted_question_tokens": "Unavailable; original actual supervisor GPU cost remains included."
+  }
+}

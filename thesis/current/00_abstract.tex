@@ -9,7 +9,7 @@
 
 同方案重训复现取得4.725个百分点的准确率增量。在重建初始模型求解失败且可构造接续状态的357道问题上，同状态评价显示，偏离历史下平均准确率由4.06\%提高至39.50\%；相对于正常历史的额外增量为20.59个百分点，95\%区间为$[15.97,25.49]$，体现了恢复监督对偏离后继续求解的作用。
 
-专业资料应用以雷达参数查询为案例，将量值、条件与来源纳入同一类型执行接口，完成来源隔离任务与参考程序验证，为同一恢复方法的域内对照提供基础。
+专业资料应用以雷达参数查询为案例，将量值、条件与来源纳入同一类型执行接口，并完成108题开发实测。来源目录使合成开发正确数由0/96提高到86/96；主动目录读取的共享成功适配得到39/96，真实开发题保持0/12。执行分析将迁移问题具体定位到工具字段生成、重复无效操作及组合任务覆盖。
 
 研究建立了恢复目标构造、受控训练与执行分析相衔接的流程，为训练集具有参考程序的只读多步知识查询提供了改善完整求解的方法与实证。
 
@@ -26,7 +26,7 @@ Paired LoRA continuation training uses Qwen2.5-3B-Instruct. On a project-held-ou
 
 A reconstruction of the same training recipe reproduces a gain of 4.725 percentage points. On 357 questions with constructible continuation states, selected from the reconstructed initial model's failed episodes, same-state evaluation improves mean accuracy under divergent histories from 4.06\% to 39.50\%. The gain exceeds that under normal histories by 20.59 percentage points, with a 95\% interval of $[15.97,25.49]$, providing behavioral evidence of improved continuation after divergence.
 
-An application case based on radar technical documents incorporates parameter values, conditions, and sources into a typed execution interface. Source-separated tasks and reference-program validation establish a basis for evaluating the same recovery-supervision method in professional-document queries.
+An application case based on radar technical documents incorporates parameter values, conditions, and sources into a typed execution interface and completes evaluation on 108 development questions. Exposing a source directory improves synthetic accuracy from 0/96 to 86/96; shared successful-trajectory adaptation obtains 39/96, while real-source questions remain at 0/12. Execution analysis identifies unsupported tool fields, repeated invalid operations, and gaps in compositional task coverage.
 
 The study links recovery-target construction, controlled training, and execution analysis. It provides a method and empirical evidence for improved complete solving in read-only multi-step knowledge queries with reference programs available for training.
 

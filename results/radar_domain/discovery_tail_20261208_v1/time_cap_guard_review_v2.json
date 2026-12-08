@@ -1,0 +1,27 @@
+{
+  "schema": "radar_tail_timeout_guard_review_v2",
+  "status": "passed",
+  "date": "2026-12-08",
+  "repair": "Validate the frozen historical per-job timeout numerically; accept its actual combined-budget message.",
+  "evidence": {
+    "elapsed_gpu_seconds": 2668.996520757675,
+    "cleanup_reservation_seconds": 35,
+    "per_job_cap_seconds": 2700,
+    "original_stop_reason": "Attempt, domain or project allowance exhausted",
+    "domain_hours_including_cleanup": 2.7991064041190676,
+    "project_hours_including_cleanup": 49.17293529748414
+  },
+  "model_or_predictions_modified": false,
+  "scoring_semantics_modified": false,
+  "original_failure_log_preserved": true,
+  "source_files_sha256": {
+    "experiments/radar_domain/discovery_tail_scoring_20261208_v2.py": "cbfb7a3a7c9c1df8a1ed5f64db7d9401feed6bcdfd8369c2343032594fba82bf",
+    "experiments/radar_domain/discovery_tail_evaluation_20261208.py": "500bad69d6f586b9823d2e316834011d52b3a2c4c8b5fa9bfff02036ef4b9d91",
+    "results/radar_domain/discovery_tail_20261208_v1/plan.json": "db43ed33fd34188a61d0544bfbd41ac55ef6fb2a753a543c3a2368367b2f1a2f",
+    "results/agent_feedback/jobs/radar_domain_discovery_dev_20261206_v1_outer.json": "4b0958fedf8775ad51eee3270f9e7f3d7951daafae6714f240e43a9ba4caf4fa",
+    "results/radar_domain/discovery_dev_20261206_v1/plan.json": "6158a869957ec68dbf418fbf707fff9237afd3a21760e97fc4bafa639e7d0bac",
+    "results/radar_domain/discovery_train_20261206_v1/complete.json": "aae592539682245230b0c5ace76f9b32a69da581b6ab35dc23f098b29dbd265d",
+    "results/radar_domain/discovery_tail_20261208_v1/tails.complete.json": "fb70bf15c9bb9c1052116c7c40bf0038788f7b1faa34596e7949ba671190765b",
+    "results/radar_domain/discovery_tail_20261208_v1/status.json": "7bb83f0e87194685d94e4f5d601451b58566b781fb828ba2223c3485bffc1b38"
+  }
+}

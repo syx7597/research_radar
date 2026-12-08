@@ -1,0 +1,60 @@
+{
+  "schema": "radar_domain_round_decision_v1",
+  "date": "2026-12-08",
+  "status": "closed_without_domain_AC",
+  "rule": "Proceed to domain A/C only after correct real-source development answers are observed. This round closes when real development remains 0/12.",
+  "rule_satisfied": false,
+  "results": {
+    "synthetic_baseline_correct": 86,
+    "synthetic_adapted_correct": 39,
+    "synthetic_questions": 96,
+    "real_adapted_correct": 0,
+    "real_questions": 12,
+    "synthetic_corrected": 7,
+    "synthetic_regressed": 54
+  },
+  "discovery_adapter_promoted": false,
+  "retained_reference_checkpoint": "data/radar_domain_recovery_v2/restart_20261201_v1/I/model",
+  "retained_interface": "catalog_visibility_20261205",
+  "AC_recovery_effect_evaluated_in_this_round": false,
+  "additional_training_started": false,
+  "final_24_plus_12_model_evaluation_started": false,
+  "human_source_reviews_added": 0,
+  "next_work": "Report completed public method results and domain development evidence; improve task and tool-contract coverage before any future domain A/C study.",
+  "budget": {
+    "prior_domain_gpu_seconds": 10041.783054828644,
+    "segments_gpu_seconds": {
+      "part0": 782.4353673458099,
+      "part1": 925.8355498313904
+    },
+    "additional_gpu_seconds": 1708.2709171772003,
+    "domain_gpu_seconds": 11750.053972005844,
+    "project_gpu_hours": 49.637732774477804,
+    "preserved_prefix_attempt_gpu_seconds": 2668.996520757675,
+    "adapted_evaluation_gpu_seconds": 4377.2674379348755,
+    "selected_108_complete_row_totals": {
+      "calls": 1636,
+      "invalid_calls": 1188,
+      "input_tokens": 4846630,
+      "generated_tokens": 101888,
+      "total_tokens": 4948518
+    },
+    "all_109_recorded_complete_row_totals": {
+      "calls": 1644,
+      "invalid_calls": 1190,
+      "input_tokens": 4867296,
+      "generated_tokens": 102196,
+      "total_tokens": 4969492
+    },
+    "unpersisted_interrupted_question_tokens": "Unavailable; original actual supervisor GPU cost remains included."
+  },
+  "source_files_sha256": {
+    "results/radar_domain/discovery_tail_20261208_v1/score.json": "799faa3e844fd8a736124350f8f51cc26357f8859f9ede16a8af869072e039f2",
+    "results/radar_domain/discovery_tail_20261208_v1/result_review.json": "336b2082414a309a04ad4f3079351e1a5d293ddf52e363f9c2680ac7ae51cd2f",
+    "results/radar_domain/discovery_tail_20261208_v1/assembly_manifest.json": "911cb91ef20b0dcb9b1b1612b17175aca704383329da9b95b87a031551ced720",
+    "results/radar_domain/discovery_tail_20261208_v1/complete.json": "ff02e64a1640a7ac5179663cdeeee828b2342e95b7c71c72e4aac0336866f540",
+    "results/radar_domain/discovery_tail_20261208_v1/scoring_recovery.complete.json": "5a65dc21fb84b4fb24192ed70a3b9d3386880ae52d90c329e853a4c66c696438",
+    "results/radar_domain/discovery_tail_20261208_v1/time_cap_guard_review_v2.json": "8fac7b9a6e6cdf15cfaa64341f573359ca72eb62f98355c6b28e9aa0c12603dc",
+    "results/radar_domain/discovery_tail_20261208_v1/failure_modes_review.json": "0eef86d71c30527126b5c5fe6bf9aec9ae8dbd5c0755882f97687fcab9ee03be"
+  }
+}

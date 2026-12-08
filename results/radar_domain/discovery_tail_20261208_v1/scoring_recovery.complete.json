@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "schema": "radar_tail_scoring_recovery_v2",
+  "scoring_adapter": {
+    "path": "experiments/radar_domain/discovery_tail_scoring_20261208_v2.py",
+    "sha256": "cbfb7a3a7c9c1df8a1ed5f64db7d9401feed6bcdfd8369c2343032594fba82bf"
+  },
+  "guard_review": {
+    "path": "results/radar_domain/discovery_tail_20261208_v1/time_cap_guard_review_v2.json",
+    "sha256": "8fac7b9a6e6cdf15cfaa64341f573359ca72eb62f98355c6b28e9aa0c12603dc"
+  },
+  "outputs_sha256": {
+    "results/radar_domain/discovery_tail_20261208_v1/complete.json": "ff02e64a1640a7ac5179663cdeeee828b2342e95b7c71c72e4aac0336866f540",
+    "results/radar_domain/discovery_tail_20261208_v1/score.json": "799faa3e844fd8a736124350f8f51cc26357f8859f9ede16a8af869072e039f2",
+    "results/radar_domain/discovery_tail_20261208_v1/result_review.json": "336b2082414a309a04ad4f3079351e1a5d293ddf52e363f9c2680ac7ae51cd2f"
+  },
+  "original_supervisor_status_preserved": true,
+  "gpu_used_by_recovery": false
+}

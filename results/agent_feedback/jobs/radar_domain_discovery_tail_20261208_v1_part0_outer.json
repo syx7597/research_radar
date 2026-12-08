@@ -1,0 +1,28 @@
+{
+  "name": "radar_domain_discovery_tail_20261208_v1_part0_outer",
+  "supervisor_pid": 704731,
+  "child_pid": 704818,
+  "user": "yxsong",
+  "uid": 1001,
+  "gpus": [
+    0
+  ],
+  "command": [
+    "/home/yxsong/research_radar/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.radar_domain.discovery_tail_runs_20261208",
+    "worker",
+    "--segment",
+    "part0"
+  ],
+  "started_at": 1796740153.409016,
+  "finished_at": 1796740935.8443832,
+  "status": "completed",
+  "cap_gpu_seconds": 2700,
+  "plan_sha256": "db43ed33fd34188a61d0544bfbd41ac55ef6fb2a753a543c3a2368367b2f1a2f",
+  "evidence_kind": "real_model",
+  "heartbeat_at": 1796740933.7025537,
+  "returncode": 0,
+  "gpu_seconds": 782.4353673458099
+}

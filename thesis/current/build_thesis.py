@@ -55,6 +55,16 @@ def check_sources():
             raise ValueError("Same-state manuscript evidence changed: " + name)
         files.add(path)
     files.add(same_state_manifest)
+    domain_manifest = HERE / "domain_adaptation_evidence_manifest.json"
+    domain = json.loads(domain_manifest.read_text())
+    if domain.get("status") != "verified_from_completed_results":
+        raise ValueError("Completed domain development evidence review required")
+    for name, expected in domain["inputs_sha256"].items():
+        path = ROOT / name
+        if not path.is_file() or sha(path) != expected:
+            raise ValueError("Domain development manuscript evidence changed: " + name)
+        files.add(path)
+    files.add(domain_manifest)
     body, separator, appendices = text.partition(r"\appendix")
     chapters = re.findall(r"\\chapter\{([^}]+)\}", body)
     appendix_chapters = re.findall(r"\\chapter\{([^}]+)\}", appendices) if separator else []
