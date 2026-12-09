@@ -1,0 +1,48 @@
+{
+  "schema": "radar_mechanism_intermediate_value_review_v1",
+  "date": "2026-12-09",
+  "status": "passed",
+  "complete_continuations": 168,
+  "episodes_with_correct_intermediate_value_observation": 0,
+  "episodes_with_correct_value_text_and_singleton_target": 0,
+  "successful_value_text_readouts": [
+    {
+      "id": "RKM-RQ2-WRS-01",
+      "arm": "C_20261003",
+      "condition": "divergent",
+      "scalar_matches": false,
+      "singleton_target": false,
+      "value_observation_characters": 12,
+      "eventually_finished": true
+    },
+    {
+      "id": "RKM-RQ2-JRC-01",
+      "arm": "A_20261004",
+      "condition": "divergent",
+      "scalar_matches": false,
+      "singleton_target": false,
+      "value_observation_characters": 131,
+      "eventually_finished": true
+    },
+    {
+      "id": "RKM-RQ2-JRC-03",
+      "arm": "A_20261004",
+      "condition": "divergent",
+      "scalar_matches": false,
+      "singleton_target": false,
+      "value_observation_characters": 2,
+      "eventually_finished": false
+    }
+  ],
+  "readouts_at_or_over_512_character_display_limit": 0,
+  "interpretation": "No observed case had a correct executed answer value followed only by a finish failure. This does not claim that no related source records were retrieved.",
+  "human_review": false,
+  "model_generation_or_training": false,
+  "source_files_sha256": {
+    "data/radar_domain_mechanism_20261209/prepared_v1/references.jsonl": "e9423b8e0d0e706636a4a0c36a5476f9daaa9b714e867017fe3307fda5b9e930",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261003.jsonl": "0b1432e657cb0446ac89549dbbf970153239a02a68ea5092f2a9562cd405c609",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261003.jsonl": "df37103c65d3a0e5a4bc0ad6fb7e4a45076041dba439ac14d28cfb2b9f054639",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261004.jsonl": "e3116ab7f25ce4f814bbbd3bc479387c337a3393a4100b00ad261a7accc4cb10",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261004.jsonl": "d29a2c04b57b84b10a5ac2449c09b45d0a6043362788606e990db0bf9fd6296a"
+  }
+}

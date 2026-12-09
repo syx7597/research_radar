@@ -1,0 +1,107 @@
+{
+  "schema": "radar_mechanism_human_review_preparation_v1",
+  "prepared_on": "2026-12-09",
+  "status": "prepared_human_review_not_performed",
+  "case_count": 21,
+  "human_reviews_completed": 0,
+  "human_gold": false,
+  "all_cases_retained": true,
+  "all_human_fields_blank": true,
+  "question_text_and_ids_copied_exactly": true,
+  "source_locator_contains_reference_answer": false,
+  "reference_exposure_protocol": "save_independent_answer_before_opening_references_after_review.json",
+  "human_fields": [
+    "reviewer",
+    "date",
+    "independent_answer",
+    "value_unit_check",
+    "condition_scope_check",
+    "single_literal_sufficient",
+    "verdict",
+    "dispute_note",
+    "reference_seen_before_answer"
+  ],
+  "inputs": [
+    {
+      "path": "data/radar_domain_mechanism_20261209/prepared_v1/references.jsonl",
+      "sha256": "e9423b8e0d0e706636a4a0c36a5476f9daaa9b714e867017fe3307fda5b9e930"
+    },
+    {
+      "path": "data/radar_sources_v2/curation_v1/chunks.json",
+      "sha256": "21d09465b73b9f184a387d3cadb1f686f8bc47659406e48017c1350c6a7138d0"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/radar_domain_mechanism_20261209/human_review_v1/blank.csv",
+      "sha256": "a040437a6faeeb2bbf7345581f4756a5e5722870ce8c4c3cfd297de425107ca7"
+    },
+    {
+      "path": "data/radar_domain_mechanism_20261209/human_review_v1/references_after_review.json",
+      "sha256": "318c6b6136e862c1ec301327466129265ccaf40a5fef07c58775814d60d9f1da"
+    },
+    {
+      "path": "data/radar_domain_mechanism_20261209/human_review_v1/README.md",
+      "sha256": "b37febfb83fdb55ac5425b53fd1299c242c43345d67cc5e79e6933923355b146"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "data/radar_sources_v2/marine/furuno_nxt_usa_manual/response.bin",
+      "sha256": "7cce6c83593d74f9b9eba4f0a7d8c470d0d13392c99db265c2c5bba5602ddf04",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/marine/garmin_fantom_manual/response.bin",
+      "sha256": "5e7ec7a3d369239e749ae44616704ad2693589e0e82d0344f611b989cef04e36",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/marine/jrc_5200_catalog/response.bin",
+      "sha256": "f41aee676a1be8fdf5cd0da9152e6b241f903ffa412fdbf26c9b8d1e32428a61",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/marine/raymarine_spec_power/response.bin",
+      "sha256": "0841df34d3b8ae123994840277dbacf859545a85dabb9dd4863bc9f5e3f82b3a",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/marine/raymarine_spec_receiver/response.bin",
+      "sha256": "1545f164d3511f1bbf7e334935779b1485cac0afdbff74bb6e54b6fd8e255431",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/marine/raymarine_spec_transmitter/response.bin",
+      "sha256": "6ab0808f3b25300845737dc9a45d73c71c7b4684095e014389056aedcec9481a",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/replacement/metek_mrr_pro_20240705/response.bin",
+      "sha256": "bc4eba55be07839370c738e5ec1682d9e1a81a4684a25ffb7c8f26206e499ab3",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/weather/eec_ranger_x_band.pdf",
+      "sha256": "d8598b0e5d21678c7ddfd1321aae32d54599da9b9d6e2b7d2a8b83ee8a7f4036",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/weather/gamic_gmwr_25_ws.pdf",
+      "sha256": "38d4e2d64af204571043369ab39f8953cd94f386ef0a3982132347884f985612",
+      "matches_chunk_index": true
+    },
+    {
+      "path": "data/radar_sources_v2/weather/vaisala_wrs300_b212854en_e.pdf",
+      "sha256": "b68b68dc1335799b32bfb4ec2620d0f832c73a51fa369751cc461a609e4b48ca",
+      "matches_chunk_index": true
+    }
+  ],
+  "source_chunk_count": 11,
+  "source_document_count": 10,
+  "source_citation_hashes_match": true,
+  "model_input_or_reference_modified": false,
+  "selected_using_model_outputs": false,
+  "final_36_answers_opened": false,
+  "gpu_used": false
+}

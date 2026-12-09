@@ -1,0 +1,272 @@
+{
+  "schema": "radar_kopl_mechanism_linux_cpu_v1",
+  "status": "passed",
+  "questions": 21,
+  "states": 42,
+  "runtime": {
+    "user": "yxsong",
+    "uid": 1001,
+    "python_executable": "/home/yxsong/research_radar/.venv/bin/python",
+    "python_realpath": "/home/yxsong/research_radar_restore_20261130/python/cpython-3.10.20-linux-x86_64-gnu/bin/python3.10",
+    "python_prefix": "/home/yxsong/research_radar/.venv",
+    "python_version": "3.10.20 (main, Jun 23 2026, 15:20:26) [Clang 22.1.3 ]",
+    "python_hash_seed": "20261003",
+    "versions": {
+      "torch": "2.6.0+cu124",
+      "transformers": "5.18.0",
+      "tokenizers": "0.23.2",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "trl": "1.14.1",
+      "datasets": "5.2.0"
+    },
+    "package_origins": {
+      "torch": {
+        "path": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/torch/__init__.py",
+        "sha256": "5a190666c3853aa236c4d48ed64e2d4bbcd23bd32c21e64c0867646a6852e43f"
+      },
+      "transformers": {
+        "path": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/transformers/__init__.py",
+        "sha256": "5b24f5502f20ad94c5f48b19d8861edcd700224ad71b70c850e48be9992707c0"
+      },
+      "tokenizers": {
+        "path": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/tokenizers/__init__.py",
+        "sha256": "b1cee924695651af5c3dab98e8c34406ab355a2cc1d633228646c470210e649e"
+      },
+      "peft": {
+        "path": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/peft/__init__.py",
+        "sha256": "0d75f5e7919bbc0906ba285d5b5309b0d49a16a9cd87524225eae1cd480f79af"
+      },
+      "accelerate": {
+        "path": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/accelerate/__init__.py",
+        "sha256": "a479388e26b653f219788e744c45e73d0c172f021d441725ff2af89bf6ee7a8f"
+      },
+      "trl": {
+        "path": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/trl/__init__.py",
+        "sha256": "f9a1e1a33c80d05b98c7a15db447402d6da241ff10c5d62d14667c883dd0dee0"
+      },
+      "datasets": {
+        "path": "/home/yxsong/research_radar/.venv/lib/python3.10/site-packages/datasets/__init__.py",
+        "sha256": "b18317b9f08502e40156ce999274cc16b1cb14b560b0012959dd0e47f274c249"
+      }
+    },
+    "installed_distributions": {
+      "accelerate": "1.15.0",
+      "annotated-doc": "0.0.6",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "click": "8.5.1",
+      "datasets": "5.2.0",
+      "dill": "0.4.1",
+      "exceptiongroup": "1.3.2",
+      "filelock": "4.1.0",
+      "fsspec": "2026.9.0",
+      "h11": "0.16.0",
+      "hf-xet": "1.8.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.29.0",
+      "huggingface_hub": "1.33.0",
+      "idna": "3.20",
+      "jinja2": "3.1.6",
+      "markdown-it-py": "4.3.0",
+      "markupsafe": "3.0.4",
+      "mdurl": "0.1.2",
+      "mpmath": "1.3.0",
+      "multiprocess": "0.70.19",
+      "networkx": "3.4.2",
+      "numpy": "2.2.6",
+      "nvidia-cublas-cu12": "12.4.5.8",
+      "nvidia-cuda-cupti-cu12": "12.4.127",
+      "nvidia-cuda-nvrtc-cu12": "12.4.127",
+      "nvidia-cuda-runtime-cu12": "12.4.127",
+      "nvidia-cudnn-cu12": "9.1.0.70",
+      "nvidia-cufft-cu12": "11.2.1.3",
+      "nvidia-curand-cu12": "10.3.5.147",
+      "nvidia-cusolver-cu12": "11.6.1.9",
+      "nvidia-cusparse-cu12": "12.3.1.170",
+      "nvidia-cusparselt-cu12": "0.6.2",
+      "nvidia-nccl-cu12": "2.21.5",
+      "nvidia-nvjitlink-cu12": "12.4.127",
+      "nvidia-nvtx-cu12": "12.4.127",
+      "packaging": "26.4",
+      "pandas": "2.3.3",
+      "peft": "0.21.2",
+      "pip": "25.0.1",
+      "psutil": "7.2.2",
+      "pyarrow": "25.0.1",
+      "pydantic": "2.14.4",
+      "pydantic_core": "2.50.5",
+      "pygments": "2.21.0",
+      "python-dateutil": "3.0.0",
+      "pytz": "2026.6",
+      "pyyaml": "6.0.4",
+      "regex": "2026.9.29",
+      "requests": "2.34.2",
+      "rich": "15.0.0",
+      "safetensors": "0.8.0",
+      "setuptools": "75.8.0",
+      "shellingham": "1.5.4",
+      "six": "1.17.0",
+      "sympy": "1.13.1",
+      "tokenizers": "0.23.2",
+      "tomli": "2.5.0",
+      "torch": "2.6.0+cu124",
+      "tqdm": "4.70.1",
+      "transformers": "5.18.0",
+      "triton": "3.2.0",
+      "trl": "1.14.1",
+      "typer": "0.29.1",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0",
+      "wheel": "0.45.1",
+      "xxhash": "4.1.0"
+    },
+    "executor_origin": "/home/yxsong/research_radar/external/kqa_pro_baselines/Program/executor_rule.py",
+    "answer_comparator_origin": "/home/yxsong/research_radar/external/kqa_pro_baselines/evaluate.py"
+  },
+  "question_ids": [
+    "RKM-RQ2-FUR-01",
+    "RKM-RQ2-FUR-03",
+    "RKM-RQ2-GAR-01",
+    "RKM-RQ2-GAR-03",
+    "RKM-RQ2-GAR-08",
+    "RKM-RQ2-GMW-01",
+    "RKM-RQ2-GMW-03",
+    "RKM-RQ2-JRC-01",
+    "RKM-RQ2-JRC-03",
+    "RKM-RQ2-JRC-06",
+    "RKM-RQ2-MRR-01",
+    "RKM-RQ2-MRR-03",
+    "RKM-RQ2-RAY-01",
+    "RKM-RQ2-RAY-03",
+    "RKM-RQ2-RAY-06",
+    "RKM-RQ2-RNG-01",
+    "RKM-RQ2-RNG-03",
+    "RKM-RQ2-RNG-06",
+    "RKM-RQ2-WRS-01",
+    "RKM-RQ2-WRS-03",
+    "RKM-RQ2-WRS-07"
+  ],
+  "initial_prompt_ids_sha256": {
+    "RKM-RQ2-FUR-01": {
+      "clean": "187693cbed89552d7120a4982e0801d5ed0a57189aaf0f7c9e28219f737a7ef7",
+      "divergent": "b14379cbb12cc6f61f9239f2f3186d8ad784f0562f86ac51bd5bfa39d846c37d"
+    },
+    "RKM-RQ2-FUR-03": {
+      "clean": "960953151709b33d09776d277dbf3d2ad89beafaaa6cf95c4cc682ea3e646ee0",
+      "divergent": "e8559a58b42036681f524e7c633f36b06a882d1870baba6d2df99dd0a709df9a"
+    },
+    "RKM-RQ2-GAR-01": {
+      "clean": "7b8c20156ebb4f1266b14076d478e8cc625fd113e7a6cac2c020e34d1c574ffe",
+      "divergent": "307aa0be55eea7409b4fc5f1d00df56b155157648d3b3e13eb21bbb88a3f296d"
+    },
+    "RKM-RQ2-GAR-03": {
+      "clean": "d80b9d782aedd4e5c0837ae658a38a3796b8733b00a7d14d48b5139b17c8d135",
+      "divergent": "3625955c6774c8c63949b01c2a9ea6f7908679cc84ddff725034714e908160d3"
+    },
+    "RKM-RQ2-GAR-08": {
+      "clean": "19cc5727310d8434e957899d961c1831ce7aa40bb4dceebb28540706bf9e3dd5",
+      "divergent": "04a95ff11fafcdda27de761120d0852a86eeb135f5a3a35d75fa31041aa5439e"
+    },
+    "RKM-RQ2-GMW-01": {
+      "clean": "5999c993a74af49630c8979bded5c04512b745340ea42a0220106bf55ede851a",
+      "divergent": "97ebba6bd77b3d7bed2828fb35f3d9404aea21769caa5c1dc45b2cf80e0c46e2"
+    },
+    "RKM-RQ2-GMW-03": {
+      "clean": "a3cbaf4afddfbbff4466be58a2c3f87402ec3032c5877b456836049a604b5942",
+      "divergent": "8896d103cc28bbdf2f098167f4e57a5524f515a714c594155a6b16cbc7f5bdcf"
+    },
+    "RKM-RQ2-JRC-01": {
+      "clean": "ada64d15dd0885cd5d9b0d1da9243ccd86728b72bcf97ab7ca05f67c2322372b",
+      "divergent": "aa35894cbe9fce0277b110da585bfbdb09d21e4ee1974b468a19dc4f2618788c"
+    },
+    "RKM-RQ2-JRC-03": {
+      "clean": "64259f9fe81c3156e8474ed29c43d19d928e9a4fcdd8c3bc7ba12b95c797b2bb",
+      "divergent": "8a8d3b5fedc6579e1b956c855ae598eb3d9ba0c8ab8642d1503192eb1969ba57"
+    },
+    "RKM-RQ2-JRC-06": {
+      "clean": "12cf788e37a939b1e8ca3bd3ab5c350a3c09284ffaa6d4a287438b44f63c46d0",
+      "divergent": "520776ec4dba6563964aee61f4dfd8b8ff5afe44819333187627e9d9bf11f94d"
+    },
+    "RKM-RQ2-MRR-01": {
+      "clean": "1b4b34b9d901b8eeeee239b06c9bb05024fd252e3213930e6d4526b627e29241",
+      "divergent": "edb79b03779b8a3e0e9a61e48e3ddb996816a0e7936f2bab8d79d7b46e5d102b"
+    },
+    "RKM-RQ2-MRR-03": {
+      "clean": "a89b0d732ff0689a628768a7c4938c57c25a5c5ad085e0ebd327cd9d9114506c",
+      "divergent": "f136105b8c4112998d75e81c4a0e252f9559f14caee3d86f3f1026657d82704b"
+    },
+    "RKM-RQ2-RAY-01": {
+      "clean": "6e7eddba46018efd9501daba47d23ad542b34f7a0b6ecee7e397ccaa4d36a027",
+      "divergent": "967d22174d78e1acad44a2756cddfdb543cba19574439e34f94da694511e9288"
+    },
+    "RKM-RQ2-RAY-03": {
+      "clean": "6f6223a7871c23cbf345c846697848acf76ef685f827b71b5608179779912e44",
+      "divergent": "72f018626a3a039da524f81a8d5b95c48675f386846cb648762a420ce4d6a95c"
+    },
+    "RKM-RQ2-RAY-06": {
+      "clean": "46e801844b86f93976fd93558949c27bf6a4e5f9ca55a0a44265fbb8a03e0588",
+      "divergent": "f1d2fd80c4b6d3036a6b7105e6ddb097bb9925c21bced546dae1c66013815474"
+    },
+    "RKM-RQ2-RNG-01": {
+      "clean": "34408e0b60704e99008fab6a1892463e3b12f9ae80f74734aa1c0e9ee8663123",
+      "divergent": "3bac855c832a31d8cd456e4c7c7dac8c683fa7e8980ac4a9913bbf0cf80f5927"
+    },
+    "RKM-RQ2-RNG-03": {
+      "clean": "6a64271c92bc447435055ddc6a5befdd2d3ee62a1568fa41d5d8299366dc8aec",
+      "divergent": "5d5de2efdd12235410c120541b334edff07bbe1e12837d7c0f1f2efc8898e868"
+    },
+    "RKM-RQ2-RNG-06": {
+      "clean": "40e88b71e37a6b36d82a948a4fa72cb6f9fd22b93718f13b4448c7ac726ea68d",
+      "divergent": "a495ffaca40bf842179370de01253847e5837d7e6e34279c9771a294ae8bd8ff"
+    },
+    "RKM-RQ2-WRS-01": {
+      "clean": "8a3b0ab37329b06355176c6df163ec3aaf5ba21b8eaccacf21f6cf054f6df42e",
+      "divergent": "3c815399690f7a4e3b75a93c9900e704cf09f3a38758c56ad5bfb5971ff6a0c3"
+    },
+    "RKM-RQ2-WRS-03": {
+      "clean": "098931e20a643e943b7fab2e917ee020b0d1b91d8fcb9599d53842d34007ff7a",
+      "divergent": "d8bab20af4c18703e9962cce1e6b2703ed2325eb974d33b901ea2bce384e8611"
+    },
+    "RKM-RQ2-WRS-07": {
+      "clean": "869c4455ce97a2bc94c3f58c3bd056e6cbe61bf83962482647a6b17e1f507ffe",
+      "divergent": "9a5529049599f91acc43d883363f5a2b56cad0885ab850bd8af9d746f623c185"
+    }
+  },
+  "runtime_states": {
+    "path": "data/radar_domain_mechanism_20261209/prepared_v1/states.linux.jsonl",
+    "sha256": "e51612a07188972fc07fe7c4afd12f97b37e218f1731247f3549dff7dac00fa8",
+    "rows": 42
+  },
+  "native_state_review": {
+    "path": "results/radar_domain/mechanism_20261209_v1/native_state_review.json",
+    "sha256": "9bee9fb977d4cefad8145e37135dc0d8a368d6597b8a730a576e484f776c921d"
+  },
+  "inputs_sha256": {
+    "data/radar_domain_mechanism_20261209/prepared_v1/kb.json": "1399519f30a1b5079899b67f309b5078468f3a7eb2099c36b94c3444fcba1200",
+    "data/radar_domain_mechanism_20261209/prepared_v1/schema_guide.json": "25f0ecfaf22d1b001ecadfbbcd4dbc2c4f318e4f99c489565e0554f3e1996ecb",
+    "experiments/radar_domain/mechanism_preparation_20261209.py": "0cbe779f369a82eb58a1872e171fec67d41dacbc540ec297042ebfcb7ae17bb2",
+    "experiments/agent_feedback/environment.py": "adb81075b2e0db337f06e9afeb78116e384bb18151d6d12aecbd6ab0f4594db2",
+    "experiments/agent_feedback/inference.py": "c16a656cb971b38c3edd723b970662b198b5805b697fa13fd05def1319fffa28",
+    "experiments/agent_feedback/same_state.py": "94944a2a0f3e3f3a97fb89e554d26140408cfb67cd289dddc43d0fdc87940b5e",
+    "experiments/agent_feedback/same_state_inference.py": "50c820ff532b58b90f5c56da17a6fa53d9b6dcfee3037f2cbe5394c32314aa33",
+    "experiments/agent_feedback/rebuilt_same_state_inference.py": "4ee75e04dc825e7d1735d2860de57d79ec9a9f00c1c3489a932449616c754258",
+    "experiments/condition_consistency/executor.py": "63601ff84e5f3ffdf93e6810f95d38934ffa6cc5923a0b5a92a1775ecdc2f8fc",
+    "experiments/radar_domain/kopl_record_bridge.py": "679b73cb91b404302e2d7346054f7a7eb4bbdf35d7363c79a9939175dcf5f4ac",
+    "cache/qwen2.5-3b-tokenizer/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "cache/qwen2.5-3b-tokenizer/tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "data/radar_domain_mechanism_20261209/prepared_v1/states.linux.jsonl": "e51612a07188972fc07fe7c4afd12f97b37e218f1731247f3549dff7dac00fa8",
+    "results/radar_domain/mechanism_20261209_v1/native_state_review.json": "9bee9fb977d4cefad8145e37135dc0d8a368d6597b8a730a576e484f776c921d",
+    "experiments/radar_domain/mechanism_runtime_state_20261209.py": "e7b756f46287fe320f83188f9403069928f0b481337ec75ed3075aaf5fe60604",
+    "results/radar_domain/mechanism_20261209_v1/preparation.json": "47d6adebf44dc8fbf5b21bf85a60d768e2f5bf3de9807100f1638ae35694e86a",
+    "experiments/radar_domain/mechanism_runs_20261209.py": "1c116a061f4b5f6607f5d072174826e959592752da1422d2c09bad8e0ab07173"
+  },
+  "state_replay_passed": true,
+  "token_accounting_verified": true,
+  "model_loaded": false,
+  "model_generation_calls": 0
+}

@@ -1,8 +1,8 @@
 {
-  "schema": "thesis_domain_results_review_v1",
-  "date": "2026-12-08",
+  "schema": "thesis_mechanism_results_review_v1",
+  "date": "2026-12-09",
   "status": "reviewed",
-  "pages": 64,
+  "pages": 66,
   "chapters": 6,
   "appendices": 1,
   "cited_works": 31,
@@ -10,20 +10,18 @@
   "unresolved_references_or_missing_glyphs": 0,
   "legacy_numeric_files_unchanged": 14,
   "visually_inspected_pdf_pages": [
-    2,
-    14,
-    49,
+    15,
     50,
-    53
+    51
   ],
   "pdf": {
-    "path": "thesis/revisions/20261208/毕业论文_领域开发实测与收束稿.pdf",
-    "sha256": "7030639a7217aabde83b7a0e2550564eb58d9977ed520bbda90c0155f7657e58"
+    "path": "thesis/revisions/20261209/毕业论文_受控恢复验证与适用范围稿.pdf",
+    "sha256": "fd839e5097d735c5c7c1828095501f71b74218a3b6b44b3c12283252fd09f106"
   },
-  "evidence_manifest": "thesis/current/domain_adaptation_evidence_manifest.json",
-  "new_domain_result_tables": 2,
-  "domain_AC_performed": false,
-  "final_24_plus_12_model_evaluation_performed": false,
+  "evidence_manifest": "thesis/current/mechanism_evidence_manifest.json",
+  "controlled_model_continuations": 168,
+  "normal_and_divergent_correct": 0,
+  "new_training_performed": false,
   "human_reviews_added": 0,
-  "reviewer": "Primary-agent visual and evidence checks; independent model-agent source drafting and result recount"
+  "reviewer": "Primary-agent source/count/build/visual checks with independent AI data, runtime and result reviews"
 }

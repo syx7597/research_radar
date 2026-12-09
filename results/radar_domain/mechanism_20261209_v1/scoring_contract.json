@@ -1,0 +1,33 @@
+{
+  "schema": "radar_kopl_mechanism_scoring_contract_v1",
+  "date": "2026-12-09",
+  "primary_metric": "source_value_field_supported_correct",
+  "primary_terminal_functions": [
+    "QueryAttr",
+    "QueryAttrUnderCondition"
+  ],
+  "required_value_field": "value_text",
+  "required_reading_count": 1,
+  "requires_exact_target_reading": true,
+  "answer_comparator": "unchanged KQA Pro compare_answers",
+  "secondary_metric": "scalar_correct_regardless_of_field_or_source_support",
+  "wrong_field_projection_qualifier_or_count_same_value": "secondary only",
+  "paired_units": "21 original questions; 8 source families; two continuation seeds share public initial training",
+  "conditions": [
+    "clean",
+    "divergent"
+  ],
+  "comparison": [
+    "mean C-A under D",
+    "mean C-A under N",
+    "difference of the two increments"
+  ],
+  "no_significance_claim_from_small_sample": true,
+  "new_training": false,
+  "gpu_limit_seconds": 7200,
+  "reference_assisted_prefix": true,
+  "controlled_non_target_attribute_query": true,
+  "natural_failure_claimed": false,
+  "end_to_end_claimed": false,
+  "success_rule": "Report both seeds and the full N/D table. Consistent positive D differences support only this conditional recovery setting; no automatic follow-up even if positive."
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-09",
+  "status": "cpu_preparation_native_binding_and_independent_reviews_passed",
+  "questions": 21,
+  "source_families": 8,
+  "states_per_arm": 42,
+  "arms": 4,
+  "total_continuations": 168,
+  "new_training": false,
+  "cpu_tests_local": 27,
+  "cpu_tests_server": 27,
+  "human_reviews_completed": 0,
+  "source_graph_readings": 502,
+  "graph_entities": 525,
+  "source_selection": "96 old questions reviewed;45 admitted;21 selected by fixed source/type rule",
+  "original_and_native_model_visible_inputs_identical": true,
+  "native_ordered_state_hashes_explicitly_bound": true,
+  "model_evaluation_started": true,
+  "gpu_budget_seconds": 7200,
+  "launch": {
+    "date": "2026-12-09",
+    "pid": 780786,
+    "user": "yxsong",
+    "launched_at": 1796821543.666674,
+    "command": [
+      "/home/yxsong/research_radar/.venv/bin/python",
+      "-u",
+      "-m",
+      "experiments.radar_domain.mechanism_runs_20261209",
+      "run"
+    ],
+    "plan_sha256": "348b7d28ed57ccf2cac2ec519ea9c75d970098486f514e79f6cfd58085290957",
+    "launcher_sha256": "ffbb463b20b83784d35ef65a1e37f2a928208954b293afd579248622424d3f50"
+  }
+}

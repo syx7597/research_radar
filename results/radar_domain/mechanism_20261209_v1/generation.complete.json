@@ -1,0 +1,31 @@
+{
+  "status": "completed",
+  "plan_sha256": "348b7d28ed57ccf2cac2ec519ea9c75d970098486f514e79f6cfd58085290957",
+  "outputs_sha256": {
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261003.jsonl": "0b1432e657cb0446ac89549dbbf970153239a02a68ea5092f2a9562cd405c609",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261003.runtime.json": "0ae218b5fc8170872d764f6b6cc6653d3a93ba5df84e640b06aef6bd63774e1a",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_A_20261003.json": "2f63c008abb41f4e8cb4ad3e8ed10c05f8cce09b558f58f99611f54b2b8bbc25",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261003.jsonl": "df37103c65d3a0e5a4bc0ad6fb7e4a45076041dba439ac14d28cfb2b9f054639",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261003.runtime.json": "84840e376bbe8d431920692112d774e8abebf03f37f2dfc9be5af84c2994476e",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_C_20261003.json": "438ac432781873edf39c2606fb442fe093427b6dbcd439d280f7c907004db24a",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261004.jsonl": "e3116ab7f25ce4f814bbbd3bc479387c337a3393a4100b00ad261a7accc4cb10",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261004.runtime.json": "22ef662a2aea66969cc42a94eb2f6eb3a1b16a2418c3317caf596eed68225643",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_A_20261004.json": "06593913b2531487574187e10ba7195f4baa7ceaba1ef8558bc819b3e31f3132",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261004.jsonl": "d29a2c04b57b84b10a5ac2449c09b45d0a6043362788606e990db0bf9fd6296a",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261004.runtime.json": "1015b672c3f2e995c0a092a7d9fb10f6c255383c64a0df775cb064e5c2614f35",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_C_20261004.json": "54dcb0c59328e2ea2247c2c655733f516d9635ead9bdc01c29cbd7ef14e073c1"
+  },
+  "budget": {
+    "prior_domain_gpu_seconds": 11750.053972005844,
+    "arms_gpu_seconds": {
+      "A_20261003": 565.1380679607391,
+      "C_20261003": 889.8537135124207,
+      "A_20261004": 567.2409801483154,
+      "C_20261004": 1005.4195716381073
+    },
+    "additional_gpu_seconds": 3027.6523332595825,
+    "domain_gpu_seconds": 14777.706305265427,
+    "project_gpu_hours": 50.47874731149435
+  },
+  "gold_opened": false
+}

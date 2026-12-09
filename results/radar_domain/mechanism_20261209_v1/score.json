@@ -1,0 +1,1492 @@
+{
+  "schema": "radar_kopl_mechanism_evaluation_v1",
+  "status": "complete_replay_and_score",
+  "date": "2026-12-09",
+  "questions": 21,
+  "states_per_arm": 42,
+  "arms": 4,
+  "model_continuations": 168,
+  "primary_metric": "correct_original_value_text_from_unique_target_reading",
+  "secondary_metric": "scalar_correct",
+  "primary_terminal_rule": "QueryAttr or QueryAttrUnderCondition must read value_text from exactly the target reading. Other fields, numeric projections, qualifiers and Count remain secondary even when their scalar happens to match.",
+  "by_arm": {
+    "A_20261003": {
+      "clean": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 2,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "call_budget": 19,
+          "finished": 2
+        },
+        "support_reasons": {
+          "not_finished": 19,
+          "wrong_scalar": 2
+        },
+        "totals": {
+          "continuation_calls": 387,
+          "invalid_calls": 334,
+          "input_tokens": 1417189,
+          "generated_tokens": 6098,
+          "total_tokens": 1423287
+        }
+      },
+      "divergent": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 13,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "finished": 13,
+          "call_budget": 8
+        },
+        "support_reasons": {
+          "wrong_scalar": 13,
+          "not_finished": 8
+        },
+        "totals": {
+          "continuation_calls": 186,
+          "invalid_calls": 113,
+          "input_tokens": 718977,
+          "generated_tokens": 4086,
+          "total_tokens": 723063
+        }
+      }
+    },
+    "C_20261003": {
+      "clean": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 4,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "call_budget": 17,
+          "finished": 4
+        },
+        "support_reasons": {
+          "not_finished": 17,
+          "wrong_scalar": 4
+        },
+        "totals": {
+          "continuation_calls": 366,
+          "invalid_calls": 277,
+          "input_tokens": 1394495,
+          "generated_tokens": 10540,
+          "total_tokens": 1405035
+        }
+      },
+      "divergent": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 10,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "finished": 10,
+          "call_budget": 11
+        },
+        "support_reasons": {
+          "wrong_scalar": 10,
+          "not_finished": 11
+        },
+        "totals": {
+          "continuation_calls": 255,
+          "invalid_calls": 197,
+          "input_tokens": 992175,
+          "generated_tokens": 7819,
+          "total_tokens": 999994
+        }
+      }
+    },
+    "A_20261004": {
+      "clean": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 4,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "finished": 4,
+          "call_budget": 17
+        },
+        "support_reasons": {
+          "wrong_scalar": 4,
+          "not_finished": 17
+        },
+        "totals": {
+          "continuation_calls": 348,
+          "invalid_calls": 303,
+          "input_tokens": 1267515,
+          "generated_tokens": 4478,
+          "total_tokens": 1271993
+        }
+      },
+      "divergent": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 10,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "finished": 10,
+          "call_budget": 11
+        },
+        "support_reasons": {
+          "wrong_scalar": 10,
+          "not_finished": 11
+        },
+        "totals": {
+          "continuation_calls": 250,
+          "invalid_calls": 175,
+          "input_tokens": 966974,
+          "generated_tokens": 5593,
+          "total_tokens": 972567
+        }
+      }
+    },
+    "C_20261004": {
+      "clean": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 4,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "finished": 4,
+          "call_budget": 17
+        },
+        "support_reasons": {
+          "wrong_scalar": 4,
+          "not_finished": 17
+        },
+        "totals": {
+          "continuation_calls": 374,
+          "invalid_calls": 233,
+          "input_tokens": 1424595,
+          "generated_tokens": 11448,
+          "total_tokens": 1436043
+        }
+      },
+      "divergent": {
+        "questions": 21,
+        "supported_correct": 0,
+        "scalar_correct": 0,
+        "completed": 6,
+        "supported_accuracy": 0.0,
+        "scalar_accuracy": 0.0,
+        "stop_reasons": {
+          "finished": 6,
+          "call_budget": 15
+        },
+        "support_reasons": {
+          "wrong_scalar": 6,
+          "not_finished": 15
+        },
+        "totals": {
+          "continuation_calls": 313,
+          "invalid_calls": 172,
+          "input_tokens": 1241993,
+          "generated_tokens": 9945,
+          "total_tokens": 1251938
+        }
+      }
+    }
+  },
+  "paired": {
+    "question_units": 21,
+    "by_seed": {
+      "supported_correct": {
+        "20261003": {
+          "clean": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "20261004": {
+          "clean": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "scalar_correct": {
+        "20261003": {
+          "clean": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "20261004": {
+          "clean": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "questions": 21,
+            "A_correct": 0,
+            "C_correct": 0,
+            "corrected": 0,
+            "regressed": 0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      }
+    },
+    "mean_across_two_continuation_seeds": {
+      "supported_correct": {
+        "clean": {
+          "question_units": 21,
+          "A_mean_correct": 0.0,
+          "C_mean_correct": 0.0,
+          "A_mean_accuracy": 0.0,
+          "C_mean_accuracy": 0.0,
+          "delta_percentage_points": 0.0
+        },
+        "divergent": {
+          "question_units": 21,
+          "A_mean_correct": 0.0,
+          "C_mean_correct": 0.0,
+          "A_mean_accuracy": 0.0,
+          "C_mean_accuracy": 0.0,
+          "delta_percentage_points": 0.0
+        },
+        "difference_of_differences_pp": 0.0
+      },
+      "scalar_correct": {
+        "clean": {
+          "question_units": 21,
+          "A_mean_correct": 0.0,
+          "C_mean_correct": 0.0,
+          "A_mean_accuracy": 0.0,
+          "C_mean_accuracy": 0.0,
+          "delta_percentage_points": 0.0
+        },
+        "divergent": {
+          "question_units": 21,
+          "A_mean_correct": 0.0,
+          "C_mean_correct": 0.0,
+          "A_mean_accuracy": 0.0,
+          "C_mean_accuracy": 0.0,
+          "delta_percentage_points": 0.0
+        },
+        "difference_of_differences_pp": 0.0
+      }
+    },
+    "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+    "significance_claim": false
+  },
+  "by_family": {
+    "eec_ranger_x_band": {
+      "question_units": 3,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    },
+    "furuno_drs_nxt": {
+      "question_units": 2,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    },
+    "gamic_gmwr": {
+      "question_units": 2,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    },
+    "garmin_gmr_fantom": {
+      "question_units": 3,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    },
+    "jrc_jma5200mk2": {
+      "question_units": 3,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    },
+    "metek_mrr": {
+      "question_units": 2,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 2,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 2,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    },
+    "raymarine_cyclone": {
+      "question_units": 3,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    },
+    "vaisala_wrs300": {
+      "question_units": 3,
+      "by_seed": {
+        "supported_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        },
+        "scalar_correct": {
+          "20261003": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          },
+          "20261004": {
+            "clean": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "divergent": {
+              "questions": 3,
+              "A_correct": 0,
+              "C_correct": 0,
+              "corrected": 0,
+              "regressed": 0,
+              "delta_percentage_points": 0.0
+            },
+            "difference_of_differences_pp": 0.0
+          }
+        }
+      },
+      "mean_across_two_continuation_seeds": {
+        "supported_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        },
+        "scalar_correct": {
+          "clean": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "divergent": {
+            "question_units": 3,
+            "A_mean_correct": 0.0,
+            "C_mean_correct": 0.0,
+            "A_mean_accuracy": 0.0,
+            "C_mean_accuracy": 0.0,
+            "delta_percentage_points": 0.0
+          },
+          "difference_of_differences_pp": 0.0
+        }
+      },
+      "independence_note": "Both conditions and both continuation seeds share each question; repeated model/state continuations do not create independent question units.",
+      "significance_claim": false
+    }
+  },
+  "all_execution_and_token_replay_passed": true,
+  "controlled_reference_assisted_prefix": true,
+  "native_state_binding": {
+    "source_states": {
+      "path": "data/radar_domain_mechanism_20261209/prepared_v1/states.jsonl",
+      "sha256": "048fb9f8c3d1a2936ca4b2bc0cae1d9924533283c98ee082e40386f7b3234513",
+      "rows": 42
+    },
+    "runtime_states": {
+      "path": "data/radar_domain_mechanism_20261209/prepared_v1/states.linux.jsonl",
+      "sha256": "e51612a07188972fc07fe7c4afd12f97b37e218f1731247f3549dff7dac00fa8",
+      "rows": 42
+    },
+    "native_state_review": {
+      "path": "results/radar_domain/mechanism_20261209_v1/native_state_review.json",
+      "sha256": "9bee9fb977d4cefad8145e37135dc0d8a368d6597b8a730a576e484f776c921d"
+    },
+    "independent_runtime_review": {
+      "path": "results/radar_domain/mechanism_20261209_v1/independent_runtime_review.json",
+      "sha256": "bace6988786c7773ece215e61f7829fe75f1a3a87bde9b492f044fb8be596796"
+    },
+    "all_non_hash_fields_identical": true,
+    "executor_order_modified": false
+  },
+  "controlled_extra_query_perturbation": true,
+  "end_to_end_question_answering_claim": false,
+  "training_performed": false,
+  "automatic_followup": false,
+  "final_24_plus_12_opened": false,
+  "old_typed_development_results_replaced": false,
+  "budget": {
+    "prior_domain_gpu_seconds": 11750.053972005844,
+    "arms_gpu_seconds": {
+      "A_20261003": 565.1380679607391,
+      "C_20261003": 889.8537135124207,
+      "A_20261004": 567.2409801483154,
+      "C_20261004": 1005.4195716381073
+    },
+    "additional_gpu_seconds": 3027.6523332595825,
+    "domain_gpu_seconds": 14777.706305265427,
+    "project_gpu_hours": 50.47874731149435
+  },
+  "source_files_sha256": {
+    "results/radar_domain/mechanism_20261209_v1/plan.json": "348b7d28ed57ccf2cac2ec519ea9c75d970098486f514e79f6cfd58085290957",
+    "results/radar_domain/mechanism_20261209_v1/freeze_record.json": "59727ead18089ed4c5c5ba0ed48a57acc9732779eed2442cedb3ccc5c146b140",
+    "results/radar_domain/mechanism_20261209_v1/generation.complete.json": "e65a28610404ee366dfa11dfaf49a33a5aa3830b2cb073eb31479303f2c71aa1",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261003.jsonl": "0b1432e657cb0446ac89549dbbf970153239a02a68ea5092f2a9562cd405c609",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261003.runtime.json": "0ae218b5fc8170872d764f6b6cc6653d3a93ba5df84e640b06aef6bd63774e1a",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_A_20261003.json": "2f63c008abb41f4e8cb4ad3e8ed10c05f8cce09b558f58f99611f54b2b8bbc25",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261003.jsonl": "df37103c65d3a0e5a4bc0ad6fb7e4a45076041dba439ac14d28cfb2b9f054639",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261003.runtime.json": "84840e376bbe8d431920692112d774e8abebf03f37f2dfc9be5af84c2994476e",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_C_20261003.json": "438ac432781873edf39c2606fb442fe093427b6dbcd439d280f7c907004db24a",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261004.jsonl": "e3116ab7f25ce4f814bbbd3bc479387c337a3393a4100b00ad261a7accc4cb10",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261004.runtime.json": "22ef662a2aea66969cc42a94eb2f6eb3a1b16a2418c3317caf596eed68225643",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_A_20261004.json": "06593913b2531487574187e10ba7195f4baa7ceaba1ef8558bc819b3e31f3132",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261004.jsonl": "d29a2c04b57b84b10a5ac2449c09b45d0a6043362788606e990db0bf9fd6296a",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261004.runtime.json": "1015b672c3f2e995c0a092a7d9fb10f6c255383c64a0df775cb064e5c2614f35",
+    "results/agent_feedback/jobs/radar_kopl_mechanism_20261209_C_20261004.json": "54dcb0c59328e2ea2247c2c655733f516d9635ead9bdc01c29cbd7ef14e073c1",
+    "data/radar_domain_mechanism_20261209/prepared_v1/kb.json": "1399519f30a1b5079899b67f309b5078468f3a7eb2099c36b94c3444fcba1200",
+    "data/radar_domain_mechanism_20261209/prepared_v1/schema_guide.json": "25f0ecfaf22d1b001ecadfbbcd4dbc2c4f318e4f99c489565e0554f3e1996ecb",
+    "experiments/radar_domain/mechanism_preparation_20261209.py": "0cbe779f369a82eb58a1872e171fec67d41dacbc540ec297042ebfcb7ae17bb2",
+    "experiments/agent_feedback/environment.py": "adb81075b2e0db337f06e9afeb78116e384bb18151d6d12aecbd6ab0f4594db2",
+    "experiments/agent_feedback/inference.py": "c16a656cb971b38c3edd723b970662b198b5805b697fa13fd05def1319fffa28",
+    "experiments/agent_feedback/same_state.py": "94944a2a0f3e3f3a97fb89e554d26140408cfb67cd289dddc43d0fdc87940b5e",
+    "experiments/agent_feedback/same_state_inference.py": "50c820ff532b58b90f5c56da17a6fa53d9b6dcfee3037f2cbe5394c32314aa33",
+    "experiments/agent_feedback/rebuilt_same_state_inference.py": "4ee75e04dc825e7d1735d2860de57d79ec9a9f00c1c3489a932449616c754258",
+    "experiments/condition_consistency/executor.py": "63601ff84e5f3ffdf93e6810f95d38934ffa6cc5923a0b5a92a1775ecdc2f8fc",
+    "experiments/radar_domain/kopl_record_bridge.py": "679b73cb91b404302e2d7346054f7a7eb4bbdf35d7363c79a9939175dcf5f4ac",
+    "cache/qwen2.5-3b-tokenizer/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "cache/qwen2.5-3b-tokenizer/tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "data/radar_domain_mechanism_20261209/prepared_v1/states.linux.jsonl": "e51612a07188972fc07fe7c4afd12f97b37e218f1731247f3549dff7dac00fa8",
+    "results/radar_domain/mechanism_20261209_v1/native_state_review.json": "9bee9fb977d4cefad8145e37135dc0d8a368d6597b8a730a576e484f776c921d",
+    "experiments/radar_domain/mechanism_runtime_state_20261209.py": "e7b756f46287fe320f83188f9403069928f0b481337ec75ed3075aaf5fe60604",
+    "results/radar_domain/mechanism_20261209_v1/preparation.json": "47d6adebf44dc8fbf5b21bf85a60d768e2f5bf3de9807100f1638ae35694e86a",
+    "results/radar_domain/mechanism_20261209_v1/linux_cpu_review.json": "32429c998a92be90407d01abdd022cc76a328d3fda8818515afde5e6f2c3c5a2",
+    "results/radar_domain/mechanism_20261209_v1/independent_review.json": "478dee830fe73f741c74644ddaa9fc4cadf2fc10283ce607d46fa5e703c242a8",
+    "results/radar_domain/mechanism_20261209_v1/independent_runtime_review.json": "bace6988786c7773ece215e61f7829fe75f1a3a87bde9b492f044fb8be596796",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/plan.json": "6e60fe51fe9c9cf2bf5ace8ca913b09c7790bfc947823007ecc1b12bbf2c4869",
+    "experiments/radar_domain/mechanism_runs_20261209.py": "1c116a061f4b5f6607f5d072174826e959592752da1422d2c09bad8e0ab07173",
+    "results/radar_domain/mechanism_20261209_v1/inner_ledger_before.json": "5794b9d55e4a9d10d5b818adb2d4db611a04d944889a2b0fdaca05a69a77f3d0",
+    "experiments/radar_domain/mechanism_evaluation_20261209.py": "3d8cb2019e1c84182480295a0698532504bbd668de4fd38cf1973c0797cc12f3",
+    "results/radar_domain/mechanism_20261209_v1/scoring_contract.json": "9a1fe89fd3fac186a2371be928ec0356e9cacce7934eefba81c0fae6e9c848e0",
+    "artifacts/thesis_direction_review/radar_questions_v1/selection.json": "829299f2b08eceb3f093d49978b2d1a71ef8bbdaf2bb14e0fa8ee340cedb9bf7",
+    "experiments/radar_domain/mechanism_eligibility_20261209.py": "0b9be5ec57a732a28eb2bbf13647757193d6499474831f46570cc19922ab2f83",
+    "artifacts/thesis_direction_review/radar_readings_v1/selection.json": "af06dbc7e89d18d5633170ec7576d6b483f9377185d04c5bb4c135d8b4a38441",
+    "data/radar_sources_v2/curation_v1/chunks.json": "21d09465b73b9f184a387d3cadb1f686f8bc47659406e48017c1350c6a7138d0",
+    "data/radar_sources_v2/curation_v1/weather.v2.json": "b95fab70bf68199c1896adf679665bbed92a19c7d4a63642786743ed66013588",
+    "data/radar_sources_v2/curation_v1/marine.v2.json": "829174ea71af1875129778f83ca9e29cf11dee26d15e0542b78b054c48fbfa3d",
+    "data/radar_sources_v2/curation_v1/raymarine.draft.json": "bf44fddbdb1e514f655eed464595f4bdc81958e3b781586decb0816756c72f24",
+    "data/radar_sources_v2/curation_v1/metek.v2.json": "7f951cfa0efba9c18f3854d2420f44f057cd5b986f7a05dd8d665119b2139909",
+    "data/radar_sources_v2/qa_v1/scoring_adjudication.json": "8fcf692e7d236f0eaa0d18884321f4e7f844bd088e12fed91fb5ba1415441c2f",
+    "data/radar_sources_v2/qa_v1/author_rubric_response.json": "f1cd494623a64fe64fb887badf8e4f9a3594a2c22db390f193b1583bad387c5f",
+    "data/radar_sources_v2/qa_v1/review_rubric_closure_second.json": "89742d8bce2f12f6294f55201ae2e54ca89b840492850b6d939c6e545802b59b",
+    "data/radar_sources_v2/qa_v1/weather.author.json": "c136481ab35839a4d985bd6e04a7c27b3a7d1f933c80a905aee714308a30bf64",
+    "data/radar_sources_v2/qa_v1/marine.author.json": "fc9809870f1f989d286c362de6c8cdcc3f44dc01da021604d6ccad593c37b146",
+    "data/radar_domain_mechanism_20261209/eligibility_review.json": "c75fd1d9610082394125f72646a8e4c499ec0b86b613e3de4f196551c9f29359",
+    "results/radar_domain/mechanism_20261209/eligibility_review_summary.json": "5cc7f12e44fe19c2368d6c9a3fa22ba0bd5ac97572379bc9877a3324845ef2fb",
+    "data/radar_domain_mechanism_20261209/prepared_v1/states.jsonl": "048fb9f8c3d1a2936ca4b2bc0cae1d9924533283c98ee082e40386f7b3234513",
+    "data/radar_domain_mechanism_20261209/prepared_v1/references.jsonl": "e9423b8e0d0e706636a4a0c36a5476f9daaa9b714e867017fe3307fda5b9e930",
+    "data/radar_domain_mechanism_20261209/prepared_v1/oracle_replay.jsonl": "181aca9e788da558591f7c9dee553318b13338fcf33e07ca56659d5f6da60a84",
+    "data/radar_domain_mechanism_20261209/prepared_v1/state_audits.jsonl": "5e2d542758e4d98dbdf325a5831824475be37227553ee831841d54f75b7b64b1",
+    "data/radar_domain_mechanism_20261209/prepared_v1/token_checks.jsonl": "cd5e5085fd5b9c124116f1b905ddb76cb169548489653099c5d2d93b0217bb63",
+    "results/radar_domain/mechanism_20261209_v1/portable_state_review.json": "2d6dea09a803bd6980483ee56b5cc2cf2a5eb6569e604345e59d77589c46f84e",
+    "data/radar_domain_recovery_v1/domain_interface_20261106/kb.json": "1399519f30a1b5079899b67f309b5078468f3a7eb2099c36b94c3444fcba1200",
+    "results/radar_domain/mechanism_20261209_v1/portable_review_revision.json": "f2d535a6adbb6d210c1611cadc3b0828558039f8181315220f9c9006126dc9ee",
+    "results/radar_domain/mechanism_20261209_v1/portability_helper_initial.py": "54a0139fab51e3148fc96f986692157d4eaf8a3890b7a8640469bbf3bd0fa618",
+    "results/radar_domain/mechanism_20261209_v1/portable_state_review_initial.json": "8019bd61b23383e067080640b2e5a325208e5bdeedad8aaa0fde64b4fa5fd96d",
+    "tests/test_mechanism_runtime_state.py": "4d1c13842ec86cc195dd9866f1f8f849f5dbed59d7f781448b8bfb71543c692f",
+    "models/qwen2.5-3b-instruct/config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+    "models/qwen2.5-3b-instruct/generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+    "models/qwen2.5-3b-instruct/merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "models/qwen2.5-3b-instruct/model-00001-of-00002.safetensors": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2",
+    "models/qwen2.5-3b-instruct/model-00002-of-00002.safetensors": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d",
+    "models/qwen2.5-3b-instruct/model.safetensors.index.json": "bc8aaa0c87d4335177e01c765f1de0db81661c67c1a72fbfb0d521b09f5ddc56",
+    "models/qwen2.5-3b-instruct/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "models/qwen2.5-3b-instruct/tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "models/qwen2.5-3b-instruct/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "results/agent_feedback/rebuild_20261130_v2/A1/model/adapter_model.safetensors": "74eb66331929a9d05f2de13f8f0ac5cbfd7ab446446bd4f6daac04193a96468d",
+    "results/agent_feedback/rebuild_20261130_v2/A1/model/adapter_config.json": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+    "results/agent_feedback/rebuild_20261130_v2/C1/model/adapter_model.safetensors": "c1d349c81f4faaab7f37e2962bf7b0be20e7042c8eaf9c2d2ff5d56f19584531",
+    "results/agent_feedback/rebuild_20261130_v2/C1/model/adapter_config.json": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+    "results/agent_feedback/rebuild_20261130_v2/A2/model/adapter_model.safetensors": "f75073ada22c9d450af5a048c1ea81980f8409c66c4ac2e86f59ec20a81ae4e4",
+    "results/agent_feedback/rebuild_20261130_v2/A2/model/adapter_config.json": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+    "results/agent_feedback/rebuild_20261130_v2/C2/model/adapter_model.safetensors": "5e58656e91e7529481f428ff101f114f957b42b2f70e8ab72f2ae4a59c04961a",
+    "results/agent_feedback/rebuild_20261130_v2/C2/model/adapter_config.json": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+    "results/agent_feedback/jobs/radar_restart_20261201_v1_train_I_supervised.json": "49a3111fe98b2a218a37dd243e8629765b37789704e6b9902cc0b9e59e0755bd",
+    "results/agent_feedback/jobs/radar_restart_20261201_v1_generate_I_dev_supervised.json": "a8a1ef10692a8eabca3e0cbe95c5ab4d841346507a35a9b533501eec7cb50701",
+    "results/agent_feedback/jobs/radar_domain_continuation_20261205_I_dev_v2_outer.json": "9add90abaf2025c5f88f4c5ee3a81f533578a528854b5c6b5a4c0f9bd7b35156",
+    "results/agent_feedback/jobs/radar_domain_catalog_20261205_v1_outer.json": "ad79910a8f8cfa1b67848e47fd34ad561416e4f3ef48fbecff5617a745320416",
+    "results/agent_feedback/jobs/radar_domain_schema_20261205_v1_outer.json": "e5c5118d6d88c2fc70982b99c1c79f848883ab0d2e4cfe0be55fb7da01fd52c3",
+    "results/agent_feedback/jobs/radar_domain_discovery_20261206_v1_outer.json": "f7c819326c2df75304d030ffc8741d2627fcd7a87d59139430a2ac394d41505b",
+    "results/agent_feedback/jobs/radar_domain_discovery_dev_20261206_v1_outer.json": "4b0958fedf8775ad51eee3270f9e7f3d7951daafae6714f240e43a9ba4caf4fa",
+    "results/agent_feedback/jobs/radar_domain_discovery_tail_20261208_v1_part0_outer.json": "1d1a0a63153aa5ea55595a13b30412e530388909b53d2c9c1fb3ceed6a4fac88",
+    "results/agent_feedback/jobs/radar_domain_discovery_tail_20261208_v1_part1_outer.json": "3195b6c98e16defb40c569112e55048d6eb25616019b704b5b4195db9cf03d31"
+  },
+  "interpretation": "Conditional A/C continuation on the same fixed real-source knowledge states. Normal and controlled-divergent histories are paired; report limited selected-task/source coverage.",
+  "private_scored_rows": {
+    "path": "results/radar_domain/mechanism_20261209_v1/scored.private.jsonl",
+    "sha256": "40539b70e26414db46241f44c7e688dbd6fd6480b9f2a9f637d25fc5fa6733a7",
+    "rows": 168
+  }
+}

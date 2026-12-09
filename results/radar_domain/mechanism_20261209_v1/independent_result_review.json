@@ -1,0 +1,61 @@
+{
+  "schema": "radar_kopl_mechanism_final_audit_v1",
+  "date": "2026-12-09",
+  "status": "passed",
+  "reviewer": "Independent AI agent /root/discovery_pair_compatibility and primary-agent recount",
+  "human_review": false,
+  "questions": 21,
+  "continuations": 168,
+  "all_normal_states_scalar_correct": 0,
+  "normal_states": 84,
+  "all_divergent_states_scalar_correct": 0,
+  "divergent_states": 84,
+  "submitted_wrong_values": 53,
+  "not_completed": 115,
+  "continuation_calls": 2479,
+  "invalid_calls": 1804,
+  "invalid_by_exception": {
+    "KeyError": 407,
+    "ValueError": 500,
+    "IndexError": 301,
+    "ActionFormatError": 578,
+    "UnboundLocalError": 18
+  },
+  "premature_done_messages": 561,
+  "frequent_invalid_details": {
+    "exactly_one_tool_call_required": 565,
+    "list index out of range": 301,
+    "unknown_answer_handle": 240,
+    "unknown_function": 129,
+    "QueryAttrQualifier requires 1 existing integer handles": 69,
+    "'duration'": 39,
+    "'horizontal beamwidth'": 38,
+    "'vector time'": 24,
+    "QueryAttrQualifier requires 3 bounded string inputs": 24,
+    "'mirror suppression index'": 24,
+    "'input voltage'": 23,
+    "'environment operating temperature range'": 20,
+    "'frequency'": 20,
+    "'work frequency range'": 20,
+    "'working frequency'": 19
+  },
+  "submitted_value_terminal_functions": {
+    "What": 32,
+    "Count": 11,
+    "QueryAttrQualifier": 8,
+    "QueryAttr": 2
+  },
+  "all_checkpoint_and_input_identities_verified": true,
+  "interpretation": "Normal-state querying also has zero correctness. The current frozen-model/new-graph-mode setting did not establish a baseline from which a recovery benefit could be distinguished. Observed errors include direct-attribute assumptions, component/concept confusion, opaque reading IDs and premature Done. Their separate causal contributions are not identified.",
+  "source_files_sha256": {
+    "results/radar_domain/mechanism_20261209_v1/scored.private.jsonl": "40539b70e26414db46241f44c7e688dbd6fd6480b9f2a9f637d25fc5fa6733a7",
+    "results/radar_domain/mechanism_20261209_v1/score.json": "4c9e3d8c9554d6f39bdfa73945851568583c3c6d7b4817631dca0801fb97d582",
+    "results/radar_domain/mechanism_20261209_v1/result_review.json": "ca46d10bf75513a81b977b6136cc448b32dce455353086c9d4863473b8d87116",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261003.jsonl": "0b1432e657cb0446ac89549dbbf970153239a02a68ea5092f2a9562cd405c609",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261003.jsonl": "df37103c65d3a0e5a4bc0ad6fb7e4a45076041dba439ac14d28cfb2b9f054639",
+    "results/radar_domain/mechanism_20261209_v1/arms/A_20261004.jsonl": "e3116ab7f25ce4f814bbbd3bc479387c337a3393a4100b00ad261a7accc4cb10",
+    "results/radar_domain/mechanism_20261209_v1/arms/C_20261004.jsonl": "d29a2c04b57b84b10a5ac2449c09b45d0a6043362788606e990db0bf9fd6296a",
+    "results/radar_domain/mechanism_20261209_v1/generation.complete.json": "e65a28610404ee366dfa11dfaf49a33a5aa3830b2cb073eb31479303f2c71aa1",
+    "results/radar_domain/mechanism_20261209_v1/local_mirror_status.json": "5aeb751cc15111a2a474c670283666fa285dc4325f25724b0aa5738d75ea7b9a"
+  }
+}

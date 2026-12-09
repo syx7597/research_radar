@@ -1,0 +1,59 @@
+{
+  "schema": "radar_final_human_review_preparation_v1",
+  "date": "2026-12-09",
+  "status": "prepared_human_review_not_performed",
+  "question_counts": {
+    "basic24": 24,
+    "composition12": 12
+  },
+  "total_questions": 36,
+  "human_reviews_completed": 0,
+  "human_gold": false,
+  "question_text_and_ids_copied_exactly": true,
+  "human_fields": [
+    "reviewer",
+    "date",
+    "independent_answer",
+    "value_unit_check",
+    "subject_condition_check",
+    "source_support",
+    "verdict",
+    "dispute_note"
+  ],
+  "all_human_fields_blank": true,
+  "inputs_sha256": {
+    "data/radar_domain_recovery_v2/frozen_20261107/holdout/questions.jsonl": "3bed6b8b14ed5bd31fc44de9c68f00411a95b21c8947340b19bbfbd0748efec5",
+    "data/radar_domain_recovery_v2/compositional_supplement_20261108/questions.jsonl": "3658f80b534d9df09b196300038d036ebfbf03906b25d95d933c5cefb6035c93"
+  },
+  "source_material_locator": {
+    "path": "data/radar_domain_recovery_v2/new_sources_20261107/source_index.json",
+    "sha256": "ef0e0a896b78c9eb8c2646177ca2a59c3b5d2a9e817eaeec5c45c58d365b509e",
+    "contents_parsed": false,
+    "question_to_page_mapping_inferred": false
+  },
+  "outputs": {
+    "basic24_blank.csv": {
+      "path": "data/radar_domain_recovery_v2/human_review_20261209/basic24_blank.csv",
+      "sha256": "baa41e1fa907cd9507e1edd392aded8db80955b192a996e5b37fdfd5babd62ff",
+      "questions": 24,
+      "human_fields_blank": true
+    },
+    "composition12_blank.csv": {
+      "path": "data/radar_domain_recovery_v2/human_review_20261209/composition12_blank.csv",
+      "sha256": "0e7ae07a12bde101b39ff95fe224b0d21227b1a6306d13003279ccdd4296b578",
+      "questions": 12,
+      "human_fields_blank": true
+    },
+    "README.md": {
+      "path": "data/radar_domain_recovery_v2/human_review_20261209/README.md",
+      "sha256": "52de0aaf99db406c886f182f6baeff4276cd385191620c551b96e5ba38f7b311"
+    }
+  },
+  "read_scope": "Only id/question from the two frozen question JSONL files; no reference or answer file opened. Source index is an unparsed locator.",
+  "answers_or_references_opened": false,
+  "existing_AI_verdicts_used": false,
+  "final_dataset_modified": false,
+  "model_runs": 0,
+  "gpu_used": false,
+  "reviewer_identity": null
+}

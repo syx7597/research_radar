@@ -1,0 +1,32 @@
+{
+  "schema": "radar_kopl_mechanism_round_decision_v1",
+  "date": "2026-12-09",
+  "status": "closed_without_positive_recovery_evidence",
+  "one_registered_evaluation_completed": true,
+  "scalar_and_supported_successes": 0,
+  "normal_and_divergent_continuations": 168,
+  "normal_state_baseline_available": false,
+  "additional_training_or_prompt_trials_started": false,
+  "original_typed_results_replaced": false,
+  "final_24_plus_12_model_evaluation_started": false,
+  "human_review_completed": 0,
+  "budget": {
+    "prior_domain_gpu_seconds": 11750.053972005844,
+    "arms_gpu_seconds": {
+      "A_20261003": 565.1380679607391,
+      "C_20261003": 889.8537135124207,
+      "A_20261004": 567.2409801483154,
+      "C_20261004": 1005.4195716381073
+    },
+    "additional_gpu_seconds": 3027.6523332595825,
+    "domain_gpu_seconds": 14777.706305265427,
+    "project_gpu_hours": 50.47874731149435
+  },
+  "next_step": "Consolidate the established public-method evidence, real-source review and thesis scope. Any later domain recovery experiment must first establish ordinary querying ability under its target knowledge representation; no automatic additional model run.",
+  "source_files_sha256": {
+    "results/radar_domain/mechanism_20261209_v1/score.json": "4c9e3d8c9554d6f39bdfa73945851568583c3c6d7b4817631dca0801fb97d582",
+    "results/radar_domain/mechanism_20261209_v1/result_review.json": "ca46d10bf75513a81b977b6136cc448b32dce455353086c9d4863473b8d87116",
+    "results/radar_domain/mechanism_20261209_v1/independent_result_review.json": "a073daceb1fe4b18c5d1574f7f65dd24d1bbb0a6cb57890b06f68d43188bbdd3",
+    "results/radar_domain/mechanism_20261209_v1/scoring_contract.json": "9a1fe89fd3fac186a2371be928ec0356e9cacce7934eefba81c0fae6e9c848e0"
+  }
+}

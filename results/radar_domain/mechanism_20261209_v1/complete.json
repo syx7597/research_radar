@@ -1,0 +1,22 @@
+{
+  "schema": "radar_kopl_mechanism_scoring_complete_v1",
+  "status": "completed",
+  "plan_sha256": "348b7d28ed57ccf2cac2ec519ea9c75d970098486f514e79f6cfd58085290957",
+  "outputs_sha256": {
+    "results/radar_domain/mechanism_20261209_v1/scored.private.jsonl": "40539b70e26414db46241f44c7e688dbd6fd6480b9f2a9f637d25fc5fa6733a7",
+    "results/radar_domain/mechanism_20261209_v1/score.json": "4c9e3d8c9554d6f39bdfa73945851568583c3c6d7b4817631dca0801fb97d582",
+    "results/radar_domain/mechanism_20261209_v1/result_review.json": "ca46d10bf75513a81b977b6136cc448b32dce455353086c9d4863473b8d87116"
+  },
+  "budget": {
+    "prior_domain_gpu_seconds": 11750.053972005844,
+    "arms_gpu_seconds": {
+      "A_20261003": 565.1380679607391,
+      "C_20261003": 889.8537135124207,
+      "A_20261004": 567.2409801483154,
+      "C_20261004": 1005.4195716381073
+    },
+    "additional_gpu_seconds": 3027.6523332595825,
+    "domain_gpu_seconds": 14777.706305265427,
+    "project_gpu_hours": 50.47874731149435
+  }
+}

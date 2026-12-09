@@ -1,0 +1,29 @@
+{
+  "name": "radar_kopl_mechanism_20261209_C_20261004",
+  "supervisor_pid": 780786,
+  "child_pid": 780879,
+  "user": "yxsong",
+  "uid": 1001,
+  "gpus": [
+    3
+  ],
+  "command": [
+    "/home/yxsong/research_radar/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.radar_domain.mechanism_runs_20261209",
+    "worker",
+    "--arm",
+    "C_20261004"
+  ],
+  "started_at": 1796821548.2552276,
+  "finished_at": 1796822553.6747992,
+  "status": "completed",
+  "cap_gpu_seconds": 1800,
+  "plan_sha256": "348b7d28ed57ccf2cac2ec519ea9c75d970098486f514e79f6cfd58085290957",
+  "evidence_kind": "real_model",
+  "task_kind": "radar_kopl_mechanism",
+  "heartbeat_at": 1796822551.5610647,
+  "returncode": 0,
+  "gpu_seconds": 1005.4195716381073
+}

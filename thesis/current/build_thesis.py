@@ -65,6 +65,16 @@ def check_sources():
             raise ValueError("Domain development manuscript evidence changed: " + name)
         files.add(path)
     files.add(domain_manifest)
+    mechanism_manifest = HERE / "mechanism_evidence_manifest.json"
+    mechanism = json.loads(mechanism_manifest.read_text())
+    if mechanism.get("status") != "verified_from_completed_results":
+        raise ValueError("Completed controlled mechanism evidence review required")
+    for name, expected in mechanism["inputs_sha256"].items():
+        path = ROOT / name
+        if not path.is_file() or sha(path) != expected:
+            raise ValueError("Controlled mechanism manuscript evidence changed: " + name)
+        files.add(path)
+    files.add(mechanism_manifest)
     body, separator, appendices = text.partition(r"\appendix")
     chapters = re.findall(r"\\chapter\{([^}]+)\}", body)
     appendix_chapters = re.findall(r"\\chapter\{([^}]+)\}", appendices) if separator else []

@@ -1,0 +1,95 @@
+{
+  "schema": "radar_kopl_mechanism_eligibility_summary_v1",
+  "date": "2026-12-09",
+  "status": "cpu_semantic_admission_completed",
+  "questions_reviewed": 96,
+  "source_readings": 502,
+  "decisions": {
+    "eligible": 45,
+    "excluded": 51
+  },
+  "excluded_by_reason": {
+    "multiple_requested_fields": 13,
+    "outside_predeclared_task_scope": 36,
+    "conservative_duplicate_identity_scope": 1,
+    "multiple_variant_readings_without_selector": 1
+  },
+  "eligible_by_type": {
+    "simple_attribute": 16,
+    "quantity_form": 22,
+    "qualified_attribute": 7
+  },
+  "selected_count": 21,
+  "selected_parent_ids": [
+    "RQ2-WRS-01",
+    "RQ2-WRS-03",
+    "RQ2-WRS-07",
+    "RQ2-RNG-01",
+    "RQ2-RNG-03",
+    "RQ2-RNG-06",
+    "RQ2-GMW-01",
+    "RQ2-GMW-03",
+    "RQ2-MRR-01",
+    "RQ2-MRR-03",
+    "RQ2-FUR-01",
+    "RQ2-FUR-03",
+    "RQ2-JRC-01",
+    "RQ2-JRC-03",
+    "RQ2-JRC-06",
+    "RQ2-GAR-01",
+    "RQ2-GAR-03",
+    "RQ2-GAR-08",
+    "RQ2-RAY-01",
+    "RQ2-RAY-03",
+    "RQ2-RAY-06"
+  ],
+  "selected_by_family": {
+    "vaisala_wrs300": 3,
+    "eec_ranger_x_band": 3,
+    "gamic_gmwr": 2,
+    "metek_mrr": 2,
+    "furuno_drs_nxt": 2,
+    "jrc_jma5200mk2": 3,
+    "garmin_gmr_fantom": 3,
+    "raymarine_cyclone": 3
+  },
+  "selected_by_type": {
+    "simple_attribute": 8,
+    "quantity_form": 8,
+    "qualified_attribute": 5
+  },
+  "empty_family_type_cells_not_backfilled": 3,
+  "all_eligible_references_executed": 45,
+  "all_queryattr_inputs_singleton": true,
+  "graph_semantic_sha256": "317581d95d50855a5930ec975ba565f957aed9222d8f30bd2d1a3d1dc3f883ed",
+  "graph_or_executor_modified": false,
+  "all_question_source_spans_verified": true,
+  "original_adjudication_preserved": true,
+  "source_reading_selector_uses_record_id_or_target_value": false,
+  "new_model_runs": 0,
+  "new_training_runs": 0,
+  "final_24_plus_12_opened": false,
+  "human_reviews_completed": 0,
+  "inputs_sha256": {
+    "artifacts/thesis_direction_review/radar_questions_v1/selection.json": "829299f2b08eceb3f093d49978b2d1a71ef8bbdaf2bb14e0fa8ee340cedb9bf7",
+    "experiments/radar_domain/mechanism_eligibility_20261209.py": "0b9be5ec57a732a28eb2bbf13647757193d6499474831f46570cc19922ab2f83",
+    "artifacts/thesis_direction_review/radar_readings_v1/selection.json": "af06dbc7e89d18d5633170ec7576d6b483f9377185d04c5bb4c135d8b4a38441",
+    "data/radar_sources_v2/curation_v1/chunks.json": "21d09465b73b9f184a387d3cadb1f686f8bc47659406e48017c1350c6a7138d0",
+    "data/radar_sources_v2/curation_v1/weather.v2.json": "b95fab70bf68199c1896adf679665bbed92a19c7d4a63642786743ed66013588",
+    "data/radar_sources_v2/curation_v1/marine.v2.json": "829174ea71af1875129778f83ca9e29cf11dee26d15e0542b78b054c48fbfa3d",
+    "data/radar_sources_v2/curation_v1/raymarine.draft.json": "bf44fddbdb1e514f655eed464595f4bdc81958e3b781586decb0816756c72f24",
+    "data/radar_sources_v2/curation_v1/metek.v2.json": "7f951cfa0efba9c18f3854d2420f44f057cd5b986f7a05dd8d665119b2139909",
+    "data/radar_sources_v2/qa_v1/scoring_adjudication.json": "8fcf692e7d236f0eaa0d18884321f4e7f844bd088e12fed91fb5ba1415441c2f",
+    "data/radar_sources_v2/qa_v1/author_rubric_response.json": "f1cd494623a64fe64fb887badf8e4f9a3594a2c22db390f193b1583bad387c5f",
+    "data/radar_sources_v2/qa_v1/review_rubric_closure_second.json": "89742d8bce2f12f6294f55201ae2e54ca89b840492850b6d939c6e545802b59b",
+    "data/radar_sources_v2/qa_v1/weather.author.json": "c136481ab35839a4d985bd6e04a7c27b3a7d1f933c80a905aee714308a30bf64",
+    "data/radar_sources_v2/qa_v1/marine.author.json": "fc9809870f1f989d286c362de6c8cdcc3f44dc01da021604d6ccad593c37b146",
+    "experiments/radar_domain/kopl_record_bridge.py": "679b73cb91b404302e2d7346054f7a7eb4bbdf35d7363c79a9939175dcf5f4ac",
+    "experiments/agent_feedback/environment.py": "adb81075b2e0db337f06e9afeb78116e384bb18151d6d12aecbd6ab0f4594db2",
+    "experiments/condition_consistency/executor.py": "63601ff84e5f3ffdf93e6810f95d38934ffa6cc5923a0b5a92a1775ecdc2f8fc"
+  },
+  "private_ledger": {
+    "path": "data/radar_domain_mechanism_20261209/eligibility_review.json",
+    "sha256": "c75fd1d9610082394125f72646a8e4c499ec0b86b613e3de4f196551c9f29359"
+  }
+}
