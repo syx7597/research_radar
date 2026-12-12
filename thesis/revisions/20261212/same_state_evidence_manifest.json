@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "status": "verified_from_completed_results",
+  "evidence_kind": "real_model",
+  "questions": 357,
+  "rows_per_arm": 714,
+  "total_rows": 2856,
+  "derivation": "Complete executed V3 outputs with immutable V1/V2 source fragments; independent literal assembly and joint statistical recount passed.",
+  "inputs_sha256": {
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/analysis/summary.json": "6fac713e79b64af6e8dae891fced2effffcf623846b91a4b1476cc3531692915",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/parent_result_review.json": "089b95b4e9ce57ea503298163fb69bd3c2c8d943fbbb4dc54604d529283f916d",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/assembly_manifest.json": "dcb7873993a71720cd24eb0eb5965b223ebb8ef3a422b19d4398908d9d81251c",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/export_manifest.json": "ae315545e40baad6ca2b04782e36ceff4cb1016c1968461403f7b44d93d14a10",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/results.csv": "048e1becbf6632f156f362084e84c0ffde25c2efa444b5aca826d52d3d176296",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/contrasts.csv": "c7d35bff86dde01890a86cd4204c3040936236f64c01d71ec0d586a09080e100",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_20261202_v3/report_exports/costs.csv": "b6b8d280bf573d1d79b7c74521d1980b1a0c481165fed7315f896485857a480f",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/cohort.json": "bae4c99e55b30de0df3179f6017294be5393756cd7b07f54859d791b04212c47",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_final_preparation_20261202/observable_state_inventory.json": "9e64f07dbb25bebf6898df8b263aab6e18e4bab89739c691dbd61ca0fa2d59ba",
+    "thesis/current/05d_same_state_results.tex": "1249b59f946466b499e91d013c043bf9d6e5704de5188e7af5d83011b74efa99",
+    "thesis/current/05c_same_state_design.tex": "fcfef1d2b07740c0e9ef5f768e6ec15b2312850c855f2f9789ce04e83970feb5",
+    "results/agent_feedback/same_state_v1/pool_manifest.json": "81d6ffc88cb1f6400db0a307330eddad6d30d3bb800e619355805b4730fc5e84"
+  },
+  "historical_public_tables_preserved": true,
+  "human_reviews_added": 0,
+  "semantic_error_recognition_claimed": false,
+  "editorial_revision": {
+    "date": "2026-12-12",
+    "changes": [
+      "Define Delta in percentage points (100/n) consistently with unchanged result tables.",
+      "Clarify separate unused-group candidate pool and conditional cohort."
+    ],
+    "model_results_changed": false
+  }
+}

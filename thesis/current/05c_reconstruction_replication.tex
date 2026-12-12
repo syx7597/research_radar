@@ -1,7 +1,7 @@
 \section{模型重建后的同方案复核}
 \label{sec:reconstruction-replication}
 
-为检验训练方案的复现表现，固定Qwen2.5-3B-Instruct基座版本、原训练材料、LoRA配置和两个续训种子，重新训练初始模型I及四个A/C模型，并在同一冻结的2,000题项目留出集上完成评价。新模型在恢复的Linux环境中运行，采用PyTorch 2.6.0、Transformers 5.18.0和PEFT 0.21.2。新检查点及输出按独立运行版本归档，表\ref{tab:rebuilt-public}给出本轮结果。
+为检验训练方案的复现表现，固定Qwen2.5-3B-Instruct基座版本、原训练材料、LoRA配置和两个续训种子，重新训练初始模型I及四个A/C模型，并在同一冻结的2,000题项目留出集上完成评价。A/C复用历史I采集并冻结的418对恢复语料，评价固定语料与训练方案的重训效果；后文357题同状态评价的执行历史另由重建I采集。新模型在恢复的Linux环境中运行，采用PyTorch 2.6.0、Transformers 5.18.0和PEFT 0.21.2。新检查点及输出按独立运行版本归档，表\ref{tab:rebuilt-public}给出本轮结果。
 
 \begin{table}[htbp]
   \centering
