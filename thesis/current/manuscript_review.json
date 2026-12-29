@@ -1,110 +1,69 @@
 {
-  "schema": "thesis_argument_evidence_review_v1",
-  "date": "2026-12-12",
-  "status": "reviewed",
-  "pages": 66,
+  "date": "2026-12-29",
+  "status": "AI_reviewed_research_draft",
+  "pages": 79,
   "chapters": 6,
-  "appendices": 1,
-  "cited_works": 31,
+  "appendix_count": 1,
+  "cited_works": 34,
+  "pdf": {
+    "path": "thesis/revisions/20261229/毕业论文_两项方法主线审阅稿.pdf",
+    "sha256": "7b87344500bb48820b060b377a8005c5d290e38b510db38f5f86ea5c9ef47f18"
+  },
+  "prior_pdf_sha256": "5de86199f3c42e2b6d80f70a233f7fd98dad6e3eeb911998e2497f6a52020da6",
+  "source_files_verified": 135,
+  "prior_14_tables_csv_unchanged": true,
   "overfull_boxes": 0,
-  "unresolved_references_or_missing_glyphs": 0,
-  "legacy_numeric_files_unchanged": 14,
-  "visually_inspected_pdf_pages": [
-    2,
+  "missing_glyphs_or_unresolved_references": 0,
+  "all_pages_text_extracted": true,
+  "visually_inspected_final_pages": [
+    1,
     3,
     4,
-    15,
-    39,
-    55
+    13
   ],
-  "pdf": {
-    "path": "thesis/revisions/20261212/毕业论文_论证与证据统一审阅稿.pdf",
-    "sha256": "0e83b867205d4c6f0502f8b909d5594fe11dee90f74238ef839c7b2a37b0a683"
-  },
-  "review_scope": "Two independent AI read-only reviews before edits; primary agent resolved findings, checked evidence bindings and rendered pages.",
-  "ai_reviewers": [
-    "/root/same_state_thesis_writeup",
-    "/root/discovery_pair_compatibility"
-  ],
-  "resolved_findings": [
+  "visually_reviewed_identical_render_pages": [
     {
-      "id": "R1",
-      "finding": "Same-state Delta formula and result tables used different units.",
-      "resolution": "Define Delta with 100/n and explicitly use percentage points; numeric results remain unchanged.",
-      "files": [
-        "05c_same_state_design.tex"
-      ]
+      "previous_page": 2,
+      "final_page": 2,
+      "pixel_file_identical": true
     },
     {
-      "id": "R2",
-      "finding": "Original and reconstructed checkpoints were insufficiently distinguished in summaries and chapter transitions.",
-      "resolution": "Label original-model costs and state decomposition, add reconstructed means, and mark return to historical subgroup/development results.",
-      "files": [
-        "00_abstract.tex",
-        "01_introduction.tex",
-        "05_public_experiments.tex",
-        "07_conclusion.tex"
-      ]
+      "previous_page": 13,
+      "final_page": 12,
+      "pixel_file_identical": true
     },
     {
-      "id": "R3",
-      "finding": "Fixed-corpus reconstruction and fresh state collection needed explicit separation.",
-      "resolution": "State that reconstructed A/C reuse original frozen 418 training pairs; the reconstructed I independently generates evaluation histories.",
-      "files": [
-        "05c_reconstruction_replication.tex"
-      ]
+      "previous_page": 15,
+      "final_page": 14,
+      "pixel_file_identical": true
     },
     {
-      "id": "R4",
-      "finding": "The conditional 357-question cohort could be confused with the 2000-question holdout.",
-      "resolution": "Describe separate unused question/program-group pool, eligibility filtering and conditional inference.",
-      "files": [
-        "05d_same_state_results.tex",
-        "00_abstract.tex",
-        "07_conclusion.tex"
-      ]
+      "previous_page": 16,
+      "final_page": 15,
+      "pixel_file_identical": true
     },
     {
-      "id": "R5",
-      "finding": "Latest radar mechanism outcome was absent from abstract/introduction and selection was abbreviated.",
-      "resolution": "Include all-zero 21-question/168-continuation outcome and exact predeclared selection rule, without claiming recovery benefit.",
-      "files": [
-        "00_abstract.tex",
-        "01_introduction.tex",
-        "06f_kopl_mechanism_results.tex"
-      ]
+      "previous_page": 65,
+      "final_page": 64,
+      "pixel_file_identical": true
     },
     {
-      "id": "R6",
-      "finding": "Completed evaluation retained future tense; route mixed current deliverables with conditional new experiments.",
-      "resolution": "Update completed tense, revise scientific outlook and separate source review, advisor feedback and submission layout from optional domain studies.",
-      "files": [
-        "01_introduction.tex",
-        "04_execution_feedback_method.tex",
-        "01b_experiment_matrix.tex",
-        "07_conclusion.tex",
-        "docs/ROADMAP.md"
-      ]
+      "previous_page": 66,
+      "final_page": 65,
+      "pixel_file_identical": true
     }
   ],
-  "evidence_manifests": [
-    "thesis/current/evidence_manifest.json",
-    "thesis/current/same_state_evidence_manifest.json",
-    "thesis/current/domain_adaptation_evidence_manifest.json",
-    "thesis/current/mechanism_evidence_manifest.json"
-  ],
-  "additional_source_hashes": {
-    "results/agent_feedback/rebuild_20261130_v2/plan.json": "c453f4185fe5f48b43494e8c579ffb411dac87ceb774ff9f852e2cb2757b6bfe",
-    "results/agent_feedback/same_state_v1/pool_manifest.json": "81d6ffc88cb1f6400db0a307330eddad6d30d3bb800e619355805b4730fc5e84"
-  },
+  "review_scope": "Two method contributions aligned in abstract, introduction, route diagram, experiment matrix and conclusion; unchanged results verified against frozen evidence.",
+  "editor": "AI /root/same_state_thesis_writeup",
+  "integration_reviewer": "AI /root",
+  "primary_comparison": "C-E, matched divergent histories",
+  "conditional_count_note": "280 questions in the new conditional evaluation; 357 in the earlier cohort; 2000 in full QA; 371 in primary offline construction.",
+  "neural_training_on_DAG_targets": false,
   "new_model_runs": 0,
-  "server_accessed": false,
-  "human_reviews_added": 0,
-  "human_reviews_completed": 0,
+  "reviewers_human_added": 0,
   "remaining": [
-    "Human source review",
-    "Advisor feedback on contribution and application scope",
-    "Institution-specific submission formatting and defense materials"
-  ],
-  "numeric_outputs_changed": false
+    "Human source verification",
+    "Advisor feedback on contributions and application scope",
+    "Institutional submission format and defense materials"
+  ]
 }

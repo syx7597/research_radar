@@ -1,0 +1,416 @@
+{
+  "questions": 371,
+  "arms": {
+    "prefix": {
+      "lengths": {
+        "calls": {
+          "total": 2100,
+          "mean": 5.660377358490566,
+          "median": 5,
+          "p95": 9,
+          "max": 13
+        },
+        "train_input": {
+          "total": 816899,
+          "mean": 2201.88409703504,
+          "median": 2153,
+          "p95": 3206,
+          "max": 3908
+        },
+        "supervised": {
+          "total": 57772,
+          "mean": 155.71967654986523,
+          "median": 149,
+          "p95": 259,
+          "max": 351
+        },
+        "action_targets": {
+          "total": 56288,
+          "mean": 151.71967654986523,
+          "median": 145,
+          "p95": 255,
+          "max": 347
+        },
+        "done_targets": {
+          "total": 1484,
+          "mean": 4,
+          "median": 4,
+          "p95": 4,
+          "max": 4
+        },
+        "maximum_turn": {
+          "total": 12725,
+          "mean": 34.299191374663074,
+          "median": 33,
+          "p95": 43,
+          "max": 53
+        },
+        "initial_prompt": {
+          "total": 546904,
+          "mean": 1474.134770889488,
+          "median": 1410,
+          "p95": 2107,
+          "max": 2598
+        },
+        "reference_prefill_sum": {
+          "total": 4029449,
+          "mean": 10861.048517520216,
+          "median": 9649,
+          "p95": 22661,
+          "max": 33390
+        },
+        "max_prompt_plus_target": {
+          "total": 803694,
+          "mean": 2166.2911051212936,
+          "median": 2118,
+          "p95": 3173,
+          "max": 3875
+        }
+      },
+      "passed": {
+        "calls": 371,
+        "training_context": 371,
+        "turn_context": 371,
+        "turn_target": 371,
+        "generation_target": 371,
+        "joint": 371
+      }
+    },
+    "ordered": {
+      "lengths": {
+        "calls": {
+          "total": 2017,
+          "mean": 5.436657681940701,
+          "median": 5,
+          "p95": 9,
+          "max": 13
+        },
+        "train_input": {
+          "total": 802451,
+          "mean": 2162.9407008086255,
+          "median": 2091,
+          "p95": 3168,
+          "max": 3908
+        },
+        "supervised": {
+          "total": 55468,
+          "mean": 149.50943396226415,
+          "median": 140,
+          "p95": 249,
+          "max": 351
+        },
+        "action_targets": {
+          "total": 53984,
+          "mean": 145.50943396226415,
+          "median": 136,
+          "p95": 245,
+          "max": 347
+        },
+        "done_targets": {
+          "total": 1484,
+          "mean": 4,
+          "median": 4,
+          "p95": 4,
+          "max": 4
+        },
+        "maximum_turn": {
+          "total": 12716,
+          "mean": 34.274932614555254,
+          "median": 33,
+          "p95": 43,
+          "max": 53
+        },
+        "initial_prompt": {
+          "total": 546904,
+          "mean": 1474.134770889488,
+          "median": 1410,
+          "p95": 2107,
+          "max": 2598
+        },
+        "reference_prefill_sum": {
+          "total": 3821389,
+          "mean": 10300.239892183288,
+          "median": 9082,
+          "p95": 21995,
+          "max": 33390
+        },
+        "max_prompt_plus_target": {
+          "total": 789246,
+          "mean": 2127.347708894879,
+          "median": 2055,
+          "p95": 3132,
+          "max": 3875
+        }
+      },
+      "passed": {
+        "calls": 371,
+        "training_context": 371,
+        "turn_context": 371,
+        "turn_target": 371,
+        "generation_target": 371,
+        "joint": 371
+      }
+    },
+    "dag": {
+      "lengths": {
+        "calls": {
+          "total": 1762,
+          "mean": 4.749326145552561,
+          "median": 5,
+          "p95": 8,
+          "max": 11
+        },
+        "train_input": {
+          "total": 753110,
+          "mean": 2029.946091644205,
+          "median": 2006,
+          "p95": 2751,
+          "max": 3524
+        },
+        "supervised": {
+          "total": 48413,
+          "mean": 130.4932614555256,
+          "median": 127,
+          "p95": 212,
+          "max": 303
+        },
+        "action_targets": {
+          "total": 46929,
+          "mean": 126.49326145552561,
+          "median": 123,
+          "p95": 208,
+          "max": 299
+        },
+        "done_targets": {
+          "total": 1484,
+          "mean": 4,
+          "median": 4,
+          "p95": 4,
+          "max": 4
+        },
+        "maximum_turn": {
+          "total": 12586,
+          "mean": 33.924528301886795,
+          "median": 33,
+          "p95": 43,
+          "max": 53
+        },
+        "initial_prompt": {
+          "total": 546904,
+          "mean": 1474.134770889488,
+          "median": 1410,
+          "p95": 2107,
+          "max": 2598
+        },
+        "reference_prefill_sum": {
+          "total": 3145261,
+          "mean": 8477.792452830188,
+          "median": 7872,
+          "p95": 15961,
+          "max": 27742
+        },
+        "max_prompt_plus_target": {
+          "total": 739905,
+          "mean": 1994.3530997304583,
+          "median": 1973,
+          "p95": 2718,
+          "max": 3490
+        }
+      },
+      "passed": {
+        "calls": 371,
+        "training_context": 371,
+        "turn_context": 371,
+        "turn_target": 371,
+        "generation_target": 371,
+        "joint": 371
+      }
+    }
+  },
+  "paired_deltas": {
+    "prefix_minus_dag": {
+      "calls": {
+        "reduced": 167,
+        "tied": 204,
+        "increased": 0,
+        "total_delta": 338,
+        "pct_delta": 16.095238095238095,
+        "mean_delta": 0.9110512129380054
+      },
+      "train_input": {
+        "reduced": 167,
+        "tied": 204,
+        "increased": 0,
+        "total_delta": 63789,
+        "pct_delta": 7.808676470408215,
+        "mean_delta": 171.93800539083557
+      },
+      "supervised": {
+        "reduced": 167,
+        "tied": 204,
+        "increased": 0,
+        "total_delta": 9359,
+        "pct_delta": 16.1998892196912,
+        "mean_delta": 25.22641509433962
+      },
+      "action_targets": {
+        "reduced": 167,
+        "tied": 204,
+        "increased": 0,
+        "total_delta": 9359,
+        "pct_delta": 16.62698976691302,
+        "mean_delta": 25.22641509433962
+      },
+      "done_targets": {
+        "reduced": 0,
+        "tied": 371,
+        "increased": 0,
+        "total_delta": 0,
+        "pct_delta": 0.0,
+        "mean_delta": 0.0
+      },
+      "maximum_turn": {
+        "reduced": 31,
+        "tied": 340,
+        "increased": 0,
+        "total_delta": 139,
+        "pct_delta": 1.0923379174852652,
+        "mean_delta": 0.3746630727762803
+      },
+      "initial_prompt": {
+        "reduced": 0,
+        "tied": 371,
+        "increased": 0,
+        "total_delta": 0,
+        "pct_delta": 0.0,
+        "mean_delta": 0.0
+      },
+      "reference_prefill_sum": {
+        "reduced": 167,
+        "tied": 204,
+        "increased": 0,
+        "total_delta": 884188,
+        "pct_delta": 21.94314905090001,
+        "mean_delta": 2383.256064690027
+      },
+      "max_prompt_plus_target": {
+        "reduced": 167,
+        "tied": 204,
+        "increased": 0,
+        "total_delta": 63789,
+        "pct_delta": 7.936976013258778,
+        "mean_delta": 171.93800539083557
+      }
+    },
+    "ordered_minus_dag": {
+      "calls": {
+        "reduced": 140,
+        "tied": 231,
+        "increased": 0,
+        "total_delta": 255,
+        "pct_delta": 12.64253842340109,
+        "mean_delta": 0.6873315363881402
+      },
+      "train_input": {
+        "reduced": 140,
+        "tied": 231,
+        "increased": 0,
+        "total_delta": 49341,
+        "pct_delta": 6.148786654886092,
+        "mean_delta": 132.9946091644205
+      },
+      "supervised": {
+        "reduced": 140,
+        "tied": 231,
+        "increased": 0,
+        "total_delta": 7055,
+        "pct_delta": 12.719045215259248,
+        "mean_delta": 19.016172506738545
+      },
+      "action_targets": {
+        "reduced": 140,
+        "tied": 231,
+        "increased": 0,
+        "total_delta": 7055,
+        "pct_delta": 13.068687018375815,
+        "mean_delta": 19.016172506738545
+      },
+      "done_targets": {
+        "reduced": 0,
+        "tied": 371,
+        "increased": 0,
+        "total_delta": 0,
+        "pct_delta": 0.0,
+        "mean_delta": 0.0
+      },
+      "maximum_turn": {
+        "reduced": 27,
+        "tied": 344,
+        "increased": 0,
+        "total_delta": 130,
+        "pct_delta": 1.0223340673167662,
+        "mean_delta": 0.3504043126684636
+      },
+      "initial_prompt": {
+        "reduced": 0,
+        "tied": 371,
+        "increased": 0,
+        "total_delta": 0,
+        "pct_delta": 0.0,
+        "mean_delta": 0.0
+      },
+      "reference_prefill_sum": {
+        "reduced": 140,
+        "tied": 231,
+        "increased": 0,
+        "total_delta": 676128,
+        "pct_delta": 17.69325237498721,
+        "mean_delta": 1822.4474393530998
+      },
+      "max_prompt_plus_target": {
+        "reduced": 140,
+        "tied": 231,
+        "increased": 0,
+        "total_delta": 49341,
+        "pct_delta": 6.251662979603317,
+        "mean_delta": 132.9946091644205
+      }
+    }
+  },
+  "analysis": "offline_historical_token_feasibility_v1",
+  "preanalysis_sha256": "0f610ab6d1e8d2c2cbf2a43413d26099a50553c02f52b48ce32b451c3e4c9ea4",
+  "states_sha256": "1a2d3cd3169acc0e01c32a8877d3fe4738cfb3f2c8bd911f5e54208ea6524105",
+  "summary_sha256": "5cd7f82477cac265c2ce4711a4bba180cbcb68d4f15cdaaed9af86e29c583355",
+  "dag_code_sha256": "918435f11a3ce323d5c90ab82c0ff03f7d4737e518074f81eb0b7609c644e63c",
+  "script_sha256": "21c1c38b35500bdb4f9c8920cbe37be3877aa6ff416171d57731fde10833973c",
+  "inputs_sha256": {
+    "data/agent_feedback/same_state_v1/pool.gold.jsonl": "24e27bd49e1e50e9fda659d9045925290de47221c62f47b318fbfc26a7fadc74",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/collector_0.jsonl": "19fa2744da4abe1317dc0faf0896d3302293e94794cd5a6e402c5e507d758f07",
+    "results/agent_feedback/rebuild_20261130_v2/same_state_recheck_v1/collector_1.jsonl": "832d81967eebd15fbe3be6122f13450f221b76dc3043cf1217efe258949ad08c",
+    "datasets/kqa_pro/kb.json": "04da7408320c5cb7023c44372cce32846d56d369d8865d2e61a18c3956661a7c",
+    "external/kqa_pro_baselines/evaluate.py": "94eb964ea460663cef58f91ce2e75caca418ec49aae76d58c6268d685130242e",
+    "external/kqa_pro_baselines/Program/executor_rule.py": "eca7bfdd6c4a8648de186e4922e0e4be09c9f64bb8aa1b066e5d542336e54dc6",
+    "external/kqa_pro_baselines/utils/value_class.py": "83dcc227b5028dcc8835b68cc88ebc23d8a47c2c5b0259a5ce4adfd3451631a6",
+    "models/qwen2.5-3b-instruct/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "models/qwen2.5-3b-instruct/tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "models/qwen2.5-3b-instruct/config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b"
+  },
+  "source_sha256": {
+    "experiments/agent_feedback/environment.py": "adb81075b2e0db337f06e9afeb78116e384bb18151d6d12aecbd6ab0f4594db2",
+    "experiments/agent_feedback/inference.py": "c16a656cb971b38c3edd723b970662b198b5805b697fa13fd05def1319fffa28",
+    "experiments/condition_consistency/executor.py": "63601ff84e5f3ffdf93e6810f95d38934ffa6cc5923a0b5a92a1775ecdc2f8fc",
+    "experiments/agent_feedback/training_data.py": "f65cee1dc9b71cd85f472aa287affc78d5fd69b3c83f12af6471738d76a3241e"
+  },
+  "tokenizers": {
+    "transformers": "5.18.0",
+    "tokenizers": "0.23.2"
+  },
+  "python": "3.12.8",
+  "execution_replays": 1113,
+  "initial_prompt_matches": 371,
+  "model_inference_calls": 0,
+  "new_training": 0,
+  "new_pool_access": false,
+  "counting": "Assistant tool action, finish and Done. in SFT. Exclude Done. from continuation budget.",
+  "rows_sha256": "6445752cc4918017ff9c93d528aa18c04350758ca5f62bd524cc480eb76d5202"
+}

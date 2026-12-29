@@ -14,3 +14,8 @@
 *.jpg binary
 *.pptx binary
 *.parquet binary
+
+# Preserve byte-level hashes of the frozen E evaluation exports (CRLF).
+results/agent_feedback/efull_20261213_v1/metrics.csv -text -eol whitespace=cr-at-eol
+results/agent_feedback/efull_20261213_v1/transitions.csv -text -eol whitespace=cr-at-eol
+results/agent_feedback/efull_20261213_v1/dag_supplement/run_v1/counts.csv -text -eol whitespace=cr-at-eol

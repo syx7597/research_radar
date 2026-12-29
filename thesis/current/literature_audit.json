@@ -1,7 +1,7 @@
 {
   "schema": "thesis_literature_audit_v1",
-  "audit_date": "2026-11-21",
-  "reviewer": "AI /root/thesis_writing_related_20261121; prior per-entry dates and scopes retained",
+  "audit_date": "2026-12-12",
+  "reviewer": "AI; previous reviews retained",
   "status": "bibliographic_metadata_and_selected_claims_checked",
   "human_review_completed": false,
   "scope": [
@@ -9,11 +9,12 @@
     "Thirteen manufacturer bibliography entries checked against existing archived metadata: four prior-source entries plus nine entries representing eight new source families.",
     "This is a bibliography and selected-claims audit, not a new equipment-fact review, independent human acceptance, systematic literature survey or experimental replication.",
     "Four additional official manufacturer archives checked on 2026-11-07; the earlier 26 entries retain their original review dates and scopes.",
-    "Writing guidance is recorded separately in writing_sources_20261121.json and is not added to the academic related-work bibliography."
+    "Writing guidance is recorded separately in writing_sources_20261121.json and is not added to the academic related-work bibliography.",
+    "Three added methods. Bibliography and relevant abstracts or selected method sections checked. Earlier manufacturer checks retained."
   ],
   "files_sha256": {
-    "thesis/current/02_background_related_work.tex": "f232184117a571c7d8294ec514cdf0b96ef9c72610c7c16dc70fff54fd54bf66",
-    "thesis/current/references.bib": "f0794ea2409e29cffbdfe79ba0711bae3ddfb94cbc6e0f7698b87e22d76a5883"
+    "thesis/current/02_background_related_work.tex": "08b0e3ad13b5ae5b2136da06a5ea55f8c147b4f82f19fe83ef18664d1700f8d3",
+    "thesis/current/references.bib": "c86f275b11ec3324f843c65345ac69ee8deca06a2b3521874d609da13784fe67"
   },
   "local_metadata_inputs_sha256": {
     "artifacts/thesis_direction_review/radar_sources_v1/source_index.json": "87eb223a6b84374261728254d96e658e761586b3987166c3846eb7bb6fcf66ce",
@@ -410,6 +411,65 @@
       "limitations": [
         "Preprint metadata retained; no accepted-venue claim."
       ]
+    },
+    {
+      "citekey": "xu2026graphwalker",
+      "title": "GraphWalker: Agentic Knowledge Graph Question Answering via Synthetic Trajectory Curriculum",
+      "authors_bibtex": "Xu, Shuwen and Xu, Yao and Liu, Jiaxiang and Yuan, Chenhao and Peng, Wenshuo and Zhao, Jun and Liu, Kang",
+      "year": 2026,
+      "venue_or_institution": "arXiv:2603.28533",
+      "version_note": "Method scope as checked on 2026-12-12",
+      "primary_urls": [
+        "https://arxiv.org/abs/2603.28533",
+        "https://arxiv.org/html/2603.28533v1"
+      ],
+      "verification_mode": "Online primary source and metadata review",
+      "accessed_date": "2026-12-12",
+      "accessed_scope": "Relevant abstract or selected sections only",
+      "claims_used_in_chapter": [
+        "Stage-wise synthetic and expert KGQA trajectories, followed by RL."
+      ],
+      "limitations": "Not replicated. No cross-paper score comparison.",
+      "cross_paper_score_comparison_used": false
+    },
+    {
+      "citekey": "guo2023parse",
+      "title": "From Parse-Execute to Parse-Execute-Refine: Improving Semantic Parser for Complex Question Answering over Knowledge Base",
+      "authors_bibtex": "Guo, Wangzhen and Luo, Linyin and Lai, Hanjiang and Yin, Jian",
+      "year": 2023,
+      "venue_or_institution": "arXiv:2305.03356",
+      "version_note": "Method scope as checked on 2026-12-12",
+      "primary_urls": [
+        "https://arxiv.org/abs/2305.03356"
+      ],
+      "verification_mode": "Online primary source and metadata review",
+      "accessed_date": "2026-12-12",
+      "accessed_scope": "Relevant abstract or selected sections only",
+      "claims_used_in_chapter": [
+        "KoPL intermediate executions for parser refinement."
+      ],
+      "limitations": "Not replicated. No cross-paper score comparison.",
+      "cross_paper_score_comparison_used": false
+    },
+    {
+      "citekey": "briggs1997value",
+      "title": "Value Numbering",
+      "authors_bibtex": "Briggs, Preston and Cooper, Keith D. and Simpson, L. Taylor",
+      "year": 1997,
+      "venue_or_institution": "Software: Practice and Experience 27(6), 701–724",
+      "version_note": "Method scope as checked on 2026-12-12",
+      "primary_urls": [
+        "https://www.cs.tufts.edu/~nr/cs257/archive/keith-cooper/value-numbering.pdf",
+        "https://dblp.org/rec/journals/spe/BriggsCS97"
+      ],
+      "verification_mode": "Online primary source and metadata review",
+      "accessed_date": "2026-12-12",
+      "accessed_scope": "Relevant abstract or selected sections only",
+      "claims_used_in_chapter": [
+        "Value numbering as background for eliminating redundant expressions."
+      ],
+      "limitations": "Not replicated. No cross-paper score comparison.",
+      "cross_paper_score_comparison_used": false
     }
   ],
   "manufacturer_archives": [
@@ -995,14 +1055,15 @@
     }
   ],
   "validation": {
-    "bib_entries": 31,
+    "bib_entries": 34,
     "chapter_citekeys_resolve": true,
-    "chapter_chinese_character_count": 3657,
+    "chapter_chinese_character_count": 3624,
     "chapter_section_count": 7,
     "chapter_citekeys": [
       "cao2022kqapro",
       "chen2025step",
       "gao2023alce",
+      "guo2023parse",
       "hu2022lora",
       "lauffer2025oec",
       "lewis2020rag",
@@ -1012,6 +1073,7 @@
       "shao2024deepseekmath",
       "shinn2023reflexion",
       "xie2026reterm",
+      "xu2026graphwalker",
       "yao2023react",
       "yuan2025agentr"
     ],
@@ -1022,8 +1084,8 @@
     "compilation_scope_note": "Static bibliography and chapter checks only; the parent agent owns main-document integration and compilation.",
     "archive_hash_check_scope": "Manufacturer archive checks are inherited from their recorded prior verification dates; this editorial revision did not repeat them."
   },
-  "previous_audit_sha256": "8d6d2637416116a11347a728db237111223385c392c7ee32bb855dc9cb31b5eb",
-  "revision_note": "Reorganized chapter2 around executable task/state definitions and recovery-target sources; shortened application background; updated OEC to official ICML2026 and added ReTerm v2. No model experiment or equipment-fact revision.",
+  "previous_audit_sha256": "3c55dcf128a281e3fc67e12679f1ec625268892c4c04e431ed4b580218ba2835",
+  "revision_note": "Added GraphWalker, Parse-Execute-Refine and Value Numbering for method positioning. No source fact review implied.",
   "manuscript_revision_20261022": {
     "previous_audit_sha256": "6a7e6d78868d5bada2d32e0bf527a2b4a5f5007a498856ba622e32989c00ae8e",
     "change": "Reorganized the background chapter around task definitions, execution states, recovery supervision and domain evidence; retained the same 13 method references.",

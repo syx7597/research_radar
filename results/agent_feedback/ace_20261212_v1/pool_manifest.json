@@ -1,0 +1,36 @@
+{
+  "version": "ACE_20261212_v1",
+  "protocol_sha256": "abaa36789a63614b667cf073270a0a363a0a54c605d7f434a31504861be452bd",
+  "builder_sha256": "e5f661cb4dc19447aae39ada4c74377552c93aa22bfa542a41d79b80a664e6c7",
+  "historical_manifests": {
+    "results/condition_consistency/data_check/split_manifest.json": "2b20ba5a1eddaf20a24315310d5e1b67a2076d32066f33755842a5a366044633",
+    "results/condition_consistency/query_repair/split_manifest.json": "0532e0c1280e80466512f5f31cb9078b43bfe4d86847f899dc672c0e06429220",
+    "results/agent_feedback/split_manifest.json": "0b13cebc19ad368dbe124ae3ba5c498666367f3c766bdf97755ab0dc7c79fc60",
+    "results/agent_feedback/same_state_v1/pool_manifest.json": "81d6ffc88cb1f6400db0a307330eddad6d30d3bb800e619355805b4730fc5e84"
+  },
+  "source_hashes": {
+    "train.json": "e9fbe4c1cdf207aac83ae0d5e4a1a53a9965a2b13b403de699ca6d5dae6e4510",
+    "val.json": "b4aed6ab3d7ad071722064fe3bb02bc028cfbeb15da5f7115d57a1e2d198f3bb",
+    "kb.json": "04da7408320c5cb7023c44372cce32846d56d369d8865d2e61a18c3956661a7c"
+  },
+  "reported_groups": {
+    "train_records": 94376,
+    "question_program_components": 94209,
+    "records_removed_as_duplicate_component_members": 167,
+    "components_excluded_for_exact_val_question_or_program_overlap": 32,
+    "records_in_excluded_components": 32,
+    "eligible_component_representatives": 94177,
+    "cross_split_exact_question_overlap": 0,
+    "cross_split_exact_program_overlap": 0,
+    "val_used_for": "exact question/program duplicate exclusion only; no answers, tuning, or selection by result"
+  },
+  "exclude_count": 12900,
+  "candidate_count": 81277,
+  "sample_size": 2000,
+  "historical_overlap": 0,
+  "id_sequence_sha256": "53386ce8e1a400a8d2f90725143f0fc0d7d502066efedee95e36a0df52d87dae",
+  "questions_sha256": "7ee1fb06301b9d49004435e6c82a5b6e2e35c44e648f92b9335c2df10ed962ac",
+  "gold_sha256": "526c2cea322667ee080b999b1feda0e9a2faf4519e68ecd2ff69577751f8b793",
+  "references": "copied only, never used as model inputs",
+  "subset_scoring_permitted": false
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "archived_dev_cpu_only",
+  "source_count": 500,
+  "eligible": 68,
+  "states_replayed_and_token_checked": 136,
+  "reasons": {
+    "free_run_answer_correct": 378,
+    "accepted": 68,
+    "rollout_replay_mismatch": 2,
+    "no_shared_successful_prefix": 51,
+    "reference_answer_mismatch": 1
+  },
+  "inputs": {
+    "results/agent_feedback/initial_dev_v1.jsonl": "e6130169940f5b8efdc5085266a08bd87dda6e32aefb96925ad7c06a7e9def2e",
+    "data/agent_feedback/dev.gold.jsonl": "864bcb1755bc8b70943e72771d8a27455698bcf923cbaee6bf24b36edd7847b8",
+    "datasets/kqa_pro/kb.json": "04da7408320c5cb7023c44372cce32846d56d369d8865d2e61a18c3956661a7c"
+  },
+  "new_inference": 0,
+  "new_training": 0,
+  "new_pool_accessed": false,
+  "python": "3.12.8"
+}

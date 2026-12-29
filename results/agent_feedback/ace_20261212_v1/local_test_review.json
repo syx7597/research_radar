@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-13",
+  "method": "Local snapshot with existing research assets; PyTorch 2.6.0 arm64 and Python 3.12.8",
+  "result": {
+    "core": {
+      "attempted": 946,
+      "passed": 946,
+      "skipped": 0
+    },
+    "extra": {
+      "attempted": 70,
+      "passed": 70,
+      "skipped": 0
+    }
+  },
+  "ace_tests_included": 62,
+  "postflight_separate": 23,
+  "total": 1039,
+  "gpu_jobs_launched": 0,
+  "production_E_trained": false,
+  "real_mirror_observed": false,
+  "validation": "All tests passed, including 4 previously unavailable tests and 5 new mirror tests; actual GPU train and end-to-end result remain unverified.",
+  "log_digests": {
+    "ace_cpu_core.log": "4264d03b8e1ccbc918f06df06f4031098361254995f23c371f2db8039e375eed",
+    "ace_cpu_extra.log": "8900bfee38751fea9522dfc96fc90b0d87be2d71f133f483f988d230d540ca1f",
+    "postflight_tests.log": "761acfc6f5b887cfeacaac644aa5a12dbe06606e503c726743566a2bfa8e1fb3"
+  }
+}

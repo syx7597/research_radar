@@ -1,0 +1,51 @@
+{
+  "status": "E_adapters_verified_local",
+  "source": "registered GPU training; E outcomes not yet scored",
+  "training": {
+    "E_20261003": {
+      "files_verified": 9,
+      "adapter_sha256": "839f3f0e36351177b9967467ae3a772ae640bbeb03c33454f129964ed407a14a",
+      "training_loss": 0.008624952164261894,
+      "supervised_tokens": 788534,
+      "input_tokens": 9674986,
+      "microbatches": 2886,
+      "gpu_seconds": 3261.529443025589
+    },
+    "E_20261004": {
+      "files_verified": 9,
+      "adapter_sha256": "60ca0ea4d1249a3808d7ec74d7496fdc278009257b6359bee45fa3872f4fc1ca",
+      "training_loss": 0.008947289244393067,
+      "supervised_tokens": 788534,
+      "input_tokens": 9674986,
+      "microbatches": 2886,
+      "gpu_seconds": 3230.916272878647
+    }
+  },
+  "file_count": 24,
+  "backup_sha256": {
+    "data/ace_20261212_v1/runtime.json": "ac6d59d4d500ae812ea392e8a24a5aa837b04fd19145497db143076f89ad4bf8",
+    "data/ace_20261212_v1/launch.json": "0627d1186c94a434b769c8f570aed2a86f2e371b69fbfb00ffc659119ebdc08a",
+    "results/agent_feedback/jobs/ace_20261212_v1_E_20261003.json": "bafa3dc2be7fe96bb33142c4bbda165d98286b636ba7c28e9338d97555552928",
+    "results/agent_feedback/jobs/ace_20261212_v1_E_20261004.json": "c8447f71043265e477d44b77eb365c2f54998bbc952600e21b4f6503fdc812d6",
+    "data/ace_20261212_v1/E_20261003/complete.json": "5959529a341f45fa05467a4129cafdaa135f6b3442ed6efca7dcf0018f13a5b8",
+    "data/ace_20261212_v1/E_20261004/complete.json": "38b7ceac863e5a4b74ec1b0495e117e1a48d4536d715d106d6fe93f222ec3103",
+    "data/ace_20261212_v1/E_20261003/input_manifest.json": "e7afc49c1ecc7cad5d3d03edfeaa006388ea562b03ef501830064bf016176fa7",
+    "data/ace_20261212_v1/E_20261003/run_result.json": "37504958ac22a27fcd92688ab57e839aa2a2e876762bfdbd9f5fadd64dc5787a",
+    "data/ace_20261212_v1/E_20261003/model/README.md": "56df1aadf887f0afe22ff63853fb6c21bcb3a4ab5069fa61a3e10691e62476aa",
+    "data/ace_20261212_v1/E_20261003/model/chat_template.jinja": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "data/ace_20261212_v1/E_20261003/model/training_args.bin": "7f377267c68672abf0bdc0ed2f99d6dc7e48287a0626b1786409bbb3288d7030",
+    "data/ace_20261212_v1/E_20261003/model/tokenizer_config.json": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95",
+    "data/ace_20261212_v1/E_20261003/model/tokenizer.json": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8",
+    "data/ace_20261212_v1/E_20261003/model/adapter_config.json": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+    "data/ace_20261212_v1/E_20261003/model/adapter_model.safetensors": "839f3f0e36351177b9967467ae3a772ae640bbeb03c33454f129964ed407a14a",
+    "data/ace_20261212_v1/E_20261004/input_manifest.json": "827ae01e44b7ab329fbafb4b7441e9a366f881a59e047c145bbcf6dc6d70dcbf",
+    "data/ace_20261212_v1/E_20261004/run_result.json": "4cc40a095ce5c214cc315f5af789299634c9627da6b013daa28f4a2920f489c8",
+    "data/ace_20261212_v1/E_20261004/model/README.md": "56df1aadf887f0afe22ff63853fb6c21bcb3a4ab5069fa61a3e10691e62476aa",
+    "data/ace_20261212_v1/E_20261004/model/chat_template.jinja": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "data/ace_20261212_v1/E_20261004/model/training_args.bin": "ed1ac441e4329cc70d513e7f0d1329b03961faa28e9fba11174e90446b455f18",
+    "data/ace_20261212_v1/E_20261004/model/tokenizer_config.json": "1cc816812993bff176eb4f7495433b736f06fba9b6e7b05cac7b4a1780650c95",
+    "data/ace_20261212_v1/E_20261004/model/tokenizer.json": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8",
+    "data/ace_20261212_v1/E_20261004/model/adapter_config.json": "f6fbd1800d82b35e27be7658c99723218fdb63fa3481e45da6b86c65868b3807",
+    "data/ace_20261212_v1/E_20261004/model/adapter_model.safetensors": "60ca0ea4d1249a3808d7ec74d7496fdc278009257b6359bee45fa3872f4fc1ca"
+  }
+}

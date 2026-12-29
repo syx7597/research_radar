@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "implementation": "independent C/E audit from recorded messages and raw tokenizer",
+  "protocol": {
+    "cohort_size": 2000,
+    "prior_union": 12900,
+    "prior_by_manifest": {
+      "results/condition_consistency/data_check/split_manifest.json": 6500,
+      "results/condition_consistency/query_repair/split_manifest.json": 3500,
+      "results/agent_feedback/split_manifest.json": 7500,
+      "results/agent_feedback/same_state_v1/pool_manifest.json": 2400
+    },
+    "direct_id_overlap": 0,
+    "questions_sha256_verified": true,
+    "id_order_sha256_verified": true,
+    "new_labels_accessed": false,
+    "raw_component_grouping_recomputed": false,
+    "new_question_text_decoded": false,
+    "primary": "D accuracy, C minus E",
+    "cap_pairs": 300
+  },
+  "training": {
+    "changed_paired_rows": 3246,
+    "rows": 5772,
+    "paired_suffix_targets": 394267,
+    "C_input_tokens": 9520876,
+    "E_input_tokens": 9674986,
+    "masked_by_budget": 321,
+    "ordinary_identical_bytes": 2486,
+    "ordinary_targets": 394267,
+    "unchanged_paired_rows": 40,
+    "unique_paired": 418,
+    "unique_changed": 413,
+    "unique_rejected_unchanged": 4,
+    "longest_E": 3456,
+    "total_targets": 788534,
+    "reuse_histogram": {
+      "8": 360,
+      "7": 58
+    },
+    "E_vs_C_input_pct": 1.6186535776749889
+  },
+  "verified_assets": {
+    "training_pins_checked": 28,
+    "prior_model_manifests_verified": 5,
+    "rebuilt_model_files_checked": 45,
+    "base_and_reconstructed_identity_match": true,
+    "training_py_sha256": "1090706b54b2fa6755f5aecd621329b3d61f68954510f2b02df2d1bf47e0f758",
+    "infer_py_sha256": "564ac7cb3d39ac1fd844aa0a71d46c0c70d564185932aab8ce2077661efc08ad",
+    "original_trainer_sha256": "ea8259f783825f1e7733a8fb147f980a70d698766bb501d8ee9e3a26193c008e"
+  },
+  "tool_reexecution": false,
+  "model_calls": 0,
+  "server_access": false,
+  "training_manifest_sha256": "7f21a447cc697933c71f7e9877915bf9d5207011d57dbed7663e34fcf5698a19",
+  "pins": {
+    "results/agent_feedback/ace_20261212_v1/pool_manifest.json": "dc3ff9b19b3d43eee8f2a5504debfbd578eaf4b5fcd970c700fce275f81596b1",
+    "results/agent_feedback/ace_20261212_v1/protocol.json": "abaa36789a63614b667cf073270a0a363a0a54c605d7f434a31504861be452bd",
+    "data/ace_20261212_v1/training/E.jsonl": "b26964bbba361c41813f267fa544968e42a507b821c90870c543bdfb4eeae2e2",
+    "data/agent_feedback/continuation/C.jsonl": "58b7360b5c3f58db6c669075a5541888d011556a496ede2171aa4d24978fb48d",
+    "data/agent_feedback/recovery.recovery.jsonl": "291924523abce59dd5579a265c7574cdf8499af7487066594fe55f66e979df88",
+    "data/agent_feedback/recovery.clean.jsonl": "397f59576605643e3a360333d7dfa88f319f00b7e0c296e9f02f416c75355961",
+    "results/agent_feedback/rebuild_20261130_v2/plan.json": "c453f4185fe5f48b43494e8c579ffb411dac87ceb774ff9f852e2cb2757b6bfe",
+    "experiments/recovery_ace/training.py": "1090706b54b2fa6755f5aecd621329b3d61f68954510f2b02df2d1bf47e0f758"
+  },
+  "review_script_sha256": "57e358e3519b142fe9b10ab5d94159a2a14f3150e713c77abe7c0ec99bef759c"
+}

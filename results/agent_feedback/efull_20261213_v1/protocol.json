@@ -1,0 +1,102 @@
+{
+  "version": "supplement_E_full_v1",
+  "at": 1797106768.8817415,
+  "nature": "post hoc after C-E on D, before E complete-QA generation",
+  "question": "Does the real-vs-repeat difference also appear from scratch on the already scored 2000 project holdout questions?",
+  "runs": {
+    "E_20261003_part0": {
+      "command": "generate",
+      "model": "models/qwen2.5-3b-instruct",
+      "adapter": "data/ace_20261212_v1/E_20261003/model",
+      "questions": "data/agent_feedback/holdout.questions.jsonl",
+      "output": "data/ace_full_20261213_v1/predictions/E_20261003_part0.jsonl",
+      "kb": "datasets/kqa_pro/kb.json",
+      "batch_size": 8,
+      "seed": 20261003,
+      "max_context": 8192,
+      "max_generated": 2048,
+      "program": false,
+      "offset": 0,
+      "limit": 1000
+    },
+    "E_20261004_part0": {
+      "command": "generate",
+      "model": "models/qwen2.5-3b-instruct",
+      "adapter": "data/ace_20261212_v1/E_20261004/model",
+      "questions": "data/agent_feedback/holdout.questions.jsonl",
+      "output": "data/ace_full_20261213_v1/predictions/E_20261004_part0.jsonl",
+      "kb": "datasets/kqa_pro/kb.json",
+      "batch_size": 8,
+      "seed": 20261003,
+      "max_context": 8192,
+      "max_generated": 2048,
+      "program": false,
+      "offset": 0,
+      "limit": 1000
+    },
+    "E_20261003_part1": {
+      "command": "generate",
+      "model": "models/qwen2.5-3b-instruct",
+      "adapter": "data/ace_20261212_v1/E_20261003/model",
+      "questions": "data/agent_feedback/holdout.questions.jsonl",
+      "output": "data/ace_full_20261213_v1/predictions/E_20261003_part1.jsonl",
+      "kb": "datasets/kqa_pro/kb.json",
+      "batch_size": 8,
+      "seed": 20261003,
+      "max_context": 8192,
+      "max_generated": 2048,
+      "program": false,
+      "offset": 1000,
+      "limit": 1000
+    },
+    "E_20261004_part1": {
+      "command": "generate",
+      "model": "models/qwen2.5-3b-instruct",
+      "adapter": "data/ace_20261212_v1/E_20261004/model",
+      "questions": "data/agent_feedback/holdout.questions.jsonl",
+      "output": "data/ace_full_20261213_v1/predictions/E_20261004_part1.jsonl",
+      "kb": "datasets/kqa_pro/kb.json",
+      "batch_size": 8,
+      "seed": 20261003,
+      "max_context": 8192,
+      "max_generated": 2048,
+      "program": false,
+      "offset": 1000,
+      "limit": 1000
+    }
+  },
+  "gpu_by_tag": {
+    "E_20261003_part0": 0,
+    "E_20261004_part0": 1,
+    "E_20261003_part1": 2,
+    "E_20261004_part1": 3
+  },
+  "weights": {
+    "E_20261003": "839f3f0e36351177b9967467ae3a772ae640bbeb03c33454f129964ed407a14a",
+    "E_20261004": "60ca0ea4d1249a3808d7ec74d7496fdc278009257b6359bee45fa3872f4fc1ca"
+  },
+  "answer_sha256_deferred": "05ae200a046a9007ee7b89e151a245c050977b40df8af9d4d176c3145e71b2db",
+  "inputs_sha256": {
+    "data/agent_feedback/holdout.questions.jsonl": "343d6dc2315d0415cd6175b3b08634f3ca8bba1371793df6f7a2784a5d43b9b5",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/protocol.json": "eb150bbf00f089cf86fb14eea4221b4fe24c0573323eb736aa53816f5c404d94",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/analysis/summary.json": "ae8b4c37cf3fa23d1cb5d3eefb9613ac94539c5548c8ab361e981ea9c641e261",
+    "results/agent_feedback/ace_20261212_v1/final.json": "1c5c823b162b63e33a309d296961c19d80552ca7095aa43dfb5d471512abbf40",
+    "results/agent_feedback/ace_20261212_v1/bundle.json": "313db38d22579fac3b83b459b6fe815bc5d0ca8395011a723a8cdf50908f5168",
+    "data/ace_20261212_v1/runtime.json": "ac6d59d4d500ae812ea392e8a24a5aa837b04fd19145497db143076f89ad4bf8"
+  },
+  "source_sha256": "71bb644b96a41bb4d6b778cfd98e77a654068eb01d1a8af4c66cc3e1f6f62e66",
+  "old_AC": "public_recheck_20261201_v1 unchanged, batch=8, no regeneration",
+  "generation": "Two contiguous 1000-row shards per seed. All split points between fixed batches, no question/seed selection.",
+  "statistics": "Question-paired two-seed C-E average exact accuracy; E-A and C-A secondary. 5000 percentile resamples seed 20261003. Both seeds and wins/losses reported. No new confirmatory claim.",
+  "stop": "All 4000 E predictions must pass ordered full replay and identity before gold scoring. No retuning, no adaptive expansion.",
+  "cap_hours": 5.65,
+  "prior_ACE_hours": 12.152542913357417,
+  "prior_project_hours": 62.631290224851774,
+  "budget": {
+    "extra_hours": 0.0,
+    "combined_hours": 12.152542913357417,
+    "project_hours": 62.63129022485177,
+    "seconds_left": 20340.0,
+    "active": 0
+  }
+}

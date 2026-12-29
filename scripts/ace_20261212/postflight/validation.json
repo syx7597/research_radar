@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "scope": "offline tool verification only",
+  "new_model_results": false,
+  "synthetic_unit_tests_passed": 23,
+  "official_comparator_synthetic_input_pairs_checked": 529,
+  "official_source_sha256": "94eb964ea460663cef58f91ce2e75caca418ec49aae76d58c6268d685130242e",
+  "historical_compatibility": {
+    "I_history_rows": 2400,
+    "old_eligible_pairs": 357,
+    "old_resume_rows": 2856,
+    "scope": "Synthetic schema adaptation of existing I row labels, original archived 2026-12-01 and 2026-12-02 trajectories. Historical eligibility and correctness checks only. No new-pool input or reference read."
+  },
+  "tested_against_actual_completed_ACE_mirror": false,
+  "loaded_new_pool_gold": false,
+  "reran_knowledge_base": false,
+  "reran_tokenizer": false,
+  "model_calls": 0,
+  "server_access": false,
+  "files_sha256": {
+    "postflight.py": "5e02dae21620477333dd53de65e7af7f5be53782ddad97cd4e58e36bda2490cb",
+    "test_postflight.py": "55761046c12e04ba7932822b1bbd20da34bb571f7d6f4ee96988bd572bee6d7a",
+    "README.md": "74e15fe689c1bab53cd99b842f71771dd7839323b1649a4f154263b27977b8d3"
+  }
+}

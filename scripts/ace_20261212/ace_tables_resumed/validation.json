@@ -1,0 +1,31 @@
+{
+  "scope": "Synthetic development checks for resume_01 only, no actual results",
+  "date": "2026-12-13",
+  "reviewer_sha256": "77efedfafd87f3f812bfed95e856ba1720c70b8a24de0b18f90bbf75829592f9",
+  "review_schema": "ace_independent_recount_resume_01_v1",
+  "release_schema": "ace_chapter_tables_resume_01_v1",
+  "original_single_controller_tools_unchanged": true,
+  "synthetic_unit_tests_passed": 41,
+  "reviewer_source_cross_checks_passed": 11,
+  "joint_synthetic_pipeline": {
+    "synthetic_only": true,
+    "candidates": 2000,
+    "selected": 280,
+    "generated_from": "Temporary expansion of test_postflight_resumed.fixture, including 17 mock job records. Synthetic pins and clocks patched in memory only.",
+    "reviewer_implementation_sha256": "77efedfafd87f3f812bfed95e856ba1720c70b8a24de0b18f90bbf75829592f9",
+    "postflight_verified": true,
+    "aggregate_publication_passed": true,
+    "preview_compiled_only_cached": true,
+    "missing_glyphs_or_overfull_boxes": 0,
+    "temporary_fixture_removed": true
+  },
+  "accessed_new_real_questions_answers_predictions": false,
+  "server_access": false,
+  "model_calls": 0,
+  "tested_with_actual_terminal_snapshot": false,
+  "files_sha256": {
+    "ace_tables_resumed.py": "a173780c4b13ced2ba1c21349e491caf14f8561197f1d8cf5d393fc79a7f5b79",
+    "test_ace_tables_resumed.py": "4816fd6724e8b3e195aa9856c8d8031bfd8b59fd4802c1308f54ffe536b5749d",
+    "README.md": "478739cb9962bf355526f5fa73bbd0b2efbb5cc2f77b92b3e1a4cb40d6dc1208"
+  }
+}

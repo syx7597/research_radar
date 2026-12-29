@@ -1,0 +1,20 @@
+{
+  "method": "offline archived source with new ACE modules and local non-GPU dependencies in isolated working copy",
+  "result": {
+    "core": {
+      "attempted": 940,
+      "passed": 937,
+      "skipped": 3
+    },
+    "extra": {
+      "attempted": 70,
+      "passed": 70,
+      "skipped": 0
+    }
+  },
+  "ace_tests_included": 57,
+  "not_run": "OwnedGroupCleanupTest requires /bin/ps, restricted by the local sandbox; excluded from rerun",
+  "unavailable": "Three CPU tensor tests require PyTorch",
+  "gpu_jobs_launched": 0,
+  "validation": "No inference scores claimed for E. All source records independently rehashed."
+}

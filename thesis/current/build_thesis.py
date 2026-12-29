@@ -75,6 +75,35 @@ def check_sources():
             raise ValueError("Controlled mechanism manuscript evidence changed: " + name)
         files.add(path)
     files.add(mechanism_manifest)
+    # Verify the six-checkpoint study independently of post-hoc strata and DAG evidence.
+    ace_manifest = HERE / "ace_evidence_manifest.json"
+    ace = json.loads(ace_manifest.read_text())
+    if (ace["schema"] != "ace_model_and_construction_evidence_v2"
+            or ace.get("E_model_effect_reported") is not True or ace.get("verified_rows") != 3360
+            or ace.get("model_questions") != 280 or ace.get("primary") != "C-E.divergent"):
+        raise ValueError("Unverified study or changed comparison")
+    run_root = ROOT / "results/agent_feedback/ace_20261212_v1"
+    verified = json.loads((run_root / "independent_final_review.json").read_text())
+    final = json.loads((run_root / "final.json").read_text())
+    if (verified.get("status") != "verified" or final.get("status") != "complete"
+            or not final.get("all_six_replayed") or verified["contrasts"] != final["contrasts"]
+            or verified["arm_totals"] != final["arms"] or verified["decision"] != final["decision"]
+            or verified["selected_pairs"] != ace["model_questions"]
+            or verified["retained_continuations"] != ace["verified_rows"]):
+        raise ValueError("ACE source identity or E model claim changed")
+    supplement = ROOT / "results/agent_feedback/efull_20261213_v1"
+    extra = json.loads((supplement / "summary.json").read_text())
+    if (not ace.get("complete_QA_supplement") or extra.get("status") != "verified"
+            or extra["questions"] != 2000 or extra["producer_reported_replay_rows"] != 4000
+            or extra["verified_run_sha256"]["complete.json"] != sha(supplement / "complete.json")
+            or extra["contrasts"]["C-E"]["delta_pp"] != 4.15):
+        raise ValueError("Full-QA supplemental review changed or missing")
+    for name, expected in ace["inputs_sha256"].items():
+        path = ROOT / name
+        if not path.is_file() or sha(path) != expected:
+            raise ValueError("Supplementary evidence changed: " + name)
+        files.add(path)
+    files.add(ace_manifest)
     body, separator, appendices = text.partition(r"\appendix")
     chapters = re.findall(r"\\chapter\{([^}]+)\}", body)
     appendix_chapters = re.findall(r"\\chapter\{([^}]+)\}", appendices) if separator else []

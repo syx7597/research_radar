@@ -1,0 +1,67 @@
+{
+  "version": "ACE_20261212_v1",
+  "backend": "Qwen2.5-3B-Instruct / LoRA / KoPL",
+  "source": "KQA Pro train only",
+  "freeze_stage": "before new pool selection, model outcomes unknown",
+  "candidate_size": 2000,
+  "exclude": "official validation exact duplicates and 12900 earlier components",
+  "seed": 20261212,
+  "intervention": "E replaces each accepted first divergence by replay of last shared action. Four rejected retained.",
+  "paired_control": "C and E have equal target sequences after masking. Input lengths may differ.",
+  "E_sha256": "b26964bbba361c41813f267fa544968e42a507b821c90870c543bdfb4eeae2e2",
+  "arms": [
+    "A_20261003",
+    "A_20261004",
+    "C_20261003",
+    "C_20261004",
+    "E_20261003",
+    "E_20261004"
+  ],
+  "shared_initial": "rebuild_20261130_v2/I",
+  "collection": "reconstructed I only, batch 8, ordered halves of 1000",
+  "eligibility": "original same_state_cohort v1",
+  "include": "first min(eligible,300) pairs in frozen order, both N and D; all exclusions logged",
+  "empty_policy": "report nonestimable, no additional draw",
+  "answer_metric": "official whether_equal; non-submission counts as wrong",
+  "primary": "D accuracy C minus E, percentage points; both seed differences averaged within each question",
+  "secondary": [
+    "N C-E",
+    "D-N interaction",
+    "C-A and E-A by state",
+    "correct paths using prefix without extra handle",
+    "completion",
+    "invalid calls",
+    "prefill and generation tokens",
+    "seed-wise wins and losses"
+  ],
+  "inference": {
+    "resume_batch": 1,
+    "total_turns": 24,
+    "remaining_turns": "23 - successful prefix length",
+    "new_tokens": 2048,
+    "per_turn": 192,
+    "context": 8192,
+    "greedy": true
+  },
+  "bootstrap": {
+    "seed": 20261212,
+    "replicates": 5000,
+    "unit": "question with both seeds and conditions",
+    "interval": "percentile 95%"
+  },
+  "decision": "lower bound > 0 and both seeds positive: evidence for C over E; upper bound < 0 and both negative: evidence for E; otherwise inconclusive; no equivalence claim",
+  "accounting": {
+    "project_hours": 72,
+    "round_hours": 18,
+    "training_seeds": [
+      20261003,
+      20261004
+    ]
+  },
+  "stopping": "no outcome-based changes or added seeds; no scoring partial runs; no use of new results to select arms",
+  "limitations": [
+    "conditional on reconstructed I failure and eligibility",
+    "one model and one benchmark",
+    "repetition is a particular redundant action, not all synthetic perturbations"
+  ]
+}

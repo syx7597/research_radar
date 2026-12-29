@@ -120,3 +120,10 @@ kg_v3/retrieval_index/
 *.safetensors
 *.pt
 *.pth
+
+# Local ACE build products. Frozen sources and the release copy are versioned.
+/thesis/current/build_ace_20261212/
+/thesis/current/build_ace_20261213/
+
+# Local mainline revision render; the release PDF is versioned.
+/thesis/current/build_mainline_20261229/

@@ -1,0 +1,86 @@
+{
+  "status": "verified",
+  "review": "additional_mismatch_inventory_only",
+  "worker_count": 1,
+  "script_sha256": "29a2b55e561dcb9c78dbcb0fecbe887e8a7db6739a5f7fa301d531eade62fcb5",
+  "primary_summary_sha256": "82e5eea6d48477568204a47a999c82e78528ced6de8de76acf360552614bb1fd",
+  "states_sha256": "338c173b4ca8d07668ce1d23e614a331ebf37a3e1c6c4739ff0160ea316cfa1b",
+  "local_replay": {
+    "E_20261003": {
+      "first_different_events": {
+        "b49bb9eb834dc82ac7": {
+          "zero_based_event_index": 3,
+          "tool": "step",
+          "operation": "What",
+          "original_success": true,
+          "local_success": true,
+          "changed_observation_fields": [
+            "value"
+          ]
+        }
+      },
+      "detail_only_question_types": {
+        "UnboundLocalError": 18
+      },
+      "all_offsets_checked": [
+        0,
+        2,
+        4,
+        8
+      ]
+    },
+    "E_20261004": {
+      "first_different_events": {
+        "39539fd6518de13086": {
+          "zero_based_event_index": 5,
+          "tool": "step",
+          "operation": "SelectBetween",
+          "original_success": false,
+          "local_success": true,
+          "changed_observation_fields": [
+            "detail",
+            "error",
+            "handle",
+            "ok",
+            "type",
+            "value"
+          ]
+        },
+        "8f5817326828fe5bac": {
+          "zero_based_event_index": 4,
+          "tool": "step",
+          "operation": "Relate",
+          "original_success": true,
+          "local_success": true,
+          "changed_observation_fields": [
+            "attributes",
+            "count",
+            "relations",
+            "sample"
+          ]
+        },
+        "b49bb9eb834dc82ac7": {
+          "zero_based_event_index": 3,
+          "tool": "step",
+          "operation": "What",
+          "original_success": true,
+          "local_success": true,
+          "changed_observation_fields": [
+            "value"
+          ]
+        }
+      },
+      "detail_only_question_types": {
+        "UnboundLocalError": 14
+      },
+      "all_offsets_checked": [
+        0,
+        2,
+        4,
+        8
+      ]
+    }
+  },
+  "server_replay_rows": 4000,
+  "runtime_difference_cause": "not inferred; input files unchanged; no reclassification or score changes"
+}

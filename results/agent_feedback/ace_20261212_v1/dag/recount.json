@@ -1,0 +1,34 @@
+{
+  "status": "verified",
+  "method": "nested_tuples_and_distinct_expression_set_difference",
+  "states_sha256": "1a2d3cd3169acc0e01c32a8877d3fe4738cfb3f2c8bd911f5e54208ea6524105",
+  "checked_rows_including_detail": {
+    "rebuild_pool": 1705,
+    "original_dev": 383,
+    "historical_anchors": 418
+  },
+  "strict_rows": {
+    "rebuild_pool": 1677,
+    "original_dev": 375,
+    "historical_anchors": 414
+  },
+  "posthoc_t4_no_repeated_reference_nodes": {
+    "rebuild_pool": {
+      "no_repeated_reference_expr": 354,
+      "restart": 2359,
+      "prefix": 1974,
+      "ordered": 1899,
+      "dag": 1681,
+      "shorter_than_ordered": 123
+    },
+    "original_dev": {
+      "no_repeated_reference_expr": 78,
+      "restart": 519,
+      "prefix": 450,
+      "ordered": 429,
+      "dag": 369,
+      "shorter_than_ordered": 31
+    },
+    "historical_anchors": {}
+  }
+}

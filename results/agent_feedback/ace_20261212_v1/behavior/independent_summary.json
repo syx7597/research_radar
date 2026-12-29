@@ -1,0 +1,367 @@
+{
+  "reviewer": "AI, independent implementation, no human annotation",
+  "design": "retrospective; question-paired bootstrap; percentile, 5000 draws, seed 20261212 for exploratory results; exact empirical quantiles via convolution",
+  "files_SHA256_checked_public": 9,
+  "training": {
+    "insert_accepted": 414,
+    "insert_rejected": 4
+  },
+  "pairs": 357,
+  "accepted": 347,
+  "scores_recomputed_and_matched": 2856,
+  "models": {
+    "A1": {
+      "clean": {
+        "ok": 110,
+        "finish": 236,
+        "exact": 82,
+        "replay_shape": 82
+      },
+      "divergent": {
+        "ok": 14,
+        "finish": 189,
+        "exact": 0,
+        "replay_shape": 0
+      },
+      "accepted_divergent": {
+        "prefix": {
+          "submitted": 0,
+          "right": 0,
+          "right_and_same_expr": 0
+        },
+        "both": {
+          "submitted": 175,
+          "right": 10,
+          "right_and_same_expr": 0
+        },
+        "extra": {
+          "submitted": 0,
+          "right": 0,
+          "right_and_same_expr": 0
+        },
+        "neither": {
+          "submitted": 13,
+          "right": 4,
+          "right_and_same_expr": 1
+        }
+      },
+      "prefix_not_only_FindAll": {
+        "eligible": 289,
+        "right_reuse": 0,
+        "right_reuse_and_same_expr": 0
+      }
+    },
+    "C1": {
+      "clean": {
+        "ok": 173,
+        "finish": 307,
+        "exact": 75,
+        "replay_shape": 75
+      },
+      "divergent": {
+        "ok": 142,
+        "finish": 294,
+        "exact": 83,
+        "replay_shape": 83
+      },
+      "accepted_divergent": {
+        "prefix": {
+          "submitted": 188,
+          "right": 122,
+          "right_and_same_expr": 92
+        },
+        "both": {
+          "submitted": 89,
+          "right": 11,
+          "right_and_same_expr": 0
+        },
+        "extra": {
+          "submitted": 1,
+          "right": 0,
+          "right_and_same_expr": 0
+        },
+        "neither": {
+          "submitted": 12,
+          "right": 6,
+          "right_and_same_expr": 2
+        }
+      },
+      "prefix_not_only_FindAll": {
+        "eligible": 289,
+        "right_reuse": 100,
+        "right_reuse_and_same_expr": 74
+      }
+    },
+    "A2": {
+      "clean": {
+        "ok": 125,
+        "finish": 232,
+        "exact": 100,
+        "replay_shape": 100
+      },
+      "divergent": {
+        "ok": 15,
+        "finish": 167,
+        "exact": 0,
+        "replay_shape": 0
+      },
+      "accepted_divergent": {
+        "prefix": {
+          "submitted": 5,
+          "right": 1,
+          "right_and_same_expr": 1
+        },
+        "both": {
+          "submitted": 150,
+          "right": 8,
+          "right_and_same_expr": 0
+        },
+        "extra": {
+          "submitted": 0,
+          "right": 0,
+          "right_and_same_expr": 0
+        },
+        "neither": {
+          "submitted": 11,
+          "right": 6,
+          "right_and_same_expr": 4
+        }
+      },
+      "prefix_not_only_FindAll": {
+        "eligible": 289,
+        "right_reuse": 1,
+        "right_reuse_and_same_expr": 1
+      }
+    },
+    "C2": {
+      "clean": {
+        "ok": 168,
+        "finish": 312,
+        "exact": 69,
+        "replay_shape": 69
+      },
+      "divergent": {
+        "ok": 140,
+        "finish": 293,
+        "exact": 80,
+        "replay_shape": 80
+      },
+      "accepted_divergent": {
+        "prefix": {
+          "submitted": 168,
+          "right": 113,
+          "right_and_same_expr": 88
+        },
+        "both": {
+          "submitted": 93,
+          "right": 16,
+          "right_and_same_expr": 0
+        },
+        "extra": {
+          "submitted": 4,
+          "right": 1,
+          "right_and_same_expr": 0
+        },
+        "neither": {
+          "submitted": 23,
+          "right": 8,
+          "right_and_same_expr": 0
+        }
+      },
+      "prefix_not_only_FindAll": {
+        "eligible": 289,
+        "right_reuse": 94,
+        "right_reuse_and_same_expr": 74
+      }
+    }
+  },
+  "contrasts": {
+    "reuse_divergent": {
+      "n": 347,
+      "delta_pp": 33.718,
+      "seeded_95_pp": [
+        29.251,
+        38.184
+      ],
+      "exact_empirical_bootstrap_95_pp": [
+        29.251,
+        38.329
+      ],
+      "A_any": 1,
+      "A_both": 0,
+      "C_any": 145,
+      "C_both": 90
+    },
+    "strict_divergent": {
+      "n": 347,
+      "delta_pp": 25.793,
+      "seeded_95_pp": [
+        21.61,
+        30.259
+      ],
+      "exact_empirical_bootstrap_95_pp": [
+        21.614,
+        30.115
+      ],
+      "A_any": 1,
+      "A_both": 0,
+      "C_any": 108,
+      "C_both": 72
+    },
+    "replay_shape_divergent": {
+      "n": 357,
+      "delta_pp": 22.829,
+      "seeded_95_pp": [
+        18.908,
+        26.891
+      ],
+      "exact_empirical_bootstrap_95_pp": [
+        18.908,
+        26.891
+      ],
+      "A_any": 0,
+      "A_both": 0,
+      "C_any": 100,
+      "C_both": 63
+    },
+    "replay_shape_clean": {
+      "n": 357,
+      "delta_pp": -5.322,
+      "seeded_95_pp": [
+        -8.687,
+        -1.961
+      ],
+      "exact_empirical_bootstrap_95_pp": [
+        -8.683,
+        -1.961
+      ],
+      "A_any": 114,
+      "A_both": 68,
+      "C_any": 105,
+      "C_both": 39
+    },
+    "ok_divergent": {
+      "n": 357,
+      "delta_pp": 35.434,
+      "exact_empirical_bootstrap_95_pp": [
+        30.812,
+        40.196
+      ]
+    },
+    "ok_clean": {
+      "n": 357,
+      "delta_pp": 14.846,
+      "exact_empirical_bootstrap_95_pp": [
+        10.644,
+        19.188
+      ]
+    },
+    "interaction_both": {
+      "n": 357,
+      "delta_pp": 20.588,
+      "exact_empirical_bootstrap_95_pp": [
+        15.826,
+        25.35
+      ]
+    }
+  },
+  "reviewed_examples": {
+    "order": [
+      "A1",
+      "C1",
+      "A2",
+      "C2"
+    ],
+    "divergent": {
+      "train:10398": [
+        "wrong/both/different",
+        "correct/exact",
+        "wrong/both/different",
+        "correct/exact"
+      ],
+      "train:1535": [
+        "wrong/both/different",
+        "correct/exact",
+        "wrong/both/different",
+        "correct/exact"
+      ],
+      "train:15500": [
+        "wrong/both/different",
+        "correct/prefix/same",
+        "wrong/both/different",
+        "wrong/prefix/different"
+      ],
+      "train:79581": [
+        "wrong/both/different",
+        "correct/exact",
+        "wrong/both/different",
+        "correct/prefix/same"
+      ],
+      "train:12632": [
+        "wrong/both/different",
+        "correct/neither/same",
+        "unfinished",
+        "correct/neither/different"
+      ],
+      "train:21116": [
+        "unfinished",
+        "wrong/prefix/different",
+        "unfinished",
+        "wrong/prefix/different"
+      ],
+      "train:61094": [
+        "wrong/both/different",
+        "correct/prefix/different",
+        "unfinished",
+        "correct/prefix/different"
+      ],
+      "train:68646": [
+        "unfinished",
+        "correct/both/different",
+        "unfinished",
+        "wrong/both/different"
+      ],
+      "train:13121": [
+        "unfinished",
+        "correct/prefix/different",
+        "unfinished",
+        "correct/prefix/different"
+      ]
+    }
+  },
+  "source_review_metadata_only": {
+    "old24": {
+      "rows": 24,
+      "hash_matches_manifest": true,
+      "review_columns": 14,
+      "rows_with_any_review_entry": 0
+    },
+    "basic24": {
+      "rows": 24,
+      "hash_matches_manifest": true,
+      "review_columns": 8,
+      "rows_with_any_review_entry": 0
+    },
+    "composition12": {
+      "rows": 12,
+      "hash_matches_manifest": true,
+      "review_columns": 8,
+      "rows_with_any_review_entry": 0
+    },
+    "mechanism21": {
+      "rows": 21,
+      "hash_matches_manifest": true,
+      "review_columns": 9,
+      "rows_with_any_review_entry": 0
+    },
+    "archived_ai_answers_hash_match": {
+      "older": true,
+      "final": true
+    },
+    "mechanism_parent_intersection": {
+      "old24": 5,
+      "basic24": 0,
+      "composition12": 0
+    }
+  }
+}
