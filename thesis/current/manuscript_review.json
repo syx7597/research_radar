@@ -1,69 +1,61 @@
 {
   "date": "2026-12-29",
-  "status": "AI_reviewed_research_draft",
-  "pages": 79,
+  "status": "AI_reviewed_results_draft",
+  "pages": 87,
   "chapters": 6,
   "appendix_count": 1,
-  "cited_works": 34,
+  "cited_works": 36,
   "pdf": {
-    "path": "thesis/revisions/20261229/毕业论文_两项方法主线审阅稿.pdf",
-    "sha256": "7b87344500bb48820b060b377a8005c5d290e38b510db38f5f86ea5c9ef47f18"
+    "path": "thesis/revisions/20261229_results/毕业论文_恢复监督与分支复用成果稿.pdf",
+    "sha256": "15e0ec14535335d0bb0962b1e24312d3246b42581cac127c0012a6f42fa5f431"
   },
-  "prior_pdf_sha256": "5de86199f3c42e2b6d80f70a233f7fd98dad6e3eeb911998e2497f6a52020da6",
-  "source_files_verified": 135,
+  "one_page_results_sha256": "55b5e6826dc67cae2bbb461745d03edde93bbf578207e63d773b3a2aac70c3ab",
+  "prior_pdf_sha256": "7b87344500bb48820b060b377a8005c5d290e38b510db38f5f86ea5c9ef47f18",
+  "source_files_verified": 145,
   "prior_14_tables_csv_unchanged": true,
   "overfull_boxes": 0,
   "missing_glyphs_or_unresolved_references": 0,
-  "all_pages_text_extracted": true,
-  "visually_inspected_final_pages": [
-    1,
+  "all_pages_extracted_and_rendered": true,
+  "layout_review": "Poppler all-page contact sheets and selected full-page images, pdfplumber text checks",
+  "detail_pages": [
+    2,
     3,
-    4,
-    13
+    54,
+    57,
+    72,
+    73
   ],
-  "visually_reviewed_identical_render_pages": [
-    {
-      "previous_page": 2,
-      "final_page": 2,
-      "pixel_file_identical": true
-    },
-    {
-      "previous_page": 13,
-      "final_page": 12,
-      "pixel_file_identical": true
-    },
-    {
-      "previous_page": 15,
-      "final_page": 14,
-      "pixel_file_identical": true
-    },
-    {
-      "previous_page": 16,
-      "final_page": 15,
-      "pixel_file_identical": true
-    },
-    {
-      "previous_page": 65,
-      "final_page": 64,
-      "pixel_file_identical": true
-    },
-    {
-      "previous_page": 66,
-      "final_page": 65,
-      "pixel_file_identical": true
-    }
+  "posthoc_analyses": [
+    "Ordered answer expression and answer match",
+    "Paired dependency use on 272 questions",
+    "LCS on the original 371 states"
   ],
-  "review_scope": "Two method contributions aligned in abstract, introduction, route diagram, experiment matrix and conclusion; unchanged results verified against frozen evidence.",
-  "editor": "AI /root/same_state_thesis_writeup",
-  "integration_reviewer": "AI /root",
-  "primary_comparison": "C-E, matched divergent histories",
-  "conditional_count_note": "280 questions in the new conditional evaluation; 357 in the earlier cohort; 2000 in full QA; 371 in primary offline construction.",
-  "neural_training_on_DAG_targets": false,
-  "new_model_runs": 0,
-  "reviewers_human_added": 0,
-  "remaining": [
-    "Human source verification",
-    "Advisor feedback on contributions and application scope",
-    "Institutional submission format and defense materials"
-  ]
+  "new_neural_experiments": 0,
+  "human_reviews_added": 0,
+  "review_packet": {
+    "reviewer_zip_sha256": "65bcc3fa79bb429af1d572d00230aab49d194b7197438efd3109b2397351d9aa",
+    "questions": [
+      9,
+      24
+    ],
+    "files": 14,
+    "source_files": 11,
+    "overlap": 1,
+    "human_reviews_added": 0
+  },
+  "school_format": {
+    "origin": "https://yjsy.ecnu.edu.cn/6e/bf/c42090a683711/page.htm",
+    "version": "2026-09",
+    "requirements_sha256": "ed89ac9856ad37017d057a8dd8fb303d94473a9da5a9327aafcefd0a3438eab0",
+    "layout": "A4, professional master running head, two-sided page numbers, 12 pt body, 25 pt baseline, section-level TOC, numeric GB/T 7714 bibliography, appendices after references",
+    "personal_front_matter_attached": false,
+    "signatures_supplied": false
+  },
+  "pending": [
+    "Human source checks and resolution of disagreements",
+    "Supervisor review",
+    "Individual cover and required signed material, including accurate AI use declaration",
+    "Acknowledgements and final departmental review"
+  ],
+  "all_final_pages_pixel_identical_to_reviewed_render": true
 }

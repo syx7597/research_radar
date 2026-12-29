@@ -37,4 +37,4 @@
 - [v4独立AI复核](review_20261121/independent_scope_review.json)
 - [v3意见取舍](../../docs/PROPOSAL_REVIEW_DECISIONS_20261113.md)
 
-当前毕业论文为[79页两项方法主线审阅稿](../revisions/20261229/毕业论文_两项方法主线审阅稿.pdf)，采用六章正文与应用材料附录。开题v8与该稿保持同一题目、方法主线和实验口径，历史版本继续保留。
+开题v8对应[79页主线审阅稿](../revisions/20261229/毕业论文_两项方法主线审阅稿.pdf)。后续[87页成果稿](../revisions/20261229_results/README.md)保留相同题目和方法，增加两项事后对照。

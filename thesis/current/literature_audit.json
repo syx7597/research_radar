@@ -1,7 +1,7 @@
 {
   "schema": "thesis_literature_audit_v1",
-  "audit_date": "2026-12-12",
-  "reviewer": "AI; previous reviews retained",
+  "audit_date": "2026-12-29",
+  "reviewer": "AI literature and manuscript review",
   "status": "bibliographic_metadata_and_selected_claims_checked",
   "human_review_completed": false,
   "scope": [
@@ -10,11 +10,12 @@
     "This is a bibliography and selected-claims audit, not a new equipment-fact review, independent human acceptance, systematic literature survey or experimental replication.",
     "Four additional official manufacturer archives checked on 2026-11-07; the earlier 26 entries retain their original review dates and scopes.",
     "Writing guidance is recorded separately in writing_sources_20261121.json and is not added to the academic related-work bibliography.",
-    "Three added methods. Bibliography and relevant abstracts or selected method sections checked. Earlier manufacturer checks retained."
+    "Three added methods. Bibliography and relevant abstracts or selected method sections checked. Earlier manufacturer checks retained.",
+    "2026-12-29. Checked the computation-reuse paragraph against Briggs et al., Roy et al. and Hirschberg. The LCS baseline uses ordinary dynamic programming and typed matches. No claim that it implements the paper’s linear-space algorithm."
   ],
   "files_sha256": {
-    "thesis/current/02_background_related_work.tex": "08b0e3ad13b5ae5b2136da06a5ea55f8c147b4f82f19fe83ef18664d1700f8d3",
-    "thesis/current/references.bib": "c86f275b11ec3324f843c65345ac69ee8deca06a2b3521874d609da13784fe67"
+    "thesis/current/02_background_related_work.tex": "0e605cb0d2b2fff79535d3687811d197b662e944a5541f8772800280bb228ec6",
+    "thesis/current/references.bib": "dd65348d0710ccbd5f5099b82ce9bd01437e42e187e04c8117253e5d05a4f077"
   },
   "local_metadata_inputs_sha256": {
     "artifacts/thesis_direction_review/radar_sources_v1/source_index.json": "87eb223a6b84374261728254d96e658e761586b3987166c3846eb7bb6fcf66ce",
@@ -469,6 +470,50 @@
         "Value numbering as background for eliminating redundant expressions."
       ],
       "limitations": "Not replicated. No cross-paper score comparison.",
+      "cross_paper_score_comparison_used": false
+    },
+    {
+      "citekey": "roy2000multiquery",
+      "title": "Efficient and Extensible Algorithms for Multi Query Optimization",
+      "authors_bibtex": "Roy, Prasan and Seshadri, S. and Sudarshan, S. and Bhobe, Siddhesh",
+      "year": 2000,
+      "venue_or_institution": "ACM SIGMOD 2000, pages 249–260",
+      "version_note": "Published paper",
+      "primary_urls": [
+        "https://www.cse.iitb.ac.in/~sudarsha/Pubs-dir/mqo-sigmod00.pdf",
+        "https://sigmod.org/publications/discs/2001/out/a_prasan_roy.htm"
+      ],
+      "verification_mode": "primary source and bibliographic record",
+      "accessed_date": "2026-12-29",
+      "accessed_scope": "Problem definition, abstract, relevant method description and publication metadata",
+      "claims_used_in_chapter": [
+        "Common subexpressions can be shared within and across queries. The proposed strategies account for evaluation costs."
+      ],
+      "limitations": [
+        "Background only, no cross-study comparison."
+      ],
+      "cross_paper_score_comparison_used": false
+    },
+    {
+      "citekey": "hirschberg1975lcs",
+      "title": "A Linear Space Algorithm for Computing Maximal Common Subsequences",
+      "authors_bibtex": "Hirschberg, D. S.",
+      "year": 1975,
+      "venue_or_institution": "Communications of the ACM 18(6), 341–343",
+      "version_note": "Published paper",
+      "primary_urls": [
+        "https://ics.uci.edu/~dhirschb/pubs/p341-hirschberg.pdf",
+        "https://ics.uci.edu/~dhirschb/pub.html"
+      ],
+      "verification_mode": "primary source and bibliographic record",
+      "accessed_date": "2026-12-29",
+      "accessed_scope": "Problem definition, abstract, relevant method description and publication metadata",
+      "claims_used_in_chapter": [
+        "The longest common subsequence preserves relative order and allows gaps. The audited implementation maximizes one-to-one compatible matches."
+      ],
+      "limitations": [
+        "Background only, no cross-study comparison."
+      ],
       "cross_paper_score_comparison_used": false
     }
   ],
@@ -1055,21 +1100,24 @@
     }
   ],
   "validation": {
-    "bib_entries": 34,
+    "bib_entries": 36,
     "chapter_citekeys_resolve": true,
-    "chapter_chinese_character_count": 3624,
-    "chapter_section_count": 7,
+    "chapter_chinese_character_count": 3687,
+    "chapter_section_count": 8,
     "chapter_citekeys": [
+      "briggs1997value",
       "cao2022kqapro",
       "chen2025step",
       "gao2023alce",
       "guo2023parse",
+      "hirschberg1975lcs",
       "hu2022lora",
       "lauffer2025oec",
       "lewis2020rag",
       "madaan2023selfrefine",
       "qwen2024qwen25",
       "ross2011dagger",
+      "roy2000multiquery",
       "shao2024deepseekmath",
       "shinn2023reflexion",
       "xie2026reterm",
@@ -1084,8 +1132,8 @@
     "compilation_scope_note": "Static bibliography and chapter checks only; the parent agent owns main-document integration and compilation.",
     "archive_hash_check_scope": "Manufacturer archive checks are inherited from their recorded prior verification dates; this editorial revision did not repeat them."
   },
-  "previous_audit_sha256": "3c55dcf128a281e3fc67e12679f1ec625268892c4c04e431ed4b580218ba2835",
-  "revision_note": "Added GraphWalker, Parse-Execute-Refine and Value Numbering for method positioning. No source fact review implied.",
+  "previous_audit_sha256": "daab7112ad350cb0c2066ddc1918eb83ac19041f6807977be5a2f9d3c3d67265",
+  "revision_note": "Added computation reuse and longest common subsequence background. Two new references with primary source checks. Prior entries keep their original review dates.",
   "manuscript_revision_20261022": {
     "previous_audit_sha256": "6a7e6d78868d5bada2d32e0bf527a2b4a5f5007a498856ba622e32989c00ae8e",
     "change": "Reorganized the background chapter around task definitions, execution states, recovery supervision and domain evidence; retained the same 13 method references.",
@@ -1102,5 +1150,7 @@
     "rewritten_chapter": "相关工作与任务定义",
     "forbidden_contrast_phrases_found": 0,
     "field_data_changed": false
-  }
+  },
+  "undated_records": "Explicit n.d. for six manufacturer sources with no publication year in the prior archive. No dates inferred from retrieval dates.",
+  "source_access_revision": "Transferred existing source URLs and recorded access dates into bibliography fields for numeric GB/T 7714 rendering."
 }

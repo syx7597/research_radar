@@ -1,0 +1,40 @@
+{
+  "status": "prepared_no_human_responses",
+  "selection": "Post-hoc census of all discordant original body correctness judgments, not a new independent test.",
+  "original_evaluation": {
+    "items_per_arm": 96,
+    "both_correct": 72,
+    "both_incorrect": 15,
+    "flat_correct_only": 1,
+    "bound_correct_only": 8,
+    "flat_correct": 73,
+    "bound_correct": 80,
+    "different": 9,
+    "net_change": 7,
+    "source_groups_in_discordant_subset": 6
+  },
+  "reference_review_overlap": {
+    "old24": 1,
+    "mechanism21": 2,
+    "both_packets_original_overlap": 5,
+    "union_in_discordant_items": 3,
+    "not_in_either": 6
+  },
+  "human_reviews_added": 0,
+  "source_files_checked": 6,
+  "checked_output_hashes": 18,
+  "posthoc_review_metric": "answer_text correctness only; original citations, labels, AI judgments, references and question identifiers are withheld. Style may still allow inference.",
+  "original_scoring_changed": false,
+  "inputs_sha256": {
+    "data/radar_sources_v2/semantic_review_v1/final_verdicts.json": "55b75cba300f198411c77770e1102dc9766bac708d7ba5271f43c78e508731bd",
+    "data/radar_sources_v2/semantic_review_v1/mapping_for_adjudicator_only.json": "cf7345d41a44a6c95a0a97c77dc73ebf6a8aaf6dfbc48348499500d74b3f54be",
+    "data/radar_sources_v2/semantic_review_v1/manifest.json": "ec4384710c87f3a9a88b08930586e6b50dc207bf3450fb57051629fe2e386296",
+    "results/radar_domain/coverage_v2/semantic_summary.json": "76974b0ed9771efab8e2d86e02e2246fd5c15c530ab93093a6fcd4f75595072f",
+    "results/radar_domain/coverage_v2/evaluation_policy.json": "367e197dcdf52ff9db82d52b922894fb89b9435e3181905c171818a0717ef1f5",
+    "data/radar_sources_v2/external_review_v2_20261104/questions.json": "1326331087c80da9228c71ad34466529fbe8ebb5b4b34ecd150be9a3d2d94cd4",
+    "data/radar_domain_mechanism_20261209/prepared_v1/references.jsonl": "e9423b8e0d0e706636a4a0c36a5476f9daaa9b714e867017fe3307fda5b9e930",
+    "data/radar_sources_v2/curation_v1/chunks.json": "21d09465b73b9f184a387d3cadb1f686f8bc47659406e48017c1350c6a7138d0"
+  },
+  "packet": "26b972937ddb76cb",
+  "review_html_sha256": "6742c67b788c0a1aba0054487b7c5c189f0e5c63e429e54bc4cdc385bb4ac26f"
+}

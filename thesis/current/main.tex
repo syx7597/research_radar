@@ -1,8 +1,23 @@
 % Run the build script from any working directory: python3 thesis/current/build_thesis.py
-% General review layout; replace with the institution's required template later.
-\documentclass[UTF8,a4paper,12pt,fontset=fandol]{ctexrep}
-\usepackage[margin=2.5cm]{geometry}
+% Manuscript layout. Personal cover, signed declarations and committee pages are supplied separately.
+\documentclass[UTF8,a4paper,12pt,twoside,openany,fontset=fandol]{ctexrep}
+\usepackage[top=2.54cm,bottom=2.54cm,left=3.1cm,right=3.1cm,headheight=14pt,headsep=16pt,footskip=27pt]{geometry}
+\setcounter{tocdepth}{1}
+\ctexset{
+  chapter={format=\centering\heiti\bfseries\zihao{3},beforeskip=16pt,afterskip=20pt},
+  section={format=\raggedright\heiti\bfseries\zihao{4},beforeskip=16pt,afterskip=9pt},
+  subsection={format=\raggedright\heiti\bfseries\zihao{-4},beforeskip=12pt,afterskip=6pt}
+}
+\makeatletter
+\newcommand{\ECNUhead}{\hfil{\songti\zihao{5}华东师范大学硕士专业学位论文}\hfil}
+\def\ps@ecnumaster{%
+  \def\@oddhead{\ECNUhead}\let\@evenhead\@oddhead
+  \def\@oddfoot{\hfil\small\thepage}\def\@evenfoot{\small\thepage\hfil}}
+\let\ps@plain\ps@ecnumaster
+\makeatother
 \usepackage{amsmath,amssymb,booktabs,graphicx,longtable,array}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
 \usepackage[hidelinks,unicode]{hyperref}
 \hypersetup{pdftitle={基于执行反馈的知识图谱问答方法研究},
   pdfsubject={恢复监督、多步可执行知识图谱问答与专业资料应用}}
@@ -23,6 +38,9 @@
 \clearpage
 \pagenumbering{Roman}
 \hypersetup{pageanchor=true}
+\pagestyle{ecnumaster}
+\fontsize{12bp}{25bp}\selectfont
+\setlength{\baselineskip}{25bp}
 \input{thesis/current/00_abstract.tex}
 \begingroup
 \small
@@ -35,17 +53,25 @@
 \endgroup
 \clearpage
 \pagenumbering{arabic}
+\fontsize{12bp}{25bp}\selectfont
+\setlength{\baselineskip}{25bp}
+\raggedbottom
 \input{thesis/current/01_introduction.tex}
 \input{thesis/current/02_background_related_work.tex}
 \input{thesis/current/04_execution_feedback_method.tex}
 \input{thesis/current/05_public_experiments.tex}
 \input{thesis/current/06_radar_application.tex}
 \input{thesis/current/07_conclusion.tex}
-\appendix
-\input{thesis/current/08_appendix_domain_materials.tex}
 \clearpage
 \phantomsection
 \addcontentsline{toc}{chapter}{参考文献}
-\bibliographystyle{plain}
+\begingroup
+\small\raggedright
+\setlength{\bibsep}{5pt plus 1pt}
+\bibliographystyle{gbt7714-numerical}
 \bibliography{thesis/current/references}
+\endgroup
+\clearpage
+\appendix
+\input{thesis/current/08_appendix_domain_materials.tex}
 \end{document}
