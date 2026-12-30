@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-30",
+  "method": "Two context-isolated AI agents, same model family. Independent original-answer records sealed before masked pair review. Lead semantic comparison performed after unblinding. No human observations.",
+  "prior_history": "Post hoc review of all nine discordant answer-body pairs plus the existing stratified 24-question sample. One identical question reused, counted separately by task.",
+  "packet": {
+    "files": 14,
+    "source_files": 11,
+    "questions": [
+      9,
+      24
+    ],
+    "overlap": 1,
+    "review9_packet": "26b972937ddb76cb",
+    "sources24_packet": "e4baa98a22f18bba",
+    "reviewer_zip_sha256": "65bcc3fa79bb429af1d572d00230aab49d194b7197438efd3109b2397351d9aa"
+  },
+  "human_reviews_added": 0,
+  "new_model_training_or_inference_runs": 0,
+  "observed": {
+    "answer_pairs": 9,
+    "masked_answers": 18,
+    "rating_agreement_including_uncertain": 18,
+    "by_review": {
+      "alpha": {
+        "bound_only": 7,
+        "flat_only": 1,
+        "tie": 0,
+        "unresolved": 1,
+        "net_min": 6,
+        "net_max": 7,
+        "confirm": 17,
+        "opposite": 0,
+        "uncertain": 1
+      },
+      "beta": {
+        "bound_only": 7,
+        "flat_only": 1,
+        "tie": 0,
+        "unresolved": 1,
+        "net_min": 6,
+        "net_max": 7,
+        "confirm": 17,
+        "opposite": 0,
+        "uncertain": 1
+      }
+    },
+    "both": {
+      "bound_only": 7,
+      "flat_only": 1,
+      "tie": 0,
+      "unresolved": 1,
+      "net_min": 6,
+      "net_max": 7,
+      "confirm": 17,
+      "opposite": 0,
+      "uncertain": 1
+    }
+  },
+  "fixed_sample": {
+    "questions": 24,
+    "source_groups": 8,
+    "reference_match": {
+      "alpha": {
+        "match": 24
+      },
+      "beta": {
+        "match": 24
+      }
+    },
+    "both_match": 24,
+    "basis": {
+      "direct": 23,
+      "ordered": 1
+    },
+    "question_overlap": 1,
+    "overlap_first_answer_reused": true,
+    "unique_questions_combined": 32
+  },
+  "field_origin": {
+    "record_present_in_both_views": true,
+    "identical_record": true,
+    "attribute": "required_diameter",
+    "reading": "radome size explicitly stated, measurement axis not explicit in cited footnote",
+    "similar_records_to_check": 3,
+    "changed_source_data": false
+  },
+  "scenarios": {
+    "retain_original": {
+      "body": {
+        "questions": 96,
+        "raw": 60,
+        "flat": 73,
+        "bound": 80,
+        "both": 72,
+        "neither": 15,
+        "bound_only": 8,
+        "flat_only": 1,
+        "net": 7,
+        "omit_one_source_net": [
+          5,
+          7
+        ]
+      },
+      "joint": {
+        "questions": 96,
+        "raw": 56,
+        "flat": 17,
+        "bound": 52,
+        "both": 15,
+        "neither": 42,
+        "bound_only": 37,
+        "flat_only": 2,
+        "net": 35,
+        "omit_one_source_net": [
+          28,
+          33
+        ]
+      },
+      "resolved": {
+        "questions": 96,
+        "raw": 56,
+        "flat": 55,
+        "bound": 68,
+        "both": 47,
+        "neither": 20,
+        "bound_only": 21,
+        "flat_only": 8,
+        "net": 13,
+        "omit_one_source_net": [
+          9,
+          13
+        ]
+      }
+    },
+    "withhold_uncertain_credit": {
+      "body": {
+        "questions": 96,
+        "raw": 60,
+        "flat": 73,
+        "bound": 79,
+        "both": 72,
+        "neither": 16,
+        "bound_only": 7,
+        "flat_only": 1,
+        "net": 6,
+        "omit_one_source_net": [
+          4,
+          6
+        ]
+      },
+      "joint": {
+        "questions": 96,
+        "raw": 56,
+        "flat": 17,
+        "bound": 51,
+        "both": 15,
+        "neither": 43,
+        "bound_only": 36,
+        "flat_only": 2,
+        "net": 34,
+        "omit_one_source_net": [
+          27,
+          32
+        ]
+      },
+      "resolved": {
+        "questions": 96,
+        "raw": 56,
+        "flat": 55,
+        "bound": 67,
+        "both": 47,
+        "neither": 21,
+        "bound_only": 20,
+        "flat_only": 8,
+        "net": 12,
+        "omit_one_source_net": [
+          8,
+          13
+        ]
+      }
+    },
+    "also_accept_limit_without_strict_sign": {
+      "body": {
+        "questions": 96,
+        "raw": 60,
+        "flat": 74,
+        "bound": 79,
+        "both": 73,
+        "neither": 16,
+        "bound_only": 6,
+        "flat_only": 1,
+        "net": 5,
+        "omit_one_source_net": [
+          3,
+          5
+        ]
+      }
+    }
+  },
+  "other_87_answers_held_fixed": {
+    "questions": 87,
+    "raw": 59,
+    "flat": 72,
+    "bound": 72,
+    "both": 72,
+    "neither": 15,
+    "bound_only": 0,
+    "flat_only": 0,
+    "net": 0
+  },
+  "limits": "Sensitivity scenarios keep all other original judgments fixed. Joint scores are arithmetic consequences of retaining or withholding answer credit. The new reviewers did not rate supplied evidence or citations. No new 96-item accuracy estimate, external transfer claim or independent human judgment.",
+  "input_sha256": {
+    "data/radar_human_review_20261229/researcher/manifest.json": "2f090f50b1c4c35c05c3d8b660528a2c409ea5ff79a44254ce63aec1504aad9c",
+    "data/radar_human_review_20261229/radar_review.zip": "65bcc3fa79bb429af1d572d00230aab49d194b7197438efd3109b2397351d9aa",
+    "data/radar_human_review_20261229/radar_review/index.html": "f9b0cd5fed8ae0605a9b3bc8336e7e4b08f6d498b5d8aab618fba7c61871fd6e",
+    "data/radar_human_review_20261229/radar_review/review9.html": "6742c67b788c0a1aba0054487b7c5c189f0e5c63e429e54bc4cdc385bb4ac26f",
+    "data/radar_human_review_20261229/radar_review/sources/eec_ranger_x_band.pdf": "d8598b0e5d21678c7ddfd1321aae32d54599da9b9d6e2b7d2a8b83ee8a7f4036",
+    "data/radar_human_review_20261229/radar_review/sources/furuno_nxt_usa_manual.pdf": "7cce6c83593d74f9b9eba4f0a7d8c470d0d13392c99db265c2c5bba5602ddf04",
+    "data/radar_human_review_20261229/radar_review/sources/gamic_gmwr_25_ws.pdf": "38d4e2d64af204571043369ab39f8953cd94f386ef0a3982132347884f985612",
+    "data/radar_human_review_20261229/radar_review/sources/garmin_fantom_manual.pdf": "5e7ec7a3d369239e749ae44616704ad2693589e0e82d0344f611b989cef04e36",
+    "data/radar_human_review_20261229/radar_review/sources/jrc_5200_catalog.pdf": "f41aee676a1be8fdf5cd0da9152e6b241f903ffa412fdbf26c9b8d1e32428a61",
+    "data/radar_human_review_20261229/radar_review/sources/metek_mrr2_20230929.pdf": "7f12ce8baf7e9e7e5afebd0337ff1a9fe39cc2337981cddef5e866fb61d5e0e6",
+    "data/radar_human_review_20261229/radar_review/sources/metek_mrr_pro_20240705.pdf": "bc4eba55be07839370c738e5ec1682d9e1a81a4684a25ffb7c8f26206e499ab3",
+    "data/radar_human_review_20261229/radar_review/sources/raymarine_spec_power_pro.section.html": "0d07cc72ee62443bddd3bb759bbdb0ce501fd8ab8e2313248af91e1871f581ed",
+    "data/radar_human_review_20261229/radar_review/sources/raymarine_spec_range.html": "cb7b27bb3454d580b59f64841356045ad4b64e2d1d1e98c4adc195041aed7da5",
+    "data/radar_human_review_20261229/radar_review/sources/raymarine_spec_receiver.section.html": "760c016382b467d4388f17bc41f66719bad7b8e96889e847db55b0256b09701b",
+    "data/radar_human_review_20261229/radar_review/sources/vaisala_wrs300_b212854en_e.pdf": "b68b68dc1335799b32bfb4ec2620d0f832c73a51fa369751cc461a609e4b48ca",
+    "data/radar_human_review_20261229/radar_review/sources24.html": "5c081a2240c981149f0d49d405f1e393a9083ed3c8a356ae447dc62764959948",
+    "results/radar_domain/cross_review_20261230/protocol.md": "4a8cff267d69027d86d7f180b23a630779927102c399b1f8951ebf36a8169219",
+    "data/radar_cross_20261230/alpha/seal.json": "9b96c55b71b9b92ee386c9e87c1097810863b54f798b94b0ceb0966036cf8dd2",
+    "data/radar_cross_20261230/alpha/own9.sha256": "987064872ffe3b67567c9e018c66af0680fcd7fa261d3a9f5a251163cc0d508a",
+    "data/radar_cross_20261230/alpha/own9.json": "ff692e4ee46ac05c7abdde2a9fcdcdf9b7f2bfd975eee49067942c06ac2d748c",
+    "data/radar_cross_20261230/alpha/ratings9.json": "59856ea0c5b4c3c8793c2b0e01bc24b9d89d81f502a7d0f7c293fc7edf013447",
+    "data/radar_cross_20261230/alpha/answers24.json": "b664977b695fe539123de2ee6b346e0ac4d9df08081ee9e5e4713d1e23fdf11e",
+    "data/radar_cross_20261230/beta/seal.json": "04ad68078329c9198229264d59404a4b05b36c2f16766ad6755d34d3013ee2cc",
+    "data/radar_cross_20261230/beta/own9.sha256": "f03375bee342aad9641f5a94331063ff6a2dcd547cf1f164945b656eefca04b0",
+    "data/radar_cross_20261230/beta/own9.json": "843475c33015fad973c0e76130457f9e59d5b9b8f2e522aa399d92ce6b7f000e",
+    "data/radar_cross_20261230/beta/ratings9.json": "a33ff113eae47bcae62d5f2cf1ed91c69faed153e36600a48b083fa277c60c87",
+    "data/radar_cross_20261230/beta/answers24.json": "8406ab78823a255e901e874508421d8758076b9486800c5aaf3d6e2144e6bdec",
+    "data/radar_human_review_20261229/researcher/private_unblind.json": "0fd70023a4f8f8e78886bb7381988bd38c88563fb3fff60adedc2293855dc0c4",
+    "data/radar_human_review_20261229/researcher/references_after_review.json": "6fcd25ca889cc1d4cc03b1b8cde48b0d4c6db65e848811c4453fd622dca1fd60",
+    "data/radar_cross_20261230/semantic_comparison24.json": "d9c5d8dfba6612035a120a0167a7b87fca0fd7894974fa35b9ae42bb17f3e701",
+    "results/radar_domain/coverage_v2/semantic_summary.json": "76974b0ed9771efab8e2d86e02e2246fd5c15c530ab93093a6fcd4f75595072f",
+    "results/radar_domain/coverage_v2_citation_sensitivity_v1/semantic_summary.json": "73604a0778cd3f814dec796e6ae8766cb1f8f1052a2e10cdf4ed5cedceb6df06",
+    "results/radar_domain/coverage_v2/evaluation_policy.json": "367e197dcdf52ff9db82d52b922894fb89b9435e3181905c171818a0717ef1f5",
+    "data/radar_sources_v2/semantic_review_v1/manifest.json": "ec4384710c87f3a9a88b08930586e6b50dc207bf3450fb57051629fe2e386296",
+    "data/radar_sources_v2/semantic_review_v1/mapping_for_adjudicator_only.json": "cf7345d41a44a6c95a0a97c77dc73ebf6a8aaf6dfbc48348499500d74b3f54be",
+    "data/radar_sources_v2/semantic_review_v1/final_verdicts.json": "55b75cba300f198411c77770e1102dc9766bac708d7ba5271f43c78e508731bd",
+    "data/radar_sources_v2/citation_sensitivity_v1/citation_support_verdicts.json": "bc98adb8465218973c1683e9be4634dcc7edcbc272b896a440a0d719e154fb79",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-FUR-01.json": "56326187fe7cbf80ccd01c13c3282544a0b4faef7dcbf9d8bba204a20af90d48",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-FUR-01.json": "500c48cabdb10e97f2946f15052ba5facbd897938d9e6d53bb2c98d84c3da7c5",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-RAY-10.json": "f03f510ad4e15678d5da6f3310901bb3b1ba0730355eb5a0c4755257a899d719",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-RAY-10.json": "31f42a47448bfe718267fa20edc4500fbddb5c06666672519eb3371cacc8d73b",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-GMW-05.json": "bf78c43f03ead0440e13e4cf50e52d5e71432539a3d7c2496044b55502e12130",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-GMW-05.json": "c9074ca7ddb41a75ba02169e2106b4bc3861319c40edac22d4237e7b9c83fafb",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-JRC-09.json": "6ab4bb52e75afece3981bacfbb46237bb1a6d513f903dbdc3931dbfc33f99c7d",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-JRC-09.json": "f905c8d3fd19c1c5ba8f34154117300809984b51c272c60a0ef0806d9071725f",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-GMW-06.json": "dad970fd9a775f9b678cd54d2e384889d068b1dc85b9dc295a0b1ebaff95cdc9",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-GMW-06.json": "647e6059774d737f05e7ed6843a6f6b47bb8d4dc8b3699be2fbf1599bab9ef74",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-GAR-06.json": "21af55a80c869ed8556216c759823071c7725f26ad3daaa1e3a8ede6e3816483",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-GAR-06.json": "ac9648e9faa78a2de6d446c3940aa7747013068b35c6d4c0c3b708663ce34abf",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-FUR-08.json": "260293c29c79c4e6310afadc236a0f550647b7033a0bc632c4be6cb7625a2bda",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-FUR-08.json": "e59f3ca118cc62d44d1fd4832a815569ee5608a83d3a91c3389440c0ec17d1ed",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-RNG-06.json": "caffe4b8bb608853c089694ec5e7e2d4ea2302f1152df21ff52926b2fcd0052b",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-RNG-06.json": "03d505f2f8a1191a845584a94a48d43399c2b6ed6eab6d20fdb019a08a9fe9e5",
+    "data/radar_sources_v2/evaluation_v1/bound/RQ2-GMW-10.json": "ad15d8fa1ead86fde215d1e2aec7744514ad832bfa980632f157feca237443e9",
+    "data/radar_sources_v2/evaluation_v1/flat/RQ2-GMW-10.json": "039d1c087dd8bfb483890d7a66e11f29f7cd53067ef8fc440b1de6c502f8e090",
+    "results/radar_domain/coverage_v2/protocol.json": "fb189d7fadf9cb052f2428fcb65918878174663ae27d71e0bb2543d159730704",
+    "data/radar_sources_v2/representation_v1/semantic_payload_v1/inputs.jsonl": "f315d92f8ed6b0cba237e3496b60b44fdff4749f85f2efcceb37f789d559c1d1",
+    "data/radar_sources_v2/curation_v1/weather.v2.json": "b95fab70bf68199c1896adf679665bbed92a19c7d4a63642786743ed66013588"
+  },
+  "code_sha256": "f73302c08b1c41d97a0a2b79b727281f61eb4eef4fd88af03fb1f6735ec3e193",
+  "recount_code_sha256": "dc5af1d6d04c9179a19275a65575f68d6c0814c5418412b2b491a109f1056b28",
+  "private_comparison_sha256": "f5f7afa752c7ca43b67d8b14ba14b92b62a52339a099b421c42bfaba68a45039"
+}

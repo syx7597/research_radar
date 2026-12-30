@@ -1,0 +1,930 @@
+{
+  "scope": "Recount stored scores and verify archived identities. Prior model outputs and judgments preserved.",
+  "review_date": "2026-12-30",
+  "packet": {
+    "files": 14,
+    "source_files": 11,
+    "questions": [
+      9,
+      24
+    ],
+    "overlap": 1,
+    "review9_packet": "26b972937ddb76cb",
+    "sources24_packet": "e4baa98a22f18bba",
+    "reviewer_zip_sha256": "65bcc3fa79bb429af1d572d00230aab49d194b7197438efd3109b2397351d9aa"
+  },
+  "views": {
+    "overall": {
+      "body": {
+        "questions": 96,
+        "raw": 60,
+        "flat": 73,
+        "bound": 80,
+        "both": 72,
+        "neither": 15,
+        "bound_only": 8,
+        "flat_only": 1,
+        "net": 7
+      },
+      "joint": {
+        "questions": 96,
+        "raw": 56,
+        "flat": 17,
+        "bound": 52,
+        "both": 15,
+        "neither": 42,
+        "bound_only": 37,
+        "flat_only": 2,
+        "net": 35
+      },
+      "resolved": {
+        "questions": 96,
+        "raw": 56,
+        "flat": 55,
+        "bound": 68,
+        "both": 47,
+        "neither": 20,
+        "bound_only": 21,
+        "flat_only": 8,
+        "net": 13
+      },
+      "binding_error": {
+        "questions": 96,
+        "raw": 26,
+        "flat": 17,
+        "bound": 11,
+        "both": 10,
+        "neither": 78,
+        "bound_only": 1,
+        "flat_only": 7,
+        "net": -6
+      }
+    },
+    "by_source": {
+      "eec_ranger_x_band": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 6,
+            "flat": 10,
+            "bound": 11,
+            "both": 10,
+            "neither": 1,
+            "bound_only": 1,
+            "flat_only": 0,
+            "net": 1
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 6,
+            "flat": 3,
+            "bound": 6,
+            "both": 3,
+            "neither": 6,
+            "bound_only": 3,
+            "flat_only": 0,
+            "net": 3
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 6,
+            "flat": 8,
+            "bound": 8,
+            "both": 6,
+            "neither": 2,
+            "bound_only": 2,
+            "flat_only": 2,
+            "net": 0
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 5,
+            "flat": 1,
+            "bound": 1,
+            "both": 1,
+            "neither": 11,
+            "bound_only": 0,
+            "flat_only": 0,
+            "net": 0
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 54,
+            "flat": 63,
+            "bound": 69,
+            "both": 62,
+            "neither": 14,
+            "bound_only": 7,
+            "flat_only": 1,
+            "net": 6
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 50,
+            "flat": 14,
+            "bound": 46,
+            "both": 12,
+            "neither": 36,
+            "bound_only": 34,
+            "flat_only": 2,
+            "net": 32
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 50,
+            "flat": 47,
+            "bound": 60,
+            "both": 41,
+            "neither": 18,
+            "bound_only": 19,
+            "flat_only": 6,
+            "net": 13
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 21,
+            "flat": 16,
+            "bound": 10,
+            "both": 9,
+            "neither": 67,
+            "bound_only": 1,
+            "flat_only": 7,
+            "net": -6
+          }
+        }
+      },
+      "furuno_drs_nxt": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 9,
+            "bound": 11,
+            "both": 9,
+            "neither": 1,
+            "bound_only": 2,
+            "flat_only": 0,
+            "net": 2
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 6,
+            "flat": 2,
+            "bound": 9,
+            "both": 2,
+            "neither": 3,
+            "bound_only": 7,
+            "flat_only": 0,
+            "net": 7
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 6,
+            "flat": 7,
+            "bound": 10,
+            "both": 7,
+            "neither": 2,
+            "bound_only": 3,
+            "flat_only": 0,
+            "net": 3
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 4,
+            "flat": 2,
+            "bound": 1,
+            "both": 1,
+            "neither": 10,
+            "bound_only": 0,
+            "flat_only": 1,
+            "net": -1
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 53,
+            "flat": 64,
+            "bound": 69,
+            "both": 63,
+            "neither": 14,
+            "bound_only": 6,
+            "flat_only": 1,
+            "net": 5
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 50,
+            "flat": 15,
+            "bound": 43,
+            "both": 13,
+            "neither": 39,
+            "bound_only": 30,
+            "flat_only": 2,
+            "net": 28
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 50,
+            "flat": 48,
+            "bound": 58,
+            "both": 40,
+            "neither": 18,
+            "bound_only": 18,
+            "flat_only": 8,
+            "net": 10
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 22,
+            "flat": 15,
+            "bound": 10,
+            "both": 9,
+            "neither": 68,
+            "bound_only": 1,
+            "flat_only": 6,
+            "net": -5
+          }
+        }
+      },
+      "gamic_gmwr": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 7,
+            "bound": 8,
+            "both": 6,
+            "neither": 3,
+            "bound_only": 2,
+            "flat_only": 1,
+            "net": 1
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 2,
+            "bound": 6,
+            "both": 1,
+            "neither": 5,
+            "bound_only": 5,
+            "flat_only": 1,
+            "net": 4
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 5,
+            "bound": 6,
+            "both": 3,
+            "neither": 4,
+            "bound_only": 3,
+            "flat_only": 2,
+            "net": 1
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 3,
+            "flat": 4,
+            "bound": 3,
+            "both": 2,
+            "neither": 7,
+            "bound_only": 1,
+            "flat_only": 2,
+            "net": -1
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 53,
+            "flat": 66,
+            "bound": 72,
+            "both": 66,
+            "neither": 12,
+            "bound_only": 6,
+            "flat_only": 0,
+            "net": 6
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 49,
+            "flat": 15,
+            "bound": 46,
+            "both": 14,
+            "neither": 37,
+            "bound_only": 32,
+            "flat_only": 1,
+            "net": 31
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 49,
+            "flat": 50,
+            "bound": 62,
+            "both": 44,
+            "neither": 16,
+            "bound_only": 18,
+            "flat_only": 6,
+            "net": 12
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 23,
+            "flat": 13,
+            "bound": 8,
+            "both": 8,
+            "neither": 71,
+            "bound_only": 0,
+            "flat_only": 5,
+            "net": -5
+          }
+        }
+      },
+      "garmin_gmr_fantom": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 10,
+            "flat": 11,
+            "bound": 12,
+            "both": 11,
+            "neither": 0,
+            "bound_only": 1,
+            "flat_only": 0,
+            "net": 1
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 10,
+            "flat": 1,
+            "bound": 7,
+            "both": 0,
+            "neither": 4,
+            "bound_only": 7,
+            "flat_only": 1,
+            "net": 6
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 10,
+            "flat": 9,
+            "bound": 11,
+            "both": 8,
+            "neither": 0,
+            "bound_only": 3,
+            "flat_only": 1,
+            "net": 2
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 1,
+            "flat": 1,
+            "bound": 0,
+            "both": 0,
+            "neither": 11,
+            "bound_only": 0,
+            "flat_only": 1,
+            "net": -1
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 50,
+            "flat": 62,
+            "bound": 68,
+            "both": 61,
+            "neither": 15,
+            "bound_only": 7,
+            "flat_only": 1,
+            "net": 6
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 46,
+            "flat": 16,
+            "bound": 45,
+            "both": 15,
+            "neither": 38,
+            "bound_only": 30,
+            "flat_only": 1,
+            "net": 29
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 46,
+            "flat": 46,
+            "bound": 57,
+            "both": 39,
+            "neither": 20,
+            "bound_only": 18,
+            "flat_only": 7,
+            "net": 11
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 25,
+            "flat": 16,
+            "bound": 11,
+            "both": 10,
+            "neither": 67,
+            "bound_only": 1,
+            "flat_only": 6,
+            "net": -5
+          }
+        }
+      },
+      "jrc_jma5200mk2": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 8,
+            "flat": 10,
+            "bound": 11,
+            "both": 10,
+            "neither": 1,
+            "bound_only": 1,
+            "flat_only": 0,
+            "net": 1
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 8,
+            "flat": 0,
+            "bound": 5,
+            "both": 0,
+            "neither": 7,
+            "bound_only": 5,
+            "flat_only": 0,
+            "net": 5
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 8,
+            "flat": 9,
+            "bound": 11,
+            "both": 9,
+            "neither": 1,
+            "bound_only": 2,
+            "flat_only": 0,
+            "net": 2
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 3,
+            "flat": 2,
+            "bound": 1,
+            "both": 1,
+            "neither": 10,
+            "bound_only": 0,
+            "flat_only": 1,
+            "net": -1
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 52,
+            "flat": 63,
+            "bound": 69,
+            "both": 62,
+            "neither": 14,
+            "bound_only": 7,
+            "flat_only": 1,
+            "net": 6
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 48,
+            "flat": 17,
+            "bound": 47,
+            "both": 15,
+            "neither": 35,
+            "bound_only": 32,
+            "flat_only": 2,
+            "net": 30
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 48,
+            "flat": 46,
+            "bound": 57,
+            "both": 38,
+            "neither": 19,
+            "bound_only": 19,
+            "flat_only": 8,
+            "net": 11
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 23,
+            "flat": 15,
+            "bound": 10,
+            "both": 9,
+            "neither": 68,
+            "bound_only": 1,
+            "flat_only": 6,
+            "net": -5
+          }
+        }
+      },
+      "metek_mrr": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 9,
+            "bound": 9,
+            "both": 9,
+            "neither": 3,
+            "bound_only": 0,
+            "flat_only": 0,
+            "net": 0
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 4,
+            "flat": 1,
+            "bound": 6,
+            "both": 1,
+            "neither": 6,
+            "bound_only": 5,
+            "flat_only": 0,
+            "net": 5
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 4,
+            "flat": 2,
+            "bound": 6,
+            "both": 1,
+            "neither": 5,
+            "bound_only": 5,
+            "flat_only": 1,
+            "net": 4
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 3,
+            "flat": 2,
+            "bound": 2,
+            "both": 2,
+            "neither": 10,
+            "bound_only": 0,
+            "flat_only": 0,
+            "net": 0
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 53,
+            "flat": 64,
+            "bound": 71,
+            "both": 63,
+            "neither": 12,
+            "bound_only": 8,
+            "flat_only": 1,
+            "net": 7
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 52,
+            "flat": 16,
+            "bound": 46,
+            "both": 14,
+            "neither": 36,
+            "bound_only": 32,
+            "flat_only": 2,
+            "net": 30
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 52,
+            "flat": 53,
+            "bound": 62,
+            "both": 46,
+            "neither": 15,
+            "bound_only": 16,
+            "flat_only": 7,
+            "net": 9
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 23,
+            "flat": 15,
+            "bound": 9,
+            "both": 8,
+            "neither": 68,
+            "bound_only": 1,
+            "flat_only": 7,
+            "net": -6
+          }
+        }
+      },
+      "raymarine_cyclone": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 8,
+            "bound": 9,
+            "both": 8,
+            "neither": 3,
+            "bound_only": 1,
+            "flat_only": 0,
+            "net": 1
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 6,
+            "bound": 8,
+            "both": 6,
+            "neither": 4,
+            "bound_only": 2,
+            "flat_only": 0,
+            "net": 2
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 7,
+            "flat": 8,
+            "bound": 8,
+            "both": 7,
+            "neither": 3,
+            "bound_only": 1,
+            "flat_only": 1,
+            "net": 0
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 3,
+            "flat": 2,
+            "bound": 0,
+            "both": 0,
+            "neither": 10,
+            "bound_only": 0,
+            "flat_only": 2,
+            "net": -2
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 53,
+            "flat": 65,
+            "bound": 71,
+            "both": 64,
+            "neither": 12,
+            "bound_only": 7,
+            "flat_only": 1,
+            "net": 6
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 49,
+            "flat": 11,
+            "bound": 44,
+            "both": 9,
+            "neither": 38,
+            "bound_only": 35,
+            "flat_only": 2,
+            "net": 33
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 49,
+            "flat": 47,
+            "bound": 60,
+            "both": 40,
+            "neither": 17,
+            "bound_only": 20,
+            "flat_only": 7,
+            "net": 13
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 23,
+            "flat": 15,
+            "bound": 11,
+            "both": 10,
+            "neither": 68,
+            "bound_only": 1,
+            "flat_only": 5,
+            "net": -4
+          }
+        }
+      },
+      "vaisala_wrs300": {
+        "subset": {
+          "body": {
+            "questions": 12,
+            "raw": 8,
+            "flat": 9,
+            "bound": 9,
+            "both": 9,
+            "neither": 3,
+            "bound_only": 0,
+            "flat_only": 0,
+            "net": 0
+          },
+          "joint": {
+            "questions": 12,
+            "raw": 8,
+            "flat": 2,
+            "bound": 5,
+            "both": 2,
+            "neither": 7,
+            "bound_only": 3,
+            "flat_only": 0,
+            "net": 3
+          },
+          "resolved": {
+            "questions": 12,
+            "raw": 8,
+            "flat": 7,
+            "bound": 8,
+            "both": 6,
+            "neither": 3,
+            "bound_only": 2,
+            "flat_only": 1,
+            "net": 1
+          },
+          "binding_error": {
+            "questions": 12,
+            "raw": 4,
+            "flat": 3,
+            "bound": 3,
+            "both": 3,
+            "neither": 9,
+            "bound_only": 0,
+            "flat_only": 0,
+            "net": 0
+          }
+        },
+        "omit": {
+          "body": {
+            "questions": 84,
+            "raw": 52,
+            "flat": 64,
+            "bound": 71,
+            "both": 63,
+            "neither": 12,
+            "bound_only": 8,
+            "flat_only": 1,
+            "net": 7
+          },
+          "joint": {
+            "questions": 84,
+            "raw": 48,
+            "flat": 15,
+            "bound": 47,
+            "both": 13,
+            "neither": 35,
+            "bound_only": 34,
+            "flat_only": 2,
+            "net": 32
+          },
+          "resolved": {
+            "questions": 84,
+            "raw": 48,
+            "flat": 48,
+            "bound": 60,
+            "both": 41,
+            "neither": 17,
+            "bound_only": 19,
+            "flat_only": 7,
+            "net": 12
+          },
+          "binding_error": {
+            "questions": 84,
+            "raw": 22,
+            "flat": 14,
+            "bound": 8,
+            "both": 7,
+            "neither": 69,
+            "bound_only": 1,
+            "flat_only": 7,
+            "net": -6
+          }
+        }
+      }
+    },
+    "leave_one_source_out_net_range": {
+      "body": [
+        5,
+        7
+      ],
+      "joint": [
+        28,
+        33
+      ],
+      "resolved": [
+        9,
+        13
+      ],
+      "binding_error": [
+        -6,
+        -4
+      ]
+    },
+    "stored_outputs_verified": 288,
+    "ordered_output_set_sha256": "9efa9bce01b56fb9af2cdd86f19422d1705f6e64ecf3d993b77930ab747991f0"
+  },
+  "task_scores": {
+    "I_dev_attempt_20261205_v2": {
+      "real_development": {
+        "correct": 0,
+        "completed": 8
+      },
+      "synthetic_development": {
+        "correct": 0,
+        "completed": 90
+      }
+    },
+    "catalog_dev_20261205_v1": {
+      "real_development": {
+        "correct": 0,
+        "completed": 6
+      },
+      "synthetic_development": {
+        "correct": 86,
+        "completed": 94
+      }
+    },
+    "schema_dev_20261205_v1": {
+      "real_development": {
+        "correct": 0,
+        "completed": 6
+      },
+      "synthetic_development": {
+        "correct": 86,
+        "completed": 94
+      }
+    },
+    "discovery_tail_20261208_v1": {
+      "real_development": {
+        "correct": 0,
+        "completed": 2
+      },
+      "synthetic_development": {
+        "correct": 39,
+        "completed": 58
+      }
+    },
+    "mechanism_20261209_v1": {
+      "clean": {
+        "completed": 14,
+        "scalar_correct": 0,
+        "supported_correct": 0
+      },
+      "divergent": {
+        "completed": 39,
+        "scalar_correct": 0,
+        "supported_correct": 0
+      }
+    }
+  },
+  "sha256": {
+    "results/radar_domain/cross_review_20261230/protocol.md": "4a8cff267d69027d86d7f180b23a630779927102c399b1f8951ebf36a8169219",
+    "data/radar_human_review_20261229/researcher/manifest.json": "2f090f50b1c4c35c05c3d8b660528a2c409ea5ff79a44254ce63aec1504aad9c",
+    "data/radar_human_review_20261229/radar_review.zip": "65bcc3fa79bb429af1d572d00230aab49d194b7197438efd3109b2397351d9aa",
+    "data/radar_human_review_20261229/radar_review/index.html": "f9b0cd5fed8ae0605a9b3bc8336e7e4b08f6d498b5d8aab618fba7c61871fd6e",
+    "data/radar_human_review_20261229/radar_review/review9.html": "6742c67b788c0a1aba0054487b7c5c189f0e5c63e429e54bc4cdc385bb4ac26f",
+    "data/radar_human_review_20261229/radar_review/sources/eec_ranger_x_band.pdf": "d8598b0e5d21678c7ddfd1321aae32d54599da9b9d6e2b7d2a8b83ee8a7f4036",
+    "data/radar_human_review_20261229/radar_review/sources/furuno_nxt_usa_manual.pdf": "7cce6c83593d74f9b9eba4f0a7d8c470d0d13392c99db265c2c5bba5602ddf04",
+    "data/radar_human_review_20261229/radar_review/sources/gamic_gmwr_25_ws.pdf": "38d4e2d64af204571043369ab39f8953cd94f386ef0a3982132347884f985612",
+    "data/radar_human_review_20261229/radar_review/sources/garmin_fantom_manual.pdf": "5e7ec7a3d369239e749ae44616704ad2693589e0e82d0344f611b989cef04e36",
+    "data/radar_human_review_20261229/radar_review/sources/jrc_5200_catalog.pdf": "f41aee676a1be8fdf5cd0da9152e6b241f903ffa412fdbf26c9b8d1e32428a61",
+    "data/radar_human_review_20261229/radar_review/sources/metek_mrr2_20230929.pdf": "7f12ce8baf7e9e7e5afebd0337ff1a9fe39cc2337981cddef5e866fb61d5e0e6",
+    "data/radar_human_review_20261229/radar_review/sources/metek_mrr_pro_20240705.pdf": "bc4eba55be07839370c738e5ec1682d9e1a81a4684a25ffb7c8f26206e499ab3",
+    "data/radar_human_review_20261229/radar_review/sources/raymarine_spec_power_pro.section.html": "0d07cc72ee62443bddd3bb759bbdb0ce501fd8ab8e2313248af91e1871f581ed",
+    "data/radar_human_review_20261229/radar_review/sources/raymarine_spec_range.html": "cb7b27bb3454d580b59f64841356045ad4b64e2d1d1e98c4adc195041aed7da5",
+    "data/radar_human_review_20261229/radar_review/sources/raymarine_spec_receiver.section.html": "760c016382b467d4388f17bc41f66719bad7b8e96889e847db55b0256b09701b",
+    "data/radar_human_review_20261229/radar_review/sources/vaisala_wrs300_b212854en_e.pdf": "b68b68dc1335799b32bfb4ec2620d0f832c73a51fa369751cc461a609e4b48ca",
+    "data/radar_human_review_20261229/radar_review/sources24.html": "5c081a2240c981149f0d49d405f1e393a9083ed3c8a356ae447dc62764959948",
+    "results/radar_domain/coverage_v2/semantic_summary.json": "76974b0ed9771efab8e2d86e02e2246fd5c15c530ab93093a6fcd4f75595072f",
+    "results/radar_domain/coverage_v2_citation_sensitivity_v1/semantic_summary.json": "73604a0778cd3f814dec796e6ae8766cb1f8f1052a2e10cdf4ed5cedceb6df06",
+    "results/radar_domain/coverage_v2/evaluation_policy.json": "367e197dcdf52ff9db82d52b922894fb89b9435e3181905c171818a0717ef1f5",
+    "data/radar_sources_v2/semantic_review_v1/manifest.json": "ec4384710c87f3a9a88b08930586e6b50dc207bf3450fb57051629fe2e386296",
+    "data/radar_sources_v2/semantic_review_v1/mapping_for_adjudicator_only.json": "cf7345d41a44a6c95a0a97c77dc73ebf6a8aaf6dfbc48348499500d74b3f54be",
+    "data/radar_sources_v2/semantic_review_v1/final_verdicts.json": "55b75cba300f198411c77770e1102dc9766bac708d7ba5271f43c78e508731bd",
+    "data/radar_sources_v2/citation_sensitivity_v1/citation_support_verdicts.json": "bc98adb8465218973c1683e9be4634dcc7edcbc272b896a440a0d719e154fb79",
+    "results/radar_domain/I_dev_attempt_20261205_v2/score_predicate_guard_v1.json": "c8c38e2dbbe54519564699181c4928e22ea30d41a2406e99a081e95dca422b3f",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/I_dev_attempt_20261205_v2/scored_predicate_guard_v1.jsonl": "a4348c933b8da02097e0b128e42c25936173e755f78b10db6ba409d22988ea08",
+    "results/radar_domain/catalog_dev_20261205_v1/score.json": "36b7f315965fab310c30ff8aba866549a154f3026cee04f73e3534c764716455",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/catalog_dev_20261205_v1/scored.jsonl": "1a6eaa2e36ecec0e32e208f9df5fe9634789ec70f69882751cd0ae7d02a1456f",
+    "results/radar_domain/schema_dev_20261205_v1/score.json": "ad4619bf2b7ea952d311e71f60bf7ff84d2e220dde0733a29e7559fedf00d9cb",
+    "data/radar_domain_recovery_v2/restart_20261201_v1/schema_dev_20261205_v1/scored.jsonl": "fe9be078bf087345b0be425fc68409039a976dd6309fa9c780978574183eb09f",
+    "results/radar_domain/discovery_tail_20261208_v1/score.json": "799faa3e844fd8a736124350f8f51cc26357f8859f9ede16a8af869072e039f2",
+    "data/radar_domain_recovery_v2/discovery_tail_20261208_v1/scored.jsonl": "6076cd642ef9ebd8f41a323ab3bd969785a83e92418dd071309a14faebaf13a6",
+    "results/radar_domain/mechanism_20261209_v1/score.json": "4c9e3d8c9554d6f39bdfa73945851568583c3c6d7b4817631dca0801fb97d582",
+    "results/radar_domain/mechanism_20261209_v1/scored.private.jsonl": "40539b70e26414db46241f44c7e688dbd6fd6480b9f2a9f637d25fc5fa6733a7"
+  },
+  "code_sha256": "dc5af1d6d04c9179a19275a65575f68d6c0814c5418412b2b491a109f1056b28",
+  "human_reviews_added": 0
+}

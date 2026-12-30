@@ -1,6 +1,6 @@
 # 小模型知识问答恢复监督与有限雷达应用
 
-**最新研究稿**　[87页论文与一页成果摘要](thesis/revisions/20261229_results/README.md)已加入计算路径和跳步保序对照，按专硕要求调整正文版式。研究包括依赖一致恢复监督、多步目标构造和雷达参数查询。另见[开题v8](thesis/proposal/README.md)与[后续安排](docs/ROADMAP.md)。
+**最新研究稿**　[88页论文与一页成果摘要](thesis/revisions/20261230/README.md)已加入[两位AI交叉复核及来源敏感性分析](results/radar_domain/cross_review_20261230/README.md)。研究包括依赖一致恢复监督、多步目标构造和雷达参数查询。另见[开题v8](thesis/proposal/README.md)与[后续安排](docs/ROADMAP.md)。
 
 以下日期段落保留前期成果与安排。
 

@@ -1,5 +1,7 @@
 # 真人来源核查：现有材料与操作顺序
 
+**2026年12月30日**　两份AI独立复核已完成。后续真人核查仍沿用原匿名包。请先保存独立回答再阅读研究者的[解盲汇总](../results/radar_domain/cross_review_20261230/README.md)，已经看过答案或分数的情况按实际填写。两份AI核查未写入真人归集页。
+
 ## 2026年12月29日可直接使用的核查包
 
 [本机打开核查页](../data/radar_human_review_20261229/radar_review/index.html)或将[离线包](../data/radar_human_review_20261229/radar_review.zip)解压后打开 radar_review/index.html。每位核查者独立保存两份完整的JSON文件。先做9题模型回答复判，再做24题固定来源核查。第一批覆盖原96题两种输入下正文判定不同的全部9题，供事后核查。两批共用一道原题，分别计数。两位核查者交回四个文件后，可在[研究者归集页](../data/radar_human_review_20261229/researcher/compare.html)查看配对和分歧，详见[使用说明](../data/radar_human_review_20261229/研究者使用说明.txt)。
