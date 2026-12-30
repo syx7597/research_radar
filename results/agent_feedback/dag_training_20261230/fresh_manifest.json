@@ -1,0 +1,84 @@
+{
+  "purpose": "evaluation only",
+  "training_permitted": false,
+  "source": "KQA Pro train.json",
+  "order": "ascending SHA256 UTF-8 dag_training_20261230/{arm}/train:{i}, then source index",
+  "selection": "First 128 passing per arm. Branch first, free reranked without branch IDs.",
+  "branch": "Distinct expressions globally. Independent exhaustive pre-join branches. Original and swapped programs agree on ordered expressions, typed values and answer.",
+  "pythonhashseed": 20261003,
+  "max_calls": 24,
+  "builder_sha256": "ce771a222f10bbb298b1376150f6e39bf8f07db9eab28e687fdff39acfe5e36c",
+  "historical_overlap": 0,
+  "cross_panel_overlap": 0,
+  "inventory": {
+    "inputs_sha256": {
+      "datasets/kqa_pro/train.json": "e9fbe4c1cdf207aac83ae0d5e4a1a53a9965a2b13b403de699ca6d5dae6e4510",
+      "datasets/kqa_pro/val.json": "b4aed6ab3d7ad071722064fe3bb02bc028cfbeb15da5f7115d57a1e2d198f3bb",
+      "datasets/kqa_pro/kb.json": "04da7408320c5cb7023c44372cce32846d56d369d8865d2e61a18c3956661a7c",
+      "results/condition_consistency/data_check/split_manifest.json": "2b20ba5a1eddaf20a24315310d5e1b67a2076d32066f33755842a5a366044633",
+      "results/condition_consistency/query_repair/split_manifest.json": "0532e0c1280e80466512f5f31cb9078b43bfe4d86847f899dc672c0e06429220",
+      "results/agent_feedback/split_manifest.json": "0b13cebc19ad368dbe124ae3ba5c498666367f3c766bdf97755ab0dc7c79fc60",
+      "results/agent_feedback/same_state_v1/pool_manifest.json": "81d6ffc88cb1f6400db0a307330eddad6d30d3bb800e619355805b4730fc5e84",
+      "results/agent_feedback/ace_20261212_v1/pool_manifest.json": "dc3ff9b19b3d43eee8f2a5504debfbd578eaf4b5fcd970c700fce275f81596b1",
+      "external/kqa_pro_baselines/Program/executor_rule.py": "eca7bfdd6c4a8648de186e4922e0e4be09c9f64bb8aa1b066e5d542336e54dc6",
+      "external/kqa_pro_baselines/utils/value_class.py": "83dcc227b5028dcc8835b68cc88ebc23d8a47c2c5b0259a5ce4adfd3451631a6",
+      "external/kqa_pro_baselines/evaluate.py": "94eb964ea460663cef58f91ce2e75caca418ec49aae76d58c6268d685130242e",
+      "experiments/agent_feedback/environment.py": "adb81075b2e0db337f06e9afeb78116e384bb18151d6d12aecbd6ab0f4594db2",
+      "experiments/agent_feedback/inference.py": "c16a656cb971b38c3edd723b970662b198b5805b697fa13fd05def1319fffa28",
+      "experiments/condition_consistency/executor.py": "63601ff84e5f3ffdf93e6810f95d38934ffa6cc5923a0b5a92a1775ecdc2f8fc",
+      "experiments/condition_consistency/prepare_data.py": "b23acbc3c68638543fe23328e7f67874e6b24e5f24b4da7272f14ce30fa6f95a",
+      "experiments/recovery_ace/protocol.py": "e5f661cb4dc19447aae39ada4c74377552c93aa22bfa542a41d79b80a664e6c7",
+      "experiments/recovery_ace/repair_dag.py": "918435f11a3ce323d5c90ab82c0ff03f7d4737e518074f81eb0b7609c644e63c"
+    },
+    "components": {
+      "train_records": 94376,
+      "question_program_components": 94209,
+      "records_removed_as_duplicate_component_members": 167,
+      "components_excluded_for_exact_val_question_or_program_overlap": 32,
+      "records_in_excluded_components": 32,
+      "eligible_component_representatives": 94177,
+      "cross_split_exact_question_overlap": 0,
+      "cross_split_exact_program_overlap": 0,
+      "val_used_for": "exact question/program duplicate exclusion only; no answers, tuning, or selection by result"
+    },
+    "earlier_groups": 12900,
+    "ace_groups": 2000,
+    "excluded_groups": 14900,
+    "excluded_groups_sha256": "529b6e2fb686f7247f16615241f4614b744d21457809b838375d07bd946dfb83",
+    "remaining_groups": 79277
+  },
+  "panels": {
+    "branch": {
+      "candidates": 79277,
+      "examined": 251,
+      "unexamined": 79026,
+      "first_rejection_reason": {
+        "no_binary_operation": 103,
+        "repeated_expression": 10,
+        "unused_pre_join_nodes": 10
+      },
+      "selected": 128,
+      "reference_correct": 128,
+      "first_binary_operation": {
+        "SelectBetween": 34,
+        "QueryRelationQualifier": 11,
+        "Or": 12,
+        "QueryRelation": 23,
+        "And": 48
+      },
+      "swapped_execution_verified": 128,
+      "file": "fresh_branch.jsonl",
+      "sha256": "45cfc1d2c1e8ceec3dd4c6b4c5e45c101862b295a6abf6689e989c1bc61c49a6"
+    },
+    "free": {
+      "candidates": 79149,
+      "examined": 128,
+      "unexamined": 79021,
+      "first_rejection_reason": {},
+      "selected": 128,
+      "reference_correct": 128,
+      "file": "fresh_free.jsonl",
+      "sha256": "c80666451f43ce80f0e05216b1586e3059963a4d4b02acd95ab4a91789c2a73c"
+    }
+  }
+}

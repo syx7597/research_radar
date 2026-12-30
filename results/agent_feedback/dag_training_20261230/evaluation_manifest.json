@@ -1,0 +1,38 @@
+{
+  "states": 755,
+  "questions": 627,
+  "groups": {
+    "reverse": {
+      "rows": 128,
+      "dag_calls": 374,
+      "lcs_calls": 552,
+      "shorter": 128
+    },
+    "normal": {
+      "rows": 128,
+      "dag_calls": 374,
+      "lcs_calls": 374,
+      "shorter": 0
+    },
+    "free": {
+      "rows": 128,
+      "dag_calls": 787,
+      "lcs_calls": 794,
+      "shorter": 7
+    },
+    "natural": {
+      "rows": 371,
+      "dag_calls": 1762,
+      "lcs_calls": 1803,
+      "shorter": 36
+    }
+  },
+  "training_overlap": 0,
+  "inputs": {
+    "gold.jsonl": "7fa725090b92a159c8a50e6b6c49646476ff8c92165acdb2c1a983e9c64699ab",
+    "states.jsonl": "bd920e284734e5ff298d18f8aaa28a7da2e46e3611dc3eb9405f9e918a804471",
+    "fresh_manifest.json": "9623e3ebbdc306bdae793cb522d2b759d0ad3629d76c5a5a0b17b2ffad9069d8"
+  },
+  "code_sha256": "14ef1579e1681483f452a89ce4b270cee56e23639adc6f324fca9b048f2575c1",
+  "historical_sha256": "1a2d3cd3169acc0e01c32a8877d3fe4738cfb3f2c8bd911f5e54208ea6524105"
+}
