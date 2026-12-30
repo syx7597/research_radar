@@ -1,31 +1,36 @@
 {
   "date": "2026-12-30",
-  "status": "AI_cross_checked_research_draft",
-  "pages": 88,
+  "status": "AI_supervisor_perspective_revision_for_review",
+  "pages": 90,
   "chapters": 6,
   "appendix_count": 1,
   "cited_works": 36,
   "pdf": {
-    "path": "thesis/revisions/20261230/毕业论文_雷达交叉核验成果稿.pdf",
-    "sha256": "8a090a73188d76e35eb620e71d4e01d11974feab744477476eefa963ac98a498"
+    "path": "thesis/revisions/20261230_advisor/毕业论文_导师视角修订稿.pdf",
+    "sha256": "b1fe86ea8e6b8bd0388f72bae16cd90ee230950f02df3f955ec3efc2b7ac9824"
   },
-  "one_page_results_sha256": "dbf968ef552414568d3948824033f84958b6efd5d3b3431b7a10fe0937f1bd17",
-  "prior_pdf_sha256": "15e0ec14535335d0bb0962b1e24312d3246b42581cac127c0012a6f42fa5f431",
-  "source_files_verified": 151,
+  "one_page_results_sha256": "84de64d5770decd6406a8dde391ccb1f708c1b1622717e4bd2deafcfe72d0b79",
+  "prior_pdf_sha256": "8a090a73188d76e35eb620e71d4e01d11974feab744477476eefa963ac98a498",
+  "source_files_verified": 157,
   "prior_14_tables_csv_unchanged": true,
   "overfull_boxes": 0,
   "missing_glyphs_or_unresolved_references": 0,
   "all_pages_extracted_and_rendered": true,
-  "layout_review": "Poppler render of all 88 pages, 77 images byte-identical to prior reviewed render, contact sheet of 11 changed pages, full-size inspection of key pages and one-page results summary.",
+  "layout_review": "Poppler render and pdfplumber extraction of all 90 pages, visual review of contact sheets and selected individual pages, checks of all eight changed renders after the final text revision and a separate visual check of the one-page brief.",
   "detail_pages": [
-    61,
-    85,
-    86
+    2,
+    3,
+    23,
+    55,
+    56,
+    62,
+    74
   ],
   "posthoc_analyses": [
     "Ordered answer expression and answer match",
     "Paired dependency use on 272 questions",
-    "LCS on the original 371 states"
+    "LCS on the original 371 states",
+    "Path accounting on archived full QA predictions for 2,000 questions, two continuation seeds and three training groups."
   ],
   "new_neural_experiments": 0,
   "human_reviews_added": 0,
@@ -63,5 +68,52 @@
     "original_scores_changed": false,
     "new_predictions": 0
   },
-  "reviewers_human_added": 0
+  "reviewers_human_added": 0,
+  "free_path_review": {
+    "file": "results/agent_feedback/free_path_review_20261230/summary.json",
+    "sha256": "9dd7453f8f257ee081785a1ce04baa56eb999592e80b82ffd8737a142b101918",
+    "rows": 12000,
+    "by_group": {
+      "A": {
+        "identical_calls": 2836,
+        "successful_divergence_bypassed_with_prefix": 1,
+        "used_non_findall_prefix_result": 1,
+        "not_correct": 849,
+        "different_root": 296,
+        "other_calls_same_root": 19
+      },
+      "C": {
+        "identical_calls": 2750,
+        "successful_divergence_bypassed_with_prefix": 145,
+        "used_non_findall_prefix_result": 122,
+        "not_correct": 660,
+        "different_root": 399,
+        "other_calls_same_root": 191
+      },
+      "E": {
+        "identical_calls": 2824,
+        "successful_divergence_bypassed_with_prefix": 6,
+        "used_non_findall_prefix_result": 6,
+        "not_correct": 826,
+        "different_root": 326,
+        "other_calls_same_root": 24
+      }
+    },
+    "distinct_and_shared": {
+      "A": {
+        "distinct_questions": 1,
+        "both_seeds": 0
+      },
+      "E": {
+        "distinct_questions": 6,
+        "both_seeds": 0
+      },
+      "C": {
+        "distinct_questions": 113,
+        "both_seeds": 32
+      }
+    },
+    "two_implementations_agree": true,
+    "new_predictions": 0
+  }
 }

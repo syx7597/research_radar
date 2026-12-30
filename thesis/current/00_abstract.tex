@@ -1,25 +1,25 @@
 \chapter*{摘\quad 要}
 \addcontentsline{toc}{chapter}{摘要}
 
-多步知识图谱问答中，额外查询会改变中间结果的编号，使后续操作引用错误的对象。本文研究如何借助执行反馈恢复求解，并复用已经完成的查询分支。
+在多步知识图谱问答中，执行器为每次成功查询分配结果编号。一次额外查询就能使后续结果的编号顺延，沿用原编号可能引用错误的对象。本文研究小语言模型如何利用执行反馈继续求解，以及如何复用已经完成的查询分支。
 
-本文提出依赖一致的恢复监督方法，保留真实分歧动作与反馈，重新映射参考程序的依赖，逐步重放并核验后续操作，构造418对样本。采用LoRA微调Qwen2.5-3B-Instruct，在KQA Pro的2,000道项目留出题上，两种子平均准确率由78.75\%提高到83.50\%。另取280道失败题，从相同偏离状态接续，恢复组比学习相同目标的重复动作组高30.00个百分点。进一步要求答案依赖表达式与参考一致时，优势仍为26.96个百分点。
+本文提出依赖一致的恢复监督方法。训练时保留失败轨迹中首次偏离参考程序的操作及反馈，将参考依赖映射到实际结果，逐步核验后续操作，构造418对样本。模型独立作答时仅依据问题、工具说明和执行历史生成动作。在KQA Pro训练集划出的2,000道留出题上，使用LoRA续训Qwen2.5-3B-Instruct，两个种子的平均准确率由普通续训的78.75\%提高至83.50\%。另取280道可接续的失败题，从相同偏离状态继续求解，监督目标相同的重复动作组和恢复组分别答对9.46\%和39.46\%，相差30.00个百分点。进一步要求答案依赖表达式与参考一致时，两组仍相差26.96个百分点。
 
 针对多步历史，本文通过依赖图匹配复用已有结果，仅补齐缺失节点。在371个交接状态上，离线构造目标的追加调用从按序找回的2,017次降至1,762次，减少12.64\%。与允许跳步的保序匹配相比，图复用再节省2.27\%，全部来自多输入程序。
 
-在雷达资料96题上，条件绑定使正文正确数由73增至80。真实开发题和受控接续均未答对。真实开发参考中的28次记录查询均需部件筛选，而合成训练的672次查询均缺少该操作，为改进专业问答训练提供了依据。
+在96道雷达资料阅读题上，按部件和条件组织参数使正文正确数由73增至80。自主查询在真实开发题上未能答对。对照训练与开发程序发现，真实开发的28次记录查询均需部件筛选，而合成训练的672次查询均缺少该操作。
 
 \noindent\textbf{关键词：}知识图谱问答；执行反馈；恢复监督；依赖图复用；小语言模型
 
 \chapter*{Abstract}
 \addcontentsline{toc}{chapter}{Abstract}
 
-An extra query can shift intermediate result indices and lead a model to use the wrong inputs. We study how execution feedback helps small language models resume graph queries and reuse completed branches.
+An extra query can shift the indices of later results, leading a model to use the wrong inputs. We study how execution feedback helps small language models resume graph queries and reuse completed branches.
 
-Our training method preserves the first divergent action and its observation, remaps reference dependencies and verifies the continuation by replay. We use 418 paired examples for LoRA fine-tuning of Qwen2.5-3B-Instruct. On 2,000 held-out KQA Pro training questions, recovery supervision raises mean accuracy across two seeds from 78.75\% to 83.50\%. On 280 eligible failures from a separate pool, the recovery group outperforms a repeated-action control with identical supervised targets by 30.00 percentage points from the same divergent states. The gap is 26.96 points when correct answers must also match the reference dependency expression.
+We construct 418 training pairs by retaining the first divergent action and its observation, remapping dependencies from the reference program and checking each subsequent step by replay. At inference, the model acts on the question, tool instructions and its own execution history. With LoRA fine-tuning of Qwen2.5-3B-Instruct, mean accuracy across two seeds rises from 78.75\% to 83.50\% on 2,000 questions held out from the KQA Pro training split. On 280 eligible failures from a separate pool, the repeated-action control and the recovery model resume from identical states and achieve 9.46\% and 39.46\% accuracy, respectively. Both groups receive identical training targets. The 30.00-point gap remains at 26.96 points when correct answers must also match the reference dependency expression.
 
 For longer histories, dependency-graph reuse computes only missing nodes. On 371 handoff states, constructing recovery targets offline requires 1,762 calls, down 12.64\% from 2,017 with ordered prefix matching. Compared with order-preserving matching with gaps, it saves 2.27\% of calls, all on multi-input programs.
 
-Grouping radar specifications by condition increases correct answers from 73 to 80 out of 96. Real-source development questions and controlled continuations yield no correct answers. All 28 real development scans require a component filter, absent from all 672 synthetic training scans. This identifies a gap in training coverage.
+Grouping radar specifications by component and condition increases correct answers from 73 to 80 on 96 reading questions. Autonomous queries yield no correct answers on real development questions. All 28 real development scans require a component filter, absent from all 672 synthetic training scans. This identifies a gap in training coverage.
 
 \noindent\textbf{Keywords:} knowledge graph question answering, execution feedback, recovery supervision, dependency-graph reuse, small language models

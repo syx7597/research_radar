@@ -1,0 +1,120 @@
+{
+  "analysis": "Post hoc descriptive outcome counts on the original full QA project holdout.",
+  "date": "2026-12-30",
+  "questions": 2000,
+  "shared_initialization": true,
+  "observations_per_group": 4000,
+  "categories": [
+    "identical_calls",
+    "other_calls_same_root",
+    "different_root",
+    "not_correct"
+  ],
+  "nested_event": "Within correct, non-identical calls with the same ordered root, require a nonempty successful reference prefix, a successful first divergent step, use of a prefix handle, and exclusion of that step handle from final dependencies.",
+  "unit": "Non-independent observations over two continuation seeds. All rows retained. No claim of causal attribution or inference-time access to reference.",
+  "nested_event_by_question": {
+    "A": {
+      "distinct_questions": 1,
+      "both_seeds": 0
+    },
+    "E": {
+      "distinct_questions": 6,
+      "both_seeds": 0
+    },
+    "C": {
+      "distinct_questions": 113,
+      "both_seeds": 32
+    }
+  },
+  "prediction_rows": 12000,
+  "new_model_runs": 0,
+  "by_checkpoint": {
+    "A_20261003": {
+      "identical_calls": 1408,
+      "successful_divergence_bypassed_with_prefix": 0,
+      "used_non_findall_prefix_result": 0,
+      "not_correct": 444,
+      "different_root": 141,
+      "other_calls_same_root": 7
+    },
+    "A_20261004": {
+      "identical_calls": 1428,
+      "successful_divergence_bypassed_with_prefix": 1,
+      "used_non_findall_prefix_result": 1,
+      "different_root": 155,
+      "not_correct": 405,
+      "other_calls_same_root": 12
+    },
+    "E_20261003": {
+      "identical_calls": 1420,
+      "successful_divergence_bypassed_with_prefix": 1,
+      "used_non_findall_prefix_result": 1,
+      "not_correct": 404,
+      "different_root": 166,
+      "other_calls_same_root": 10
+    },
+    "E_20261004": {
+      "identical_calls": 1404,
+      "successful_divergence_bypassed_with_prefix": 5,
+      "used_non_findall_prefix_result": 5,
+      "different_root": 160,
+      "not_correct": 422,
+      "other_calls_same_root": 14
+    },
+    "C_20261003": {
+      "identical_calls": 1373,
+      "successful_divergence_bypassed_with_prefix": 73,
+      "used_non_findall_prefix_result": 62,
+      "different_root": 198,
+      "other_calls_same_root": 93,
+      "not_correct": 336
+    },
+    "C_20261004": {
+      "identical_calls": 1377,
+      "successful_divergence_bypassed_with_prefix": 72,
+      "used_non_findall_prefix_result": 60,
+      "different_root": 201,
+      "other_calls_same_root": 98,
+      "not_correct": 324
+    }
+  },
+  "by_training_group": {
+    "A": {
+      "identical_calls": 2836,
+      "successful_divergence_bypassed_with_prefix": 1,
+      "used_non_findall_prefix_result": 1,
+      "not_correct": 849,
+      "different_root": 296,
+      "other_calls_same_root": 19
+    },
+    "C": {
+      "identical_calls": 2750,
+      "successful_divergence_bypassed_with_prefix": 145,
+      "used_non_findall_prefix_result": 122,
+      "not_correct": 660,
+      "different_root": 399,
+      "other_calls_same_root": 191
+    },
+    "E": {
+      "identical_calls": 2824,
+      "successful_divergence_bypassed_with_prefix": 6,
+      "used_non_findall_prefix_result": 6,
+      "not_correct": 826,
+      "different_root": 326,
+      "other_calls_same_root": 24
+    }
+  },
+  "prior_sha256": "b7420b90621312d224a3c3f17e6a1c5d7464038d759a94379933349fc948cf92",
+  "inputs_sha256": {
+    "data/agent_feedback/holdout.gold.jsonl": "05ae200a046a9007ee7b89e151a245c050977b40df8af9d4d176c3145e71b2db",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/A_20261003.jsonl": "7a71fffcd69a10290a353a8f1c9da9bd3b3257bebcf9a704a7c651380f5731ef",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/A_20261004.jsonl": "8fb215b45cab06a0578f3aa25b1c62b2905893363357e624bfc63cf4e729f13b",
+    "data/ace_full_20261213_v1/predictions/E_20261003_part0.jsonl": "e2e3cbb92ae69bb0c8465525e8cf6a0a45fbb49f10c8f163b44253e3bb7e22f7",
+    "data/ace_full_20261213_v1/predictions/E_20261003_part1.jsonl": "d6ba3b4679c656322c4c8db168c1803c6a0bd09fd5d66897606de261672e143e",
+    "data/ace_full_20261213_v1/predictions/E_20261004_part0.jsonl": "ca2a0a29e64ad575b0ba73479c80422a7881ced82e56cf566a9fb196dde07ddb",
+    "data/ace_full_20261213_v1/predictions/E_20261004_part1.jsonl": "0762a6650bb50c618e669f5508e74c143da3d7e12bc4aa5eaec2a664833312ec",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/C_20261003.jsonl": "7b5e95af81415d0f3d8bae96b5b25c443fdf93d6d1d7740bc4debf9ac99e3260",
+    "results/agent_feedback/rebuild_20261130_v2/public_recheck_20261201_v1/predictions/C_20261004.jsonl": "f06602c603334317396417a261e1583b93a7a89956704d20e2c8d466bee4d561"
+  },
+  "script_sha256": "cd41146fc7d7ec587029c8bfa532c2cd2cab0a6b2eb62129d8da0647e9e3da1c"
+}
