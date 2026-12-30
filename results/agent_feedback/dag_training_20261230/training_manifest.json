@@ -1,0 +1,48 @@
+{
+  "candidates": 658,
+  "selection": {
+    "missing_position": 180,
+    "terminal": 37,
+    "paired": 366,
+    "now_correct": 75
+  },
+  "groups": {
+    "real": {
+      "G_calls": 1707,
+      "L_calls": 1750,
+      "rows": 366,
+      "different": 41,
+      "shorter": 39,
+      "k_zero": 143
+    },
+    "normal": {
+      "G_calls": 728,
+      "L_calls": 728,
+      "rows": 256,
+      "different": 0,
+      "shorter": 0
+    },
+    "reverse": {
+      "G_calls": 728,
+      "L_calls": 1042,
+      "rows": 256,
+      "different": 256,
+      "shorter": 256
+    },
+    "success": {
+      "rows": 256
+    }
+  },
+  "records": 1134,
+  "distinct_training_questions": 878,
+  "input_and_corpus_hashes": {
+    "collector_0.jsonl": "51784b1f33f8346ceffcbfeb4d09366ac600c2ab2d9ecaf9d99cf486667185a4",
+    "collector_1.jsonl": "1249a448a14c17effd2e4f99e13f3777f2c23929d9bb2fdb0b3751ff54b6d90e",
+    "collector_2.jsonl": "e025d7287f65eda9b9ba3746cfbc86e61bc8320c4394eef18b2cd81035228fb4",
+    "collector_3.jsonl": "e4119f8e7a0f619db9c97fcbf724e4cf860a40753e9ffcebf91fe2d681ae341f",
+    "G.jsonl": "366e4e9634d6c37ae2493f429da723139f16d06071d6ee3710769b9956d361b2",
+    "L.jsonl": "4a72e01a3d3431730fa1c2aa7a9465b2cdbb165caa1b04ae1f45c31ae1327c0d"
+  },
+  "order_sha256": "ba9a70c0e1d7f76d9d3898201ee499387495ebcac3260a75968d9651355ea00c",
+  "code_sha256": "b2043be354a7b325f0a3ba9ba9ea7dfc9b43b17cb3d7302258f07c3a9d1dfed1"
+}

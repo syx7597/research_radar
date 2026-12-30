@@ -1,0 +1,62 @@
+{
+  "status": "input_verification_only",
+  "models": {
+    "G1": {
+      "examples": 1134,
+      "supervised_tokens": 123952,
+      "max_length": 3978,
+      "input_tokens": 1878701,
+      "token_cache_sha256": "8fda00f9e28b3bde54cdbdd1a9958f8f4e685f1d218b38c176803a2b1be5699d",
+      "seed": 20261003,
+      "start": "C1"
+    },
+    "L1": {
+      "examples": 1134,
+      "supervised_tokens": 133604,
+      "max_length": 3978,
+      "input_tokens": 1939304,
+      "token_cache_sha256": "566b548d81f3ce42dde5c282158296eb6385f5852876d9899a6e0d9003996b12",
+      "seed": 20261003,
+      "start": "C1"
+    },
+    "G2": {
+      "examples": 1134,
+      "supervised_tokens": 123952,
+      "max_length": 3978,
+      "input_tokens": 1878701,
+      "token_cache_sha256": "8fda00f9e28b3bde54cdbdd1a9958f8f4e685f1d218b38c176803a2b1be5699d",
+      "seed": 20261004,
+      "start": "C2"
+    },
+    "L2": {
+      "examples": 1134,
+      "supervised_tokens": 133604,
+      "max_length": 3978,
+      "input_tokens": 1939304,
+      "token_cache_sha256": "566b548d81f3ce42dde5c282158296eb6385f5852876d9899a6e0d9003996b12",
+      "seed": 20261004,
+      "start": "C2"
+    }
+  },
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "transformers": "5.18.0",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "trl": "1.14.1"
+  },
+  "launch_code_sha256": {
+    "experiments/dag_training/fresh.py": "ce771a222f10bbb298b1376150f6e39bf8f07db9eab28e687fdff39acfe5e36c",
+    "experiments/dag_training/evaluation.py": "14ef1579e1681483f452a89ce4b270cee56e23639adc6f324fca9b048f2575c1",
+    "experiments/dag_training/corpus.py": "b2043be354a7b325f0a3ba9ba9ea7dfc9b43b17cb3d7302258f07c3a9d1dfed1",
+    "experiments/dag_training/lcs.py": "47ad5f470576247930b69843a9159c006272a203f9ba8b0c9d4d8c345a5cf776",
+    "experiments/dag_training/run.py": "ef1ad0d8c1af4021c6eb590cfb6d571c9700e388af268fc07de95309adb5565e",
+    "experiments/dag_training/collect.py": "f208664888b8bdd2b2bf703b33dffc20de3b98f4127a101f0fe4102cbcdf77c2",
+    "experiments/dag_training/generate.py": "60e473ca980c19c376395ad185138f37cc3da938cd6bf8bf661e633b5a937bca",
+    "experiments/dag_training/score.py": "c30b6d99b6eadd3412b9eb9e07abb1fba85c61e564423919974db3e73fd84f92",
+    "results/agent_feedback/dag_training_20261230/protocol.md": "2ad30232b188f61db7fe60f7276851e3c86030f8631e9c5e5c05073ab238131b",
+    "results/agent_feedback/dag_training_20261230/run_plan.md": "32be58975dbe15ed77ff05019404247fd2f841fbe482e02c16ec19f344793eae",
+    "experiments/recovery_ace/repair_dag.py": "918435f11a3ce323d5c90ab82c0ff03f7d4737e518074f81eb0b7609c644e63c"
+  },
+  "collection_gpu_hours": 0.9341562688350677
+}
