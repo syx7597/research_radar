@@ -1,0 +1,140 @@
+\section{多步恢复监督对模型分支复用行为的影响}
+\label{sec:dag-learning}
+
+在第\ref{sec:dag-test}节中，构造器可以检查参考程序和已有结果，识别哪些查询已经完成。模型实际作答时，只有问题、工具说明和执行历史可用。本节考察模型能否从构造出的接续示范中学会直接引用已有结果。以第\ref{sec:dag-supervision}节的两种匹配方式分别训练模型，在独立分支按逆序完成的条件下，图复用组比保序组少用14.12\%的追加调用。
+
+\subsection{配对训练材料与模型设置}
+
+初始模型在5,000道训练题上有659条通过回放的失败轨迹。其中658题的参考程序能够生成正确答案。本文使用重建初始模型重新执行这658题，获得连续的多步操作与实际反馈。75题在本次执行中答对，180题的历史未达到指定交接位置，37题在交接时已终止。其余366题均能从首次分歧之后再保留四次调用的位置继续构造恢复目标，其中143题从第一步就出现分歧。
+
+在这366条历史中，两种方法为41条历史生成了不同的后续动作。为集中考察独立分支的执行次序，本文另从原训练集中选择256道双输入操作题。每题按第\ref{sec:dag-supervision}节的方法生成原序和逆序两条历史，分别构造后续动作。再加入256条相同的普通成功示范。以上三批入选问题互不重合，共878题，每组1,134条训练记录。
+
+\begin{table}[htbp]
+\centering\small
+\caption{多步恢复训练材料与构造接续目标所需的调用数}
+\label{tab:reuse-corpus}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+材料 & 记录数 & 目标不同 & 图复用更短 & 保序组调用 & 图复用组调用\\
+\midrule
+\ReuseTrainingRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+表\ref{tab:reuse-corpus}中的追加调用数仅统计带交接历史的878条记录，计入最后的答案提交。保序组L和图复用组G分别需要3,520次和3,163次调用。减少的357次中，314次来自逆序分支，43次来自真实失败历史。计入普通成功示范后，两组每个种子的监督量分别为133,604和123,952个token，图复用组减少7.22\%。
+
+以重训的$C_1$和$C_2$为起点，每个起点各训练一份保序模型和一份图复用模型。两个起点对应的续训种子分别为20261003和20261004，采用秩为16的LoRA、AdamW及$10^{-4}$的学习率。每批2条记录，梯度累积步数为8，训练一遍，各完成71次更新。在四张同型号GPU上并行训练，两组单次训练的平均用时分别为667.15秒和633.08秒。
+
+\subsection{分支次序对照与评价指标}
+
+从KQA Pro训练部分按问题或程序相同的连通关系分组，排除与官方验证集重复的分组和此前使用的14,900组，再按固定散列次序选取两批新题。第一批128题含两个独立分支，分支合并涉及求交、求并、属性比较、关系查询和关系限定查询。逐题交换分支执行次序后，各节点结果与最终答案保持一致。模型在两支都已完成、尚未合并时接手。第二批128题由模型从问题起点自行求解。
+
+为考察模型面对实际偏离时的行为，另让四个模型分别接手第\ref{sec:dag-test}节中的371条真实失败历史。每个模型共处理627道不同问题，对应755个起点。四个模型合计生成3,020条轨迹。本文在Python 3.10.20环境中固定哈希种子20261003，逐条重放并核验结果。各组采用贪心解码，推理批大小为8。历史与接续共用24次调用额度，每轮最多生成192个token，接续阶段最多生成2,048个token。
+
+一次作答可以通过重复查询得到正确答案。为衡量模型能否直接沿用已有计算，本文在第\ref{sec:answer-expression}节的答案和表达式联合评价上加入调用次数条件。设$y_i$表示答案是否正确，$e_i$和$e_i^*$为提交结果与参考答案的有序依赖表达式，$c_i$为实际追加调用次数。评分时，对照式\eqref{eq:dag-bound}给出的最少追加调用数$L_{\min,i}$，在每个条件的$N$道题上计算三项联合达标率
+\begin{equation}
+  J=\frac{1}{N}\sum_{i=1}^{N}
+      y_i\,\mathbf{1}\{e_i=e_i^*\}\,\mathbf{1}\{c_i\leq L_{\min,i}\}.
+  \label{eq:reuse-joint}
+\end{equation}
+交接时可用的调用次数仍为24减去已有调用数，最少调用数只用于事后计分。未提交答案计零。各组取两个续训种子的$J$的平均值。本文预先选定逆序条件下两组的$J$之差作为主要比较。按问题成对重采样5,000次，每次保留同题的两个种子，计算95\%百分位区间。预先约定两个种子均呈正向差异且区间下界大于零时，判定逆序分支复用取得改善。普通答案准确率单独统计，便于分辨作答结果和计算路径的变化。
+
+\subsection{逆序分支的复用与调用节省}
+
+表\ref{tab:reuse-performance}显示，在两支按原序完成时，保序组与图复用组的三项联合达标率分别为86.72\%和88.28\%。交换次序后，保序组为8.20\%，图复用组为80.47\%。两个续训种子下，图复用组分别比保序组多达标84次和101次，平均高72.27个百分点，95\%区间为$[66.02,78.52]$个百分点。
+
+\begin{table}[htbp]
+\centering\small
+\caption{两种多步恢复监督的答案准确率与三项联合达标率}
+\label{tab:reuse-performance}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrlrrrr@{}}
+\toprule
+评价条件 & 题数 & 指标 & L（\%） & G（\%） & G减L & 差值95\%区间\\
+\midrule
+\ReuseEvaluationRows
+\bottomrule
+\end{tabular}\par\vspace{4pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize 差值与区间的单位为百分点，均由舍入前的结果计算。原序和逆序共享同一批问题。
+\end{minipage}
+\end{table}
+
+以逆序评价集的第一题为例，问题要求比较甲、乙两所大学的雇员人数。交接时，乙校对应句柄0，甲校对应句柄1。图\ref{fig:reverse-paths}列出实际执行路径。两个种子下，保序组均重新查询乙校，图复用组均直接按$(1,0)$的次序引用两校。两条路径返回同一正确答案。
+
+\begin{figure}[htbp]
+\centering\small
+\setlength{\fboxsep}{7pt}
+\fbox{\begin{minipage}{0.895\linewidth}
+\centering
+\textbf{给定历史}\qquad 查乙校得到句柄0\quad $\longrightarrow$\quad 查甲校得到句柄1\\[5pt]
+\begin{tabular}{@{}p{0.47\linewidth}@{\hspace{0.04\linewidth}}p{0.47\linewidth}@{}}
+\toprule
+\centering\textbf{保序组L} & \centering\arraybackslash\textbf{图复用组G}\\
+\midrule
+\centering 再查乙校，得到句柄2 & \centering\arraybackslash 直接沿用乙校的句柄0\\[3pt]
+\centering 比较$(1,2)$，结果存入句柄3 & \centering\arraybackslash 比较$(1,0)$，结果存入句柄2\\[3pt]
+\centering 提交句柄3 & \centering\arraybackslash 提交句柄2\\
+\midrule
+\centering 答对，追加3次调用 & \centering\arraybackslash 答对，追加2次调用\\
+\bottomrule
+\end{tabular}
+\end{minipage}}
+\caption{同一逆序交接状态下两种模型的查询路径}
+\label{fig:reverse-paths}
+\end{figure}
+
+图\ref{fig:reuse-nested}将每组256次逆序作答按三项标准逐层统计。保序组与图复用组分别答对243次和242次。其中，提交结果的依赖表达式与参考一致的有195次和213次，进一步达到最少调用数的有21次和206次。两组的差异主要集中在完成相同计算所用的步骤上。仅考虑答案正确且调用数不超过同一阈值时，两组分别有64次和233次达标。
+
+\begin{figure}[htbp]
+\centering\small
+\setlength{\fboxsep}{0pt}
+\setlength{\fboxrule}{0.6pt}
+\newcommand{\ReuseBarL}[1]{\makebox[6.4cm][l]{\fbox{\rule{0pt}{4.8pt}\hspace{\dimexpr 6.4cm*#1/256-1.2pt\relax}}}}
+\newcommand{\ReuseBarG}[1]{\makebox[6.4cm][l]{\rule{\dimexpr 6.4cm*#1/256\relax}{6pt}}}
+\begin{tabular}{@{}lllr@{}}
+\toprule
+依次加入的条件 & 组别 & \makebox[6.4cm][s]{\makebox[0pt]{0}\hfill\makebox[0pt]{64}\hfill\makebox[0pt]{128}\hfill\makebox[0pt]{192}\hfill\makebox[0pt]{256}} & 次数\\
+\midrule
+\ReuseNestedRows
+\bottomrule
+\end{tabular}
+\caption{逆序作答中逐层满足答案、依赖与调用条件的次数（每组256次）}
+\label{fig:reuse-nested}
+\end{figure}
+
+表\ref{tab:reuse-calls}给出了实际调用情况。逆序条件下，追加调用从1,105次降至949次，平均每次作答减少0.61次，差值的95\%区间为$[-1.00,-0.22]$次。进一步对双方均答对的236次配对进行事后分析。图复用组在166次配对中调用更少，保序组在5次配对中调用更少，另65次相同。两组在这些配对中的调用总量相差163次，保序组为864次，图复用组为701次，节省18.87\%。
+
+\begin{table}[htbp]
+\centering\small
+\caption{交接后每次作答的平均调用数与发生重算的作答次数}
+\label{tab:reuse-calls}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & 每组 & \multicolumn{2}{c}{平均追加调用} & \multicolumn{2}{c}{平均无效调用} & \multicolumn{2}{c}{发生重算}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+评价条件 & 作答次数 & L & G & L & G & L & G\\
+\midrule
+\ReuseUsageRows
+\bottomrule
+\end{tabular}\par\vspace{4pt}
+\begin{minipage}{0.95\linewidth}
+\footnotesize 每题在两个续训种子下各作答一次。从头问答没有预先交给模型的结果，全部调用均从第一步计起。
+\end{minipage}
+\end{table}
+
+\begingroup
+\clubpenalty=10000
+为直接观察模型使用已有结果的方式，本文沿保存的轨迹统计重算行为。若接续中的一次成功查询与交接前某次查询具有相同的函数、字面参数和递归有序输入，就将本次作答计为发生重算。逆序条件下，保序组有186次作答发生重算，图复用组有6次。两组无效调用分别有5次和53次，集中在3次和5次作答中。\par
+\endgroup
+
+\subsection{真实失败历史与从头问答的表现}
+
+在371条真实失败历史上，两组各作答742次。发生重算的作答由427次降至349次，比例由57.55\%降至47.04\%。按题配对的事后分析得到差值为$-10.51$个百分点，95\%区间为$[-14.02,-7.01]$。无效调用从1,038次降至735次。保序组与图复用组分别答对266次和267次，答案准确率相差0.13个百分点。
+
+进一步观察第\ref{sec:dag-test}节中图复用目标比保序目标更短的36道题。两组各有72次作答，发生重算的作答从47次降至32次，三项达标次数从6次增至8次，答对次数从22次变为17次。对于这些真实偏离，识别已完成的计算后，模型还需要选对其余操作，才能形成正确答案。
+
+在另外128道从头问答题上，保序组和图复用组各作答256次，分别答对212次和206次，平均准确率分别为82.81\%和80.47\%。两个种子的差值方向一致，平均差值为$-2.34$个百分点，95\%区间为$[-6.25,1.56]$个百分点。结合原序与逆序的对照，图复用监督的优势集中在两个独立分支均已完成、执行次序与参考不同的接续任务上。

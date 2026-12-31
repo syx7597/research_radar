@@ -1,6 +1,6 @@
 % XeLaTeX chapter fragment. Dependencies: ctexbook/ctexrep, amsmath, amssymb,
 % booktabs, graphicx. Load generated_tables.tex once before these chapters.
-\chapter{依赖一致的恢复监督方法}
+\chapter{基于执行反馈的恢复监督与依赖图复用}
 \label{chap:execution-feedback}
 
 \section{研究问题与总体思路}
@@ -11,7 +11,7 @@
 
 本文利用训练题的参考程序为实际偏离状态生成接续目标。以模型已经取得的结果为起点，构造器先找出实际轨迹与参考程序共有的成功步骤，保留此后第一次分歧及其反馈，再根据当前结果编号调整后续动作。每一步都由执行器检验，正确的后续动作构成学习目标。
 
-单次分歧主要改变结果编号和模型看到的上下文。本文将这些状态用于配对续训，比较普通续训、真实分歧和重复动作三组模型。若继续保留多步执行，历史中还可能出现另一条已完成的查询分支。第\ref{sec:dag-reuse}节进一步给出复用这些结果的离线构造方法。
+本章先研究一次分歧使结果编号发生变化的情形，说明如何从相同的成功前缀构造训练配对。再把结果匹配扩展到多步历史，利用依赖图找回提前完成的分支。两种方法共享执行器和监督形式，区别在于如何判定一项计算是否已经完成。
 
 \section{执行环境与任务定义}
 
@@ -121,35 +121,35 @@ $\downarrow$\\[0.4em]
 
 以训练样本\texttt{train:8993}为例。问题给定文件名\texttt{Cs-jablko.ogg}，要求判断该文件是否为披萨中某种食材的葡萄牙语发音。初始模型先查找披萨，沿组成关系取得奶酪，再筛选食材概念。接着它查询指定音频的语言限定，得到空值，最终耗尽24次调用。恢复目标从奶酪这一有效结果继续，先按葡萄牙语条件取得音频，再比较两个文件名。
 
-该样本按固定哈希顺序从已有训练配对中选取。表\ref{tab:recovery-example}列出 C 的完整动作顺序、核心观察与监督位置。表中调用和句柄从零计数，训练输入保留了工具返回的完整提示与结果。
+该样本按固定哈希顺序从已有训练配对中选取。表\ref{tab:recovery-example}列出 C 的完整动作顺序、核心观察与监督位置。表中动作从1计数，结果句柄从0计数。训练输入保留实际调用文本和模型可见的反馈。
 
 \begin{longtable}{@{}p{0.08\linewidth}p{0.51\linewidth}p{0.22\linewidth}p{0.09\linewidth}@{}}
 \caption{实际恢复样本的动作、结果与监督位置}\label{tab:recovery-example}\\
 \toprule
-调用 & 操作及输入 & 实际结果 & 监督\\
+动作 & 操作及输入 & 实际结果 & 监督\\
 \midrule
 \endfirsthead
 \toprule
-调用 & 操作及输入 & 实际结果 & 监督\\
+动作 & 操作及输入 & 实际结果 & 监督\\
 \midrule
 \endhead
-0 & Find：pizza & 句柄 0，披萨实体 & 否\\
-1 & Relate：has part，forward，依赖 [0] & 句柄 1，cheese & 否\\
-2 & FilterConcept：food ingredient，依赖 [1] & 句柄 2，cheese & 否\\
-3 & QueryAttrQualifier：pronunciation audio，Cs-jablko.ogg，language of work or name，依赖 [2] & 句柄 3，空值；真实分歧 & 否\\
-4 & QueryAttrUnderCondition：pronunciation audio，language of work or name，Portuguese，依赖 [2] & 句柄 4，Pt-queijo.ogg & 是\\
-5 & VerifyStr：Cs-jablko.ogg，依赖 [4] & 句柄 5，no & 是\\
-6 & finish：answer\_handle = 5 & 提交 no & 是\\
+1 & Find：pizza & 句柄 0，披萨实体 & 否\\
+2 & Relate：has part，forward，依赖 [0] & 句柄 1，cheese & 否\\
+3 & FilterConcept：food ingredient，依赖 [1] & 句柄 2，cheese & 否\\
+4 & QueryAttrQualifier：pronunciation audio，Cs-jablko.ogg，language of work or name，依赖 [2] & 句柄 3，空值（分歧） & 否\\
+5 & QueryAttrUnderCondition：pronunciation audio，language of work or name，Portuguese，依赖 [2] & 句柄 4，Pt-queijo.ogg & 是\\
+6 & VerifyStr：Cs-jablko.ogg，依赖 [4] & 句柄 5，no & 是\\
+7 & finish：answer\_handle = 5 & 提交 no & 是\\
 结束 & Done.（训练结束文本） & 无新增句柄 & 是\\
 \bottomrule
 \end{longtable}
 
-A 中没有调用 3 的分歧动作，条件查询和字符串核验分别产生句柄 3、4，并提交句柄 4。C 中相应映射为
+A从前三步直接进入参考后缀，条件查询和字符串核验分别产生句柄 3、4，并提交句柄 4。C 中相应映射为
 \begin{equation}
   0\mapsto0,\quad1\mapsto1,\quad2\mapsto2,\quad
   3\mapsto4,\quad4\mapsto5.
 \end{equation}
-条件查询继续引用有效食材句柄 2；字符串核验的依赖从 3 改为 4，最终答案句柄从 4 改为 5。分歧动作及其空值反馈保留为上下文，模型的训练目标集中在之后的条件查询、比较和提交操作。这个例子展示了依赖重映射如何把真实偏离状态与参考求解路径连接起来。
+条件查询继续引用有效食材句柄 2。字符串核验的依赖从 3 改为 4，最终答案句柄从 4 改为 5。分歧动作及其空值反馈保留为上下文，模型的训练目标集中在之后的条件查询、比较和提交操作。这个例子展示了依赖重映射如何把真实偏离状态与参考求解路径连接起来。
 
 \subsection{配对数据构成}
 
@@ -200,7 +200,7 @@ A 中没有调用 3 的分歧动作，条件查询和字符串核验分别产生
 
 418对样本中，414对可执行分歧均经重复动作替换和回放，其中1对的实际分歧恰好与重复操作相同。实际改变的413对对应3,246条配对记录。E沿用C的题目、出现次数、记录顺序和目标上限。重新分词后，5,772条记录参与损失的目标token序列逐条相同，每个种子均监督788,534个token。E的输入总量为9,674,986个token，比C多1.62\%。由此，两组在编号变化和后续学习目标相同的条件下，接触不同的历史动作及执行反馈。
 
-\section{模型训练与推理流程}
+\section{单次分歧恢复模型的训练与推理}
 
 \subsection{参数高效训练}
 
@@ -212,7 +212,7 @@ LoRA 秩为 $16$，缩放参数为 $32$，dropout 为 $0.05$，作用于实现�
 
 \begin{table}[htbp]
 \centering
-\caption{恢复轨迹续训与分步推理设置}
+\caption{单次分歧恢复实验的续训与推理设置}
 \label{tab:method-settings}
 \begin{tabular}{ll}
 \toprule
@@ -241,4 +241,4 @@ LoRA 参数 & 秩 16，缩放 32，dropout 0.05\\
 
 \section{本章小结}
 
-本文从真实分歧构造418个配对，通过控制训练历史与监督量比较模型效果。多步历史的依赖图复用则利用已经完成的独立分支，缩短后续目标。
+单次恢复监督通过结果编号映射保持后续操作的输入一致。依赖图复用通过表达式与执行结果匹配识别跨序完成的分支。两种方法都在真实执行器中核验后续操作，将选择已有结果的过程落实为模型能够学习的动作序列。下一章分别检验恢复准确率、构造成本和模型实际的复用行为。

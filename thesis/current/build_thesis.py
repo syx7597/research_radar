@@ -16,7 +16,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 ENTRY = HERE / "main.tex"
-EXPORTS = ("export_evidence.py", "data_export.py", "domain_export.py", "coverage_export.py", "offline_export.py", "composition_export.py", "local_analysis_export.py")
+EXPORTS = ("export_evidence.py", "data_export.py", "domain_export.py", "coverage_export.py", "offline_export.py", "composition_export.py", "local_analysis_export.py", "multistep_export.py")
 
 
 def sha(path):

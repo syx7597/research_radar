@@ -1,25 +1,25 @@
 \chapter*{摘\quad 要}
 \addcontentsline{toc}{chapter}{摘要}
 
-在多步知识图谱问答中，执行器为每次成功查询分配结果编号。一次额外查询就能使后续结果的编号顺延，沿用原编号可能引用错误的对象。本文研究小语言模型如何利用执行反馈继续求解，以及如何复用已经完成的查询分支。
+在多步知识图谱问答中，小语言模型需要根据工具返回的中间结果继续查询。额外操作会使后续结果的编号顺延，独立分支也可能提前完成。本文研究如何利用执行反馈选对后续操作的输入，并减少对已有结果的重复计算。
 
-本文提出依赖一致的恢复监督方法。训练时保留失败轨迹中首次偏离参考程序的操作及反馈，将参考依赖映射到实际结果，逐步核验后续操作，构造418对样本。模型独立作答时仅依据问题、工具说明和执行历史生成动作。在KQA Pro训练集划出的2,000道留出题上，使用LoRA续训Qwen2.5-3B-Instruct，两个种子的平均准确率由普通续训的78.75\%提高至83.50\%。另取280道可接续的失败题，从相同偏离状态继续求解，监督目标相同的重复动作组和恢复组分别答对9.46\%和39.46\%，相差30.00个百分点。进一步要求答案依赖表达式与参考一致时，两组仍相差26.96个百分点。
+本文提出依赖一致的恢复监督方法。保留失败轨迹中首次偏离参考程序的操作与反馈，将后续依赖映射到实际结果，逐步重放并核验答案。据此构造418对训练样本，采用LoRA续训Qwen2.5-3B-Instruct。在KQA Pro训练集划出的2,000道留出题上，两个种子的平均准确率由普通续训的78.75\%提高至83.50\%。另取280道可接续的失败题，从相同偏离状态继续求解，恢复组的准确率比学习相同目标的重复动作组高30.00个百分点。
 
-针对多步历史，本文通过依赖图匹配复用已有结果，仅补齐缺失节点。在371个交接状态上，离线构造目标的追加调用从按序找回的2,017次降至1,762次，减少12.64\%。与允许跳步的保序匹配相比，图复用再节省2.27\%，全部来自多输入程序。
+面向多步历史，本文提出依赖图复用方法。通过匹配计算表达式和执行结果，只补齐缺失节点。在371条真实失败历史上，构造恢复目标比按序找回少用12.64\%的调用。进一步以允许跳步的保序匹配为对照开展配对训练。在128道分支逆序题上，答案正确、依赖表达式一致且达到最少调用数的比例由8.20\%升至80.47\%，实际追加调用减少14.12\%。两组答案准确率分别为94.92\%和94.53\%。在真实失败历史上，重复执行已有查询的作答比例降低10.51个百分点。
 
-在96道雷达资料阅读题上，按部件和条件组织参数使正文正确数由73增至80。自主查询在真实开发题上未能答对。对照训练与开发程序发现，真实开发的28次记录查询均需部件筛选，而合成训练的672次查询均缺少该操作。
+在96道雷达资料阅读题上，按部件和工况组织参数使正文正确数由73增至80，参数错绑由17题降至11题。
 
 \noindent\textbf{关键词：}知识图谱问答；执行反馈；恢复监督；依赖图复用；小语言模型
 
 \chapter*{Abstract}
 \addcontentsline{toc}{chapter}{Abstract}
 
-An extra query can shift the indices of later results, leading a model to use the wrong inputs. We study how execution feedback helps small language models resume graph queries and reuse completed branches.
+An extra successful query shifts later result indices in multi-step knowledge graph question answering. Independent branches may also finish out of order. We study how small language models use execution feedback to choose inputs and avoid redundant queries.
 
-We construct 418 training pairs by retaining the first divergent action and its observation, remapping dependencies from the reference program and checking each subsequent step by replay. At inference, the model acts on the question, tool instructions and its own execution history. With LoRA fine-tuning of Qwen2.5-3B-Instruct, mean accuracy across two seeds rises from 78.75\% to 83.50\% on 2,000 questions held out from the KQA Pro training split. On 280 eligible failures from a separate pool, the repeated-action control and the recovery model resume from identical states and achieve 9.46\% and 39.46\% accuracy, respectively. Both groups receive identical training targets. The 30.00-point gap remains at 26.96 points when correct answers must also match the reference dependency expression.
+We construct recovery targets by retaining the first divergent action and its observation from a failed trajectory, remapping reference dependencies to available results and verifying the continuation by replay. With 418 paired examples and LoRA fine-tuning of Qwen2.5-3B-Instruct, mean accuracy rises from 78.75\% to 83.50\% on 2,000 questions held out from the KQA Pro training split. On 280 separate failures, recovery supervision outperforms a repeated-action control with identical targets by 30.00 percentage points from the same divergent states.
 
-For longer histories, dependency-graph reuse computes only missing nodes. On 371 handoff states, constructing recovery targets offline requires 1,762 calls, down 12.64\% from 2,017 with ordered prefix matching. Compared with order-preserving matching with gaps, it saves 2.27\% of calls, all on multi-input programs.
+For longer histories, we match dependency expressions and execution results to reuse completed branches. On 371 failure histories, constructing targets takes 12.64\% fewer calls than ordered prefix matching. We then train paired models using order-preserving matching with gaps or graph reuse. On 128 questions with reversed branch order, the share of responses that answer correctly, match the reference expression and attain the minimum call count rises from 8.20\% to 80.47\%. Calls fall by 14.12\%, with answer accuracies of 94.92\% and 94.53\%, respectively. On failure histories, the rate of responses with repeated queries falls from 57.55\% to 47.04\%.
 
-Grouping radar specifications by component and condition increases correct answers from 73 to 80 on 96 reading questions. Autonomous queries yield no correct answers on real development questions. All 28 real development scans require a component filter, absent from all 672 synthetic training scans. This identifies a gap in training coverage.
+On 96 radar specification questions, grouping values by component and operating condition increases correct responses from 73 to 80 and reduces misattributions from 17 to 11.
 
 \noindent\textbf{Keywords:} knowledge graph question answering, execution feedback, recovery supervision, dependency-graph reuse, small language models

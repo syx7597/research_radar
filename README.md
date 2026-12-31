@@ -1,6 +1,6 @@
 # 小模型知识问答恢复监督与有限雷达应用
 
-**最新研究稿**　[90页论文、成果摘要与答辩准备](thesis/revisions/20261230_advisor/README.md)已根据[导师视角审阅意见](thesis/revisions/20261230_advisor/导师视角审阅与修改记录.md)修订。新增[12,000条完整问答轨迹的复核](results/agent_feedback/free_path_review_20261230/README.md)，并在第五章区分雷达资料阅读、自主查询和给定历史接续。另见[雷达交叉核验](results/radar_domain/cross_review_20261230/README.md)、[开题v8](thesis/proposal/README.md)与[后续安排](docs/ROADMAP.md)。
+**最新研究稿**　[97页论文、成果摘要与答辩准备](thesis/revisions/20261231_reuse/README.md)已整合多步依赖图复用配对训练。论文围绕两项方法展开，先利用执行反馈恢复正确的结果引用，再让模型学习复用已完成的分支。另见[研究主线](docs/THESIS_MAINLINE_20261107.md)、[雷达交叉核验](results/radar_domain/cross_review_20261230/README.md)和[后续安排](docs/ROADMAP.md)。
 
 **新增实验已完成**　[多步依赖图复用配对训练](results/agent_feedback/dag_training_20261230/REPORT.md)在分支逆序条件下减少14.12%的追加调用。两组普通答案准确率相近，真实失败条件下未观察到可靠的准确率改善。
 
