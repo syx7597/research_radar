@@ -2,7 +2,7 @@
 
 **最新研究稿**　[90页论文、成果摘要与答辩准备](thesis/revisions/20261230_advisor/README.md)已根据[导师视角审阅意见](thesis/revisions/20261230_advisor/导师视角审阅与修改记录.md)修订。新增[12,000条完整问答轨迹的复核](results/agent_feedback/free_path_review_20261230/README.md)，并在第五章区分雷达资料阅读、自主查询和给定历史接续。另见[雷达交叉核验](results/radar_domain/cross_review_20261230/README.md)、[开题v8](thesis/proposal/README.md)与[后续安排](docs/ROADMAP.md)。
 
-**新增实验**　[多步依赖图复用配对训练](results/agent_feedback/dag_training_20261230/README.md)已启动。用同一恢复模型分别学习图复用与跳步保序匹配的完整接续目标。主结果为交换分支顺序后能否在最少调用内按参考依赖答对。
+**新增实验已完成**　[多步依赖图复用配对训练](results/agent_feedback/dag_training_20261230/REPORT.md)在分支逆序条件下减少14.12%的追加调用。两组普通答案准确率相近，真实失败条件下未观察到可靠的准确率改善。
 
 以下日期段落保留前期成果与安排。
 

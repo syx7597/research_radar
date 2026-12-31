@@ -1,0 +1,324 @@
+{
+  "kind": "Post hoc. Per question, two paired seeds. No new model runs. No multiplicity adjustment.",
+  "repeat_definition": "Successful step after handoff with an identical ordered expression to any pre-handoff step. Count each observation at most once for any_prefix_recomputed.",
+  "groups": {
+    "reverse": {
+      "questions": 128,
+      "observations": 256,
+      "totals": {
+        "G": {
+          "correct": 242,
+          "primary": 206,
+          "correct_expression": 213,
+          "continuation_calls": 949,
+          "correct_within_calls": 233,
+          "any_prefix_recomputed": 6,
+          "prefix_steps_recomputed": 17,
+          "invalid_calls": 53
+        },
+        "L": {
+          "correct": 243,
+          "correct_expression": 195,
+          "continuation_calls": 1105,
+          "any_prefix_recomputed": 186,
+          "prefix_steps_recomputed": 211,
+          "invalid_calls": 5,
+          "correct_within_calls": 64,
+          "primary": 21
+        }
+      },
+      "both_correct": {
+        "n": 236,
+        "G_shorter": 166,
+        "tie": 65,
+        "L_shorter": 5,
+        "G_minus_L_calls": -163,
+        "calls": {
+          "G": 701,
+          "L": 864
+        }
+      },
+      "exploratory_paired_contrasts": {
+        "any_prefix_recomputed": {
+          "delta_pp": -70.3125,
+          "ci95_pp": [
+            -76.953125,
+            -63.671875
+          ]
+        }
+      }
+    },
+    "normal": {
+      "questions": 128,
+      "observations": 256,
+      "totals": {
+        "G": {
+          "correct": 248,
+          "primary": 226,
+          "correct_expression": 232,
+          "continuation_calls": 840,
+          "correct_within_calls": 239,
+          "invalid_calls": 13,
+          "any_prefix_recomputed": 2,
+          "prefix_steps_recomputed": 7
+        },
+        "L": {
+          "correct": 247,
+          "primary": 222,
+          "correct_expression": 229,
+          "continuation_calls": 873,
+          "correct_within_calls": 226,
+          "any_prefix_recomputed": 19,
+          "prefix_steps_recomputed": 42,
+          "invalid_calls": 4
+        }
+      },
+      "both_correct": {
+        "n": 243,
+        "G_shorter": 18,
+        "tie": 219,
+        "L_shorter": 6,
+        "G_minus_L_calls": -26,
+        "calls": {
+          "G": 735,
+          "L": 761
+        }
+      },
+      "exploratory_paired_contrasts": {
+        "any_prefix_recomputed": {
+          "delta_pp": -6.640625,
+          "ci95_pp": [
+            -10.9375,
+            -2.734375
+          ]
+        }
+      }
+    },
+    "free": {
+      "questions": 128,
+      "observations": 256,
+      "totals": {
+        "G": {
+          "correct": 206,
+          "correct_expression": 175,
+          "continuation_calls": 2349,
+          "primary": 145,
+          "correct_within_calls": 160,
+          "invalid_calls": 104,
+          "any_prefix_recomputed": 0,
+          "prefix_steps_recomputed": 0
+        },
+        "L": {
+          "continuation_calls": 2230,
+          "invalid_calls": 46,
+          "correct": 212,
+          "primary": 145,
+          "correct_expression": 172,
+          "correct_within_calls": 167,
+          "any_prefix_recomputed": 0,
+          "prefix_steps_recomputed": 0
+        }
+      },
+      "both_correct": {
+        "n": 196,
+        "G_shorter": 13,
+        "tie": 168,
+        "L_shorter": 15,
+        "G_minus_L_calls": -8,
+        "calls": {
+          "G": 1246,
+          "L": 1254
+        }
+      },
+      "exploratory_paired_contrasts": {
+        "any_prefix_recomputed": {
+          "delta_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "natural": {
+      "questions": 371,
+      "observations": 742,
+      "totals": {
+        "G": {
+          "continuation_calls": 8425,
+          "any_prefix_recomputed": 349,
+          "prefix_steps_recomputed": 1805,
+          "correct": 267,
+          "correct_expression": 145,
+          "primary": 93,
+          "correct_within_calls": 153,
+          "invalid_calls": 735
+        },
+        "L": {
+          "continuation_calls": 8612,
+          "any_prefix_recomputed": 427,
+          "prefix_steps_recomputed": 2025,
+          "correct": 266,
+          "correct_within_calls": 139,
+          "primary": 80,
+          "correct_expression": 146,
+          "invalid_calls": 1038
+        }
+      },
+      "both_correct": {
+        "n": 196,
+        "G_shorter": 40,
+        "tie": 121,
+        "L_shorter": 35,
+        "G_minus_L_calls": -17,
+        "calls": {
+          "G": 1011,
+          "L": 1028
+        }
+      },
+      "exploratory_paired_contrasts": {
+        "any_prefix_recomputed": {
+          "delta_pp": -10.512129380053908,
+          "ci95_pp": [
+            -14.016172506738544,
+            -7.008086253369272
+          ]
+        }
+      }
+    },
+    "natural_shorter": {
+      "questions": 36,
+      "observations": 72,
+      "totals": {
+        "G": {
+          "continuation_calls": 790,
+          "correct": 17,
+          "primary": 8,
+          "correct_expression": 11,
+          "correct_within_calls": 9,
+          "any_prefix_recomputed": 32,
+          "prefix_steps_recomputed": 181,
+          "invalid_calls": 53
+        },
+        "L": {
+          "correct": 22,
+          "correct_expression": 14,
+          "continuation_calls": 819,
+          "any_prefix_recomputed": 47,
+          "prefix_steps_recomputed": 238,
+          "primary": 6,
+          "correct_within_calls": 11,
+          "invalid_calls": 87
+        }
+      },
+      "both_correct": {
+        "n": 12,
+        "G_shorter": 2,
+        "tie": 7,
+        "L_shorter": 3,
+        "G_minus_L_calls": 5,
+        "calls": {
+          "G": 51,
+          "L": 46
+        }
+      },
+      "exploratory_paired_contrasts": {
+        "primary": {
+          "delta_pp": 2.7777777777777777,
+          "ci95_pp": [
+            -2.7777777777777777,
+            8.333333333333332
+          ]
+        },
+        "correct": {
+          "delta_pp": -6.944444444444445,
+          "ci95_pp": [
+            -18.055555555555554,
+            4.166666666666666
+          ]
+        },
+        "continuation_calls": {
+          "delta_mean": -0.40277777777777773,
+          "ci95_mean": [
+            -1.8888888888888888,
+            0.9031249999999948
+          ]
+        },
+        "any_prefix_recomputed": {
+          "delta_pp": -20.833333333333332,
+          "ci95_pp": [
+            -34.72222222222222,
+            -6.944444444444445
+          ]
+        }
+      }
+    },
+    "natural_tied": {
+      "questions": 335,
+      "observations": 670,
+      "totals": {
+        "G": {
+          "continuation_calls": 7635,
+          "any_prefix_recomputed": 317,
+          "prefix_steps_recomputed": 1624,
+          "correct": 250,
+          "correct_expression": 134,
+          "primary": 85,
+          "correct_within_calls": 144,
+          "invalid_calls": 682
+        },
+        "L": {
+          "continuation_calls": 7793,
+          "any_prefix_recomputed": 380,
+          "prefix_steps_recomputed": 1787,
+          "correct": 244,
+          "correct_within_calls": 128,
+          "primary": 74,
+          "correct_expression": 132,
+          "invalid_calls": 951
+        }
+      },
+      "both_correct": {
+        "n": 184,
+        "G_shorter": 38,
+        "tie": 114,
+        "L_shorter": 32,
+        "G_minus_L_calls": -22,
+        "calls": {
+          "G": 960,
+          "L": 982
+        }
+      },
+      "exploratory_paired_contrasts": {
+        "primary": {
+          "delta_pp": 1.6417910447761193,
+          "ci95_pp": [
+            -0.4477611940298507,
+            3.731343283582089
+          ]
+        },
+        "correct": {
+          "delta_pp": 0.8955223880597014,
+          "ci95_pp": [
+            -2.5373134328358207,
+            4.17910447761194
+          ]
+        },
+        "continuation_calls": {
+          "delta_mean": -0.23582089552238805,
+          "ci95_mean": [
+            -0.6149626865671642,
+            0.15227611940298452
+          ]
+        },
+        "any_prefix_recomputed": {
+          "delta_pp": -9.402985074626866,
+          "ci95_pp": [
+            -12.985074626865671,
+            -5.820895522388059
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,820 @@
+{
+  "meets_controlled_reuse_criterion": true,
+  "primary": "G_vs_L reverse primary",
+  "results": {
+    "G_vs_L": {
+      "first": "G",
+      "second": "L",
+      "groups": {
+        "reverse": {
+          "questions": 128,
+          "metrics": {
+            "primary": {
+              "rates": {
+                "G": 0.8046875,
+                "L": 0.08203125
+              },
+              "first_minus_second": {
+                "delta_pp": 72.265625,
+                "ci95_pp": [
+                  66.015625,
+                  78.515625
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 84,
+                  "ties": 44,
+                  "losses": 0,
+                  "delta_pp": 65.625
+                },
+                "20261004": {
+                  "wins": 101,
+                  "ties": 27,
+                  "losses": 0,
+                  "delta_pp": 78.90625
+                }
+              }
+            },
+            "correct": {
+              "rates": {
+                "G": 0.9453125,
+                "L": 0.94921875
+              },
+              "first_minus_second": {
+                "delta_pp": -0.390625,
+                "ci95_pp": [
+                  -2.734375,
+                  1.953125
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 4,
+                  "ties": 120,
+                  "losses": 4,
+                  "delta_pp": 0.0
+                },
+                "20261004": {
+                  "wins": 2,
+                  "ties": 123,
+                  "losses": 3,
+                  "delta_pp": -0.78125
+                }
+              }
+            },
+            "correct_expression": {
+              "rates": {
+                "G": 0.83203125,
+                "L": 0.76171875
+              },
+              "first_minus_second": {
+                "delta_pp": 7.03125,
+                "ci95_pp": [
+                  2.34375,
+                  11.71875
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 10,
+                  "ties": 112,
+                  "losses": 6,
+                  "delta_pp": 3.125
+                },
+                "20261004": {
+                  "wins": 17,
+                  "ties": 108,
+                  "losses": 3,
+                  "delta_pp": 10.9375
+                }
+              }
+            },
+            "finished": {
+              "rates": {
+                "G": 0.9609375,
+                "L": 0.9765625
+              },
+              "first_minus_second": {
+                "delta_pp": -1.5625,
+                "ci95_pp": [
+                  -3.90625,
+                  0.78125
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 1,
+                  "ties": 123,
+                  "losses": 4,
+                  "delta_pp": -2.34375
+                },
+                "20261004": {
+                  "wins": 2,
+                  "ties": 123,
+                  "losses": 3,
+                  "delta_pp": -0.78125
+                }
+              }
+            },
+            "correct_reuse": {
+              "rates": {
+                "G": 0.9453125,
+                "L": 0.94921875
+              },
+              "first_minus_second": {
+                "delta_pp": -0.390625,
+                "ci95_pp": [
+                  -2.734375,
+                  1.953125
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 4,
+                  "ties": 120,
+                  "losses": 4,
+                  "delta_pp": 0.0
+                },
+                "20261004": {
+                  "wins": 2,
+                  "ties": 123,
+                  "losses": 3,
+                  "delta_pp": -0.78125
+                }
+              }
+            },
+            "continuation_calls": {
+              "means": {
+                "G": 3.70703125,
+                "L": 4.31640625
+              },
+              "first_minus_second": {
+                "delta_mean": -0.609375,
+                "ci95_mean": [
+                  -1.00400390625,
+                  -0.21875
+                ]
+              }
+            },
+            "invalid_calls": {
+              "means": {
+                "G": 0.20703125,
+                "L": 0.01953125
+              },
+              "first_minus_second": {
+                "delta_mean": 0.1875,
+                "ci95_mean": [
+                  0.0,
+                  0.453125
+                ]
+              }
+            },
+            "total_tokens": {
+              "means": {
+                "G": 6556.24609375,
+                "L": 7470.765625
+              },
+              "first_minus_second": {
+                "delta_mean": -914.51953125,
+                "ci95_mean": [
+                  -1906.2533203125,
+                  66.79423828124953
+                ]
+              }
+            }
+          }
+        },
+        "normal": {
+          "questions": 128,
+          "metrics": {
+            "primary": {
+              "rates": {
+                "G": 0.8828125,
+                "L": 0.8671875
+              },
+              "first_minus_second": {
+                "delta_pp": 1.5625,
+                "ci95_pp": [
+                  -1.953125,
+                  5.46875
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 9,
+                  "ties": 115,
+                  "losses": 4,
+                  "delta_pp": 3.90625
+                },
+                "20261004": {
+                  "wins": 5,
+                  "ties": 117,
+                  "losses": 6,
+                  "delta_pp": -0.78125
+                }
+              }
+            },
+            "correct": {
+              "rates": {
+                "G": 0.96875,
+                "L": 0.96484375
+              },
+              "first_minus_second": {
+                "delta_pp": 0.390625,
+                "ci95_pp": [
+                  -1.5625,
+                  2.34375
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 3,
+                  "ties": 123,
+                  "losses": 2,
+                  "delta_pp": 0.78125
+                },
+                "20261004": {
+                  "wins": 2,
+                  "ties": 124,
+                  "losses": 2,
+                  "delta_pp": 0.0
+                }
+              }
+            },
+            "correct_expression": {
+              "rates": {
+                "G": 0.90625,
+                "L": 0.89453125
+              },
+              "first_minus_second": {
+                "delta_pp": 1.171875,
+                "ci95_pp": [
+                  -2.34375,
+                  4.6875
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 9,
+                  "ties": 115,
+                  "losses": 4,
+                  "delta_pp": 3.90625
+                },
+                "20261004": {
+                  "wins": 3,
+                  "ties": 120,
+                  "losses": 5,
+                  "delta_pp": -1.5625
+                }
+              }
+            },
+            "finished": {
+              "rates": {
+                "G": 0.98828125,
+                "L": 0.98828125
+              },
+              "first_minus_second": {
+                "delta_pp": 0.0,
+                "ci95_pp": [
+                  -1.953125,
+                  1.953125
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 1,
+                  "ties": 125,
+                  "losses": 2,
+                  "delta_pp": -0.78125
+                },
+                "20261004": {
+                  "wins": 2,
+                  "ties": 125,
+                  "losses": 1,
+                  "delta_pp": 0.78125
+                }
+              }
+            },
+            "correct_reuse": {
+              "rates": {
+                "G": 0.96875,
+                "L": 0.9609375
+              },
+              "first_minus_second": {
+                "delta_pp": 0.78125,
+                "ci95_pp": [
+                  -1.5625,
+                  3.515625
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 4,
+                  "ties": 122,
+                  "losses": 2,
+                  "delta_pp": 1.5625
+                },
+                "20261004": {
+                  "wins": 2,
+                  "ties": 124,
+                  "losses": 2,
+                  "delta_pp": 0.0
+                }
+              }
+            },
+            "continuation_calls": {
+              "means": {
+                "G": 3.28125,
+                "L": 3.41015625
+              },
+              "first_minus_second": {
+                "delta_mean": -0.12890625,
+                "ci95_mean": [
+                  -0.48046875,
+                  0.203125
+                ]
+              }
+            },
+            "invalid_calls": {
+              "means": {
+                "G": 0.05078125,
+                "L": 0.015625
+              },
+              "first_minus_second": {
+                "delta_mean": 0.03515625,
+                "ci95_mean": [
+                  -0.02734375,
+                  0.12890625
+                ]
+              }
+            },
+            "total_tokens": {
+              "means": {
+                "G": 5387.875,
+                "L": 5579.6484375
+              },
+              "first_minus_second": {
+                "delta_mean": -191.7734375,
+                "ci95_mean": [
+                  -1049.52529296875,
+                  651.5262695312495
+                ]
+              }
+            }
+          }
+        },
+        "free": {
+          "questions": 128,
+          "metrics": {
+            "primary": {
+              "rates": {
+                "G": 0.56640625,
+                "L": 0.56640625
+              },
+              "first_minus_second": {
+                "delta_pp": 0.0,
+                "ci95_pp": [
+                  -4.296875,
+                  4.296875
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 7,
+                  "ties": 117,
+                  "losses": 4,
+                  "delta_pp": 2.34375
+                },
+                "20261004": {
+                  "wins": 5,
+                  "ties": 115,
+                  "losses": 8,
+                  "delta_pp": -2.34375
+                }
+              }
+            },
+            "correct": {
+              "rates": {
+                "G": 0.8046875,
+                "L": 0.828125
+              },
+              "first_minus_second": {
+                "delta_pp": -2.34375,
+                "ci95_pp": [
+                  -6.25,
+                  1.5625
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 5,
+                  "ties": 114,
+                  "losses": 9,
+                  "delta_pp": -3.125
+                },
+                "20261004": {
+                  "wins": 5,
+                  "ties": 116,
+                  "losses": 7,
+                  "delta_pp": -1.5625
+                }
+              }
+            },
+            "correct_expression": {
+              "rates": {
+                "G": 0.68359375,
+                "L": 0.671875
+              },
+              "first_minus_second": {
+                "delta_pp": 1.171875,
+                "ci95_pp": [
+                  -2.734375,
+                  5.078125
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 7,
+                  "ties": 119,
+                  "losses": 2,
+                  "delta_pp": 3.90625
+                },
+                "20261004": {
+                  "wins": 7,
+                  "ties": 112,
+                  "losses": 9,
+                  "delta_pp": -1.5625
+                }
+              }
+            },
+            "finished": {
+              "rates": {
+                "G": 0.8515625,
+                "L": 0.890625
+              },
+              "first_minus_second": {
+                "delta_pp": -3.90625,
+                "ci95_pp": [
+                  -8.59375,
+                  0.0
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 5,
+                  "ties": 111,
+                  "losses": 12,
+                  "delta_pp": -5.46875
+                },
+                "20261004": {
+                  "wins": 6,
+                  "ties": 113,
+                  "losses": 9,
+                  "delta_pp": -2.34375
+                }
+              }
+            },
+            "correct_reuse": {
+              "rates": {
+                "G": 0.0,
+                "L": 0.0
+              },
+              "first_minus_second": {
+                "delta_pp": 0.0,
+                "ci95_pp": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 0,
+                  "ties": 128,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                },
+                "20261004": {
+                  "wins": 0,
+                  "ties": 128,
+                  "losses": 0,
+                  "delta_pp": 0.0
+                }
+              }
+            },
+            "continuation_calls": {
+              "means": {
+                "G": 9.17578125,
+                "L": 8.7109375
+              },
+              "first_minus_second": {
+                "delta_mean": 0.46484375,
+                "ci95_mean": [
+                  -0.12119140624999997,
+                  1.0860351562499986
+                ]
+              }
+            },
+            "invalid_calls": {
+              "means": {
+                "G": 0.40625,
+                "L": 0.1796875
+              },
+              "first_minus_second": {
+                "delta_mean": 0.2265625,
+                "ci95_mean": [
+                  -0.0703125,
+                  0.546875
+                ]
+              }
+            },
+            "total_tokens": {
+              "means": {
+                "G": 14710.59375,
+                "L": 13789.40234375
+              },
+              "first_minus_second": {
+                "delta_mean": 921.19140625,
+                "ci95_mean": [
+                  -706.09189453125,
+                  2640.8690429687485
+                ]
+              }
+            }
+          }
+        },
+        "natural": {
+          "questions": 371,
+          "metrics": {
+            "primary": {
+              "rates": {
+                "G": 0.12533692722371967,
+                "L": 0.1078167115902965
+              },
+              "first_minus_second": {
+                "delta_pp": 1.752021563342318,
+                "ci95_pp": [
+                  -0.1347708894878706,
+                  3.773584905660377
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 15,
+                  "ties": 349,
+                  "losses": 7,
+                  "delta_pp": 2.1563342318059298
+                },
+                "20261004": {
+                  "wins": 18,
+                  "ties": 340,
+                  "losses": 13,
+                  "delta_pp": 1.3477088948787062
+                }
+              }
+            },
+            "correct": {
+              "rates": {
+                "G": 0.35983827493261455,
+                "L": 0.3584905660377358
+              },
+              "first_minus_second": {
+                "delta_pp": 0.1347708894878706,
+                "ci95_pp": [
+                  -3.099730458221024,
+                  3.2345013477088944
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 35,
+                  "ties": 307,
+                  "losses": 29,
+                  "delta_pp": 1.6172506738544474
+                },
+                "20261004": {
+                  "wins": 36,
+                  "ties": 294,
+                  "losses": 41,
+                  "delta_pp": -1.3477088948787062
+                }
+              }
+            },
+            "correct_expression": {
+              "rates": {
+                "G": 0.1954177897574124,
+                "L": 0.1967654986522911
+              },
+              "first_minus_second": {
+                "delta_pp": -0.1347708894878706,
+                "ci95_pp": [
+                  -2.425876010781671,
+                  2.2911051212938003
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 20,
+                  "ties": 331,
+                  "losses": 20,
+                  "delta_pp": 0.0
+                },
+                "20261004": {
+                  "wins": 18,
+                  "ties": 334,
+                  "losses": 19,
+                  "delta_pp": -0.2695417789757412
+                }
+              }
+            },
+            "finished": {
+              "rates": {
+                "G": 0.5256064690026954,
+                "L": 0.5390835579514824
+              },
+              "first_minus_second": {
+                "delta_pp": -1.3477088948787062,
+                "ci95_pp": [
+                  -4.582210242587601,
+                  1.8901617250673362
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 31,
+                  "ties": 299,
+                  "losses": 41,
+                  "delta_pp": -2.6954177897574123
+                },
+                "20261004": {
+                  "wins": 38,
+                  "ties": 295,
+                  "losses": 38,
+                  "delta_pp": 0.0
+                }
+              }
+            },
+            "correct_reuse": {
+              "rates": {
+                "G": 0.29110512129380056,
+                "L": 0.2884097035040431
+              },
+              "first_minus_second": {
+                "delta_pp": 0.2695417789757412,
+                "ci95_pp": [
+                  -2.6954177897574123,
+                  3.237870619946042
+                ]
+              },
+              "by_seed": {
+                "20261003": {
+                  "wins": 28,
+                  "ties": 316,
+                  "losses": 27,
+                  "delta_pp": 0.2695417789757412
+                },
+                "20261004": {
+                  "wins": 34,
+                  "ties": 304,
+                  "losses": 33,
+                  "delta_pp": 0.2695417789757412
+                }
+              }
+            },
+            "continuation_calls": {
+              "means": {
+                "G": 11.3544474393531,
+                "L": 11.606469002695418
+              },
+              "first_minus_second": {
+                "delta_mean": -0.25202156334231807,
+                "ci95_mean": [
+                  -0.6401954177897574,
+                  0.1293800539083558
+                ]
+              }
+            },
+            "invalid_calls": {
+              "means": {
+                "G": 0.9905660377358491,
+                "L": 1.398921832884097
+              },
+              "first_minus_second": {
+                "delta_mean": -0.408355795148248,
+                "ci95_mean": [
+                  -0.6132075471698114,
+                  -0.2183288409703504
+                ]
+              }
+            },
+            "total_tokens": {
+              "means": {
+                "G": 25452.462264150945,
+                "L": 25898.95013477089
+              },
+              "first_minus_second": {
+                "delta_mean": -446.48787061994614,
+                "ci95_mean": [
+                  -1545.2116239892184,
+                  608.0106805929917
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "model_totals": {
+    "G1": {
+      "weights": "834b4707d3898d5044cc36ecedf696dfc4d5ac1dcc5b96749d3e8f5ad52f30bb",
+      "global_step": 71,
+      "supervision": 123952,
+      "tokens": 1878701,
+      "data_sha256": "366e4e9634d6c37ae2493f429da723139f16d06071d6ee3710769b9956d361b2",
+      "seconds": 634.6152288840021,
+      "training_loss": 0.029841287428854217
+    },
+    "L1": {
+      "weights": "a9fb4b92a986c503cebcb6417a700c99543e9a373ccdcce97b7a22cd41132d2f",
+      "global_step": 71,
+      "supervision": 133604,
+      "tokens": 1939304,
+      "data_sha256": "4a72e01a3d3431730fa1c2aa7a9465b2cdbb165caa1b04ae1f45c31ae1327c0d",
+      "seconds": 675.6400853880004,
+      "training_loss": 0.03104361768444659
+    },
+    "G2": {
+      "weights": "0e67d0a316889efc07756bdb7818adc600a437683f13f675cb9152ab45131fbd",
+      "global_step": 71,
+      "supervision": 123952,
+      "tokens": 1878701,
+      "data_sha256": "366e4e9634d6c37ae2493f429da723139f16d06071d6ee3710769b9956d361b2",
+      "seconds": 631.5360694640003,
+      "training_loss": 0.028940080337121452
+    },
+    "L2": {
+      "weights": "7d613d3df7a2a2e10fe25b7eb4aecaa8a25b781217c968bfec4fdd83590b9571",
+      "global_step": 71,
+      "supervision": 133604,
+      "tokens": 1939304,
+      "data_sha256": "4a72e01a3d3431730fa1c2aa7a9465b2cdbb165caa1b04ae1f45c31ae1327c0d",
+      "seconds": 658.6581123939977,
+      "training_loss": 0.031166057666422615
+    }
+  },
+  "training": {
+    "candidates": 658,
+    "selection": {
+      "missing_position": 180,
+      "terminal": 37,
+      "paired": 366,
+      "now_correct": 75
+    },
+    "groups": {
+      "real": {
+        "G_calls": 1707,
+        "L_calls": 1750,
+        "rows": 366,
+        "different": 41,
+        "shorter": 39,
+        "k_zero": 143
+      },
+      "normal": {
+        "G_calls": 728,
+        "L_calls": 728,
+        "rows": 256,
+        "different": 0,
+        "shorter": 0
+      },
+      "reverse": {
+        "G_calls": 728,
+        "L_calls": 1042,
+        "rows": 256,
+        "different": 256,
+        "shorter": 256
+      },
+      "success": {
+        "rows": 256
+      }
+    },
+    "records": 1134,
+    "distinct_training_questions": 878,
+    "input_and_corpus_hashes": {
+      "collector_0.jsonl": "51784b1f33f8346ceffcbfeb4d09366ac600c2ab2d9ecaf9d99cf486667185a4",
+      "collector_1.jsonl": "1249a448a14c17effd2e4f99e13f3777f2c23929d9bb2fdb0b3751ff54b6d90e",
+      "collector_2.jsonl": "e025d7287f65eda9b9ba3746cfbc86e61bc8320c4394eef18b2cd81035228fb4",
+      "collector_3.jsonl": "e4119f8e7a0f619db9c97fcbf724e4cf860a40753e9ffcebf91fe2d681ae341f",
+      "G.jsonl": "366e4e9634d6c37ae2493f429da723139f16d06071d6ee3710769b9956d361b2",
+      "L.jsonl": "4a72e01a3d3431730fa1c2aa7a9465b2cdbb165caa1b04ae1f45c31ae1327c0d"
+    },
+    "order_sha256": "ba9a70c0e1d7f76d9d3898201ee499387495ebcac3260a75968d9651355ea00c",
+    "code_sha256": "b2043be354a7b325f0a3ba9ba9ea7dfc9b43b17cb3d7302258f07c3a9d1dfed1"
+  },
+  "budget": {
+    "previous_hours": 65.63871263292103,
+    "prior_floor": 66.172127,
+    "round_hours": 5.54547912299633,
+    "remaining": 0.2823938770036669
+  }
+}
